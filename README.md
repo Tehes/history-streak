@@ -1,7 +1,6 @@
 # Anno Domini
 
-Anno Domini is an unofficial browser version of the card game for two or more players on a shared device. Take turns
-placing historical events on a timeline. If you think the timeline is out of order, challenge it before you play a card.
+Anno Domini is a solo browser game about placing historical events on a timeline.
 
 **[Play Anno Domini](https://tehes.github.io/annodomini/)**
 
@@ -9,18 +8,13 @@ placing historical events on a timeline. If you think the timeline is out of ord
 
 ## How to Play
 
-1. Use **Spieler hinzufügen** to add each player. Everyone starts with nine cards. Select **Spiel starten** to put the
-   first event on the timeline.
-2. Drag a card from your hand into the timeline, from oldest on the left to newest on the right. Events from the same
-   year can go in either order. Once you place a card, it’s the next player’s turn.
-3. If you think the timeline contains a mistake, select **Anzweifeln** before placing a card. This reveals the year and
-   a source link for each event.
-   - If the timeline contains a mistake, the previous player draws four cards. You start the next round.
-   - If the timeline is correct, you draw two cards and the turn passes to the next player.
-4. After a challenge, select **Neue Runde** to start a fresh timeline with a single event. Everyone keeps their hand.
-
-The first player to get rid of all their cards wins, provided their last play goes unchallenged or the timeline is
-correct when challenged.
+1. Each game starts with one dated event on the timeline and seven more events to place. All eight cards are drawn at random.
+2. Choose any card from your hand, then select a gap on the timeline. Place older events to the left and newer events to
+   the right. Cards from the same year can go in either order.
+3. Each placement reveals the year and a source link. A correct placement earns one point. A misplaced card moves to its
+   correct position and remains marked on the timeline.
+4. After seven turns, review your score, the result of each turn in play order, and the completed timeline. Select
+   **Neues Spiel** to start another game.
 
 The game is in German. The deck contains 268 events from 105 to 2026.
 
@@ -28,13 +22,13 @@ The game is in German. The deck contains 268 events from 105 to 2026.
 
 ## For Developers
 
-The game uses plain HTML, CSS, and JavaScript modules, with a local copy of SortableJS for drag and drop. It runs in
-the browser without a build step or backend. Serve the project folder with a static server such as VS Code’s Live
+The game uses plain HTML, CSS, and JavaScript modules. It runs in the browser without a build step or backend.
+Serve the project folder with a static server such as VS Code’s Live
 Server and open [http://127.0.0.1:5500/](http://127.0.0.1:5500/).
 
 - [`index.html`](index.html) contains the game layout, controls, and card template.
 - [`css/style.css`](css/style.css) styles the timeline, cards, and layout on smaller screens.
-- [`js/app.js`](js/app.js) handles the deck, turns, challenges, and rendering.
+- [`js/app.js`](js/app.js) handles the draw, placements, scoring, and rendering.
 - [`data/dates.json`](data/dates.json) contains each event’s year (`date`), German description (`desc`), and source URL
   (`source`).
 

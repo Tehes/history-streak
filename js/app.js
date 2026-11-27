@@ -1,221 +1,188 @@
-/* --------------------------------------------------------------------------------------------------
-Imports
----------------------------------------------------------------------------------------------------*/
-
 import historicalDates from "../data/dates.json" with { type: "json" };
 
-/* --------------------------------------------------------------------------------------------------
-Variables
----------------------------------------------------------------------------------------------------*/
+const turnCount = 7;
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const timelineCards = [];
+const results = [];
+let selection = null;
 
-const startingCardCount = 9;
-const sortableOptions = {
-	animation: 150,
-	delay: 150,
-	delayOnTouchOnly: true,
-	ghostClass: "sortable-ghost",
-	dragClass: "sortable-drag",
-	sort: false,
-};
-
-const drawPile = [...historicalDates];
-const playerList = [];
-let round = 0;
-
-/* --------------------------------------------------------------------------------------------------
-DOM references
----------------------------------------------------------------------------------------------------*/
-
-const cardStack = document.querySelector("#cardStack");
-const cardStackTitle = document.querySelector("#cardStackTitle");
-const cardTemplate = document.querySelector("#cardTemplate");
 const timeline = document.querySelector("#timeline");
-const [timelineCounter, cardStackCounter] = document.querySelectorAll(".counter");
-const infos = document.querySelector("#infos");
-const result = document.querySelector(".result");
-const addPlayerButton = document.querySelector(".addPlayer");
-const addStartButton = document.querySelector(".start");
-const addSolveButton = document.querySelector(".gosolve");
+const feedback = document.querySelector("#feedback");
+const hand = document.querySelector("#hand");
+const cardStack = document.querySelector("#cardStack");
+const cardCount = document.querySelector("#cardCount");
+const cardTemplate = document.querySelector("#cardTemplate");
+const result = document.querySelector("#result");
+const score = document.querySelector("#score");
+const pattern = document.querySelector("#pattern");
+const newGameButton = document.querySelector("#newGame");
 
-/* --------------------------------------------------------------------------------------------------
-Deck
----------------------------------------------------------------------------------------------------*/
+function drawCards(amount) {
+	const drawPile = [...historicalDates];
 
-function shuffleDrawPile() {
 	for (let index = drawPile.length - 1; index > 0; index--) {
 		const randomIndex = Math.floor(Math.random() * (index + 1));
 		[drawPile[index], drawPile[randomIndex]] = [drawPile[randomIndex], drawPile[index]];
 	}
+
+	return drawPile.slice(0, amount);
 }
 
-function drawCards(amount) {
-	return drawPile.splice(0, amount);
-}
-
-/* --------------------------------------------------------------------------------------------------
-Rendering
----------------------------------------------------------------------------------------------------*/
-
-function addCard(container, { desc, date, source }, { index, fixed = false } = {}) {
-	const card = cardTemplate.content.firstElementChild.cloneNode(true);
-	card.classList.toggle("fixed", fixed);
-
-	if (index !== undefined) {
-		card.dataset.index = String(index);
-	}
-
-	card.querySelector("p").textContent = desc;
-	const time = card.querySelector("time");
-	time.textContent = date;
-	time.dateTime = String(date).padStart(4, "0");
-	card.querySelector(".source").href = source;
-	container.append(card);
-}
-
-function resetTimeline() {
+function renderTimeline() {
+	const finished = results.length === turnCount;
+	timeline.classList.toggle("finished", finished);
 	timeline.replaceChildren();
-	result.textContent = "";
 
-	const startingCard = drawPile.shift();
-	addCard(timeline, startingCard, { fixed: true });
-	drawPile.push(startingCard);
+	for (let index = 0; index <= timelineCards.length; index++) {
+		if (!finished) {
+			const previous = timelineCards[index - 1];
+			const next = timelineCards[index];
+			const gap = document.createElement("button");
+			gap.type = "button";
+			gap.className = "gap";
+			gap.textContent = "+";
+			gap.title = previous && next
+				? `Zwischen ${previous.card.date} und ${next.card.date}`
+				: previous
+				? `Nach ${previous.card.date}`
+				: `Vor ${next.card.date}`;
+			gap.disabled = true;
+			gap.addEventListener("click", (event) => {
+				placeCard(index, event.detail === 0);
+			});
+			timeline.append(gap);
+		}
+
+		if (index < timelineCards.length) {
+			const { card, misplaced } = timelineCards[index];
+			const element = cardTemplate.content.firstElementChild.cloneNode(true);
+			element.classList.toggle("misplaced", misplaced);
+			element.querySelector("p").textContent = card.desc;
+
+			const time = element.querySelector("time");
+			time.textContent = card.date;
+			time.dateTime = String(card.date).padStart(4, "0");
+			element.querySelector(".source").href = card.source;
+
+			timeline.append(element);
+		}
+	}
 }
 
-function fillCardStack() {
-	const playerIndex = round % playerList.length;
-	const player = playerList[playerIndex];
-
-	cardStack.replaceChildren();
-	player.cards.forEach((card, index) => addCard(cardStack, card, { index }));
-
-	const suffix = player.name.endsWith("s") ? "'" : "s";
-	cardStackTitle.textContent = `${player.name}${suffix} Karten`;
-
-	infos.querySelectorAll(".player").forEach((label, index) => {
-		label.classList.toggle("active", index === playerIndex);
+function centerCard(container, card, behavior = reducedMotion.matches ? "auto" : "smooth") {
+	const cardBounds = card.getBoundingClientRect();
+	const containerLeft = container.getBoundingClientRect().left;
+	container.scrollTo({
+		left: container.scrollLeft + cardBounds.left - containerLeft + (cardBounds.width - container.clientWidth) / 2,
+		behavior,
 	});
 }
 
-function updateCounters() {
-	timelineCounter.textContent = `(${timeline.childElementCount})`;
-	cardStackCounter.textContent = `(${cardStack.childElementCount})`;
+function selectCard(card, button, keyboard) {
+	selection?.button.classList.remove("selected");
+	selection = { card, button };
+	button.classList.add("selected");
+	centerCard(cardStack, button);
+	feedback.textContent = "Wähle eine Lücke in der Zeitleiste.";
+
+	const gaps = timeline.querySelectorAll(".gap");
+	gaps.forEach((gap) => {
+		gap.disabled = false;
+	});
+
+	if (keyboard) {
+		gaps[0].focus();
+	}
 }
 
-/* --------------------------------------------------------------------------------------------------
-Game flow
----------------------------------------------------------------------------------------------------*/
+function placeCard(index, keyboard) {
+	const { card, button } = selection;
+	const nextCard = button.nextElementSibling ?? button.previousElementSibling;
+	const previousYear = timelineCards[index - 1]?.card.date ?? -Infinity;
+	const nextYear = timelineCards[index]?.card.date ?? Infinity;
+	const correct = previousYear <= card.date && card.date <= nextYear;
 
-function addPlayer() {
-	const name = prompt("Bitte gib deinen Namen ein", "Spieler")?.trim();
-	if (!name) {
-		return;
+	let position = index;
+	if (!correct) {
+		const laterCardIndex = timelineCards.findIndex((entry) => entry.card.date > card.date);
+		position = laterCardIndex === -1 ? timelineCards.length : laterCardIndex;
 	}
 
-	const label = document.createElement("span");
-	label.className = "player";
-	label.textContent = name;
-	infos.append(label);
-	playerList.push({ name, cards: drawCards(startingCardCount) });
-}
+	timelineCards.splice(position, 0, { card, misplaced: !correct });
+	results.push(correct);
+	button.remove();
+	selection = null;
 
-function startGame() {
-	if (playerList.length < 2) {
-		alert("Es werden mindestens 2 Spieler benötigt.");
-		return;
-	}
+	renderTimeline();
+	cardCount.textContent = `(${turnCount - results.length})`;
+	feedback.textContent = correct
+		? `Richtig eingeordnet (${card.date}).`
+		: `Falsch eingeordnet (${card.date}). Die Karte wurde verschoben.`;
 
-	addPlayerButton.remove();
-	resetTimeline();
-	fillCardStack();
-	updateCounters();
-	addSolveButton.addEventListener("click", solve);
-	addStartButton.textContent = "Neue Runde";
-}
-
-function endRound({ item }) {
-	const player = playerList[round % playerList.length];
-	const [playedCard] = player.cards.splice(Number(item.dataset.index), 1);
-	drawPile.push(playedCard);
-
-	// Playing a card accepts the previous player's placement without a challenge.
-	checkIfFinished();
-	round++;
-	fillCardStack();
-	updateCounters();
-}
-
-function solve() {
-	let latestYear = -Infinity;
-	let hasMistakes = false;
-
-	for (const card of timeline.children) {
-		const time = card.querySelector("time");
-		const year = Number(time.dateTime);
-		const outOfOrder = year < latestYear;
-
-		card.classList.add("solve");
-		time.classList.toggle("false", outOfOrder);
-		hasMistakes ||= outOfOrder;
-		latestYear = Math.max(latestYear, year);
-	}
-
-	const currentPlayerIndex = round % playerList.length;
-	const previousPlayerIndex = (round + playerList.length - 1) % playerList.length;
-	if (hasMistakes) {
-		const previousPlayer = playerList[previousPlayerIndex];
-		result.textContent = `${previousPlayer.name} nimmt 4 Karten auf`;
-		previousPlayer.cards.push(...drawCards(4));
+	const finished = results.length === turnCount;
+	if (finished) {
+		const points = results.filter(Boolean).length;
+		score.textContent = `${points} von ${turnCount} richtig`;
+		pattern.textContent = results.map((hit) => hit ? "🟩" : "🟥").join(" ");
+		hand.hidden = true;
+		result.hidden = false;
 	} else {
-		const currentPlayer = playerList[currentPlayerIndex];
-		result.textContent = `${currentPlayer.name} nimmt 2 Karten auf`;
-		currentPlayer.cards.push(...drawCards(2));
-		checkIfFinished();
-		round++;
+		centerCard(cardStack, nextCard, "auto");
 	}
 
+	centerCard(timeline, timeline.querySelectorAll(".card")[position]);
+
+	if (keyboard) {
+		const nextButton = finished ? newGameButton : nextCard;
+		nextButton.focus();
+	}
+}
+
+function startGame(keyboard = false) {
+	const [startingCard, ...cards] = drawCards(turnCount + 1);
+	timelineCards.splice(0, timelineCards.length, { card: startingCard, misplaced: false });
+	results.length = 0;
+	selection = null;
+
+	feedback.textContent = "Ordne die Karten von alt nach neu. Wähle eine Karte und dann eine Lücke.";
+	hand.hidden = false;
+	result.hidden = true;
+	cardCount.textContent = `(${turnCount})`;
+
+	renderTimeline();
 	cardStack.replaceChildren();
-	addSolveButton.removeEventListener("click", solve);
-}
-
-function checkIfFinished() {
-	const previousPlayerIndex = (round + playerList.length - 1) % playerList.length;
-	const previousPlayer = playerList[previousPlayerIndex];
-	if (previousPlayer.cards.length === 0) {
-		alert(`${previousPlayer.name} gewinnt`);
+	for (const card of cards) {
+		const button = document.createElement("button");
+		button.type = "button";
+		button.className = "card";
+		button.textContent = card.desc;
+		button.addEventListener("click", (event) => {
+			selectCard(card, button, event.detail === 0);
+		});
+		cardStack.append(button);
 	}
+	const middleCard = cardStack.children[Math.floor(cards.length / 2)];
+	centerCard(timeline, timeline.querySelector(".card"), "auto");
+	requestAnimationFrame(() => {
+		centerCard(cardStack, middleCard, "auto");
+		if (keyboard) {
+			middleCard.focus();
+		}
+	});
 }
-
-/* --------------------------------------------------------------------------------------------------
-Initialization
----------------------------------------------------------------------------------------------------*/
 
 function init() {
-	shuffleDrawPile();
+	timeline.addEventListener("click", (event) => {
+		const card = event.target.closest(".card");
+		if (card && !event.target.closest("a")) {
+			centerCard(timeline, card);
+		}
+	});
 
-	if (!globalThis.Sortable.get(cardStack)) {
-		new globalThis.Sortable(cardStack, {
-			...sortableOptions,
-			group: { name: "shared", put: false },
-		});
-		new globalThis.Sortable(timeline, {
-			...sortableOptions,
-			group: "shared",
-			chosenClass: "sortable-chosen",
-			filter: ".fixed",
-			onAdd: endRound,
-		});
-	}
-
-	addPlayerButton.addEventListener("click", addPlayer);
-	addStartButton.addEventListener("click", startGame);
+	newGameButton.addEventListener("click", (event) => {
+		startGame(event.detail === 0);
+	});
+	startGame();
 }
 
-/* --------------------------------------------------------------------------------------------------
-Public members
----------------------------------------------------------------------------------------------------*/
-
-globalThis.annoDomini = {
-	init,
-};
-
-globalThis.annoDomini.init();
+init();

@@ -10,9 +10,7 @@ DESIGN TOKENS
 	--color-text: #333;
 	--color-dark: #2b3648;
 	--color-accent: #edb819;
-	--color-muted: #999;
 	--color-border: #ecebe8;
-	--color-drag-preview: #f5e8ce;
 	--color-success: #4b643b;
 	--color-error: #ff624f;
 	--card-shadow: 3px 3px 4px #ddd;
@@ -21,7 +19,6 @@ DESIGN TOKENS
 	--space-large: 15px;
 	--corner-radius: 5px;
 	--card-size: 200px;
-	--timeline-height: 240px;
 }
 
 /*
@@ -41,6 +38,8 @@ html {
 }
 
 body {
+	display: flex;
+	flex-direction: column;
 	background-color: var(--color-background);
 	margin: 0;
 	min-height: inherit;
@@ -108,7 +107,7 @@ h2 {
 }
 
 .counter,
-.result {
+#feedback {
 	font-size: 0.9em;
 }
 
@@ -116,55 +115,29 @@ h2 {
 	color: var(--color-accent);
 }
 
-.result {
-	margin-left: var(--space-medium);
-	color: var(--color-muted);
-}
-
 /*
 -------------------------------------------------------------------
-PLAYERS AND GAME CONTROLS
+GAME FEEDBACK
 -------------------------------------------------------------------
 */
 
-#infos {
-	padding: var(--space-large);
-	display: flex;
-	overflow-x: auto;
+#feedback,
+#result p {
+	margin: var(--space-small) var(--space-large);
 }
 
-#infos > * {
-	border: 1px solid var(--color-border);
-	padding: var(--space-medium);
-	margin: var(--space-small);
-	border-radius: var(--corner-radius);
-	font-size: 0.8em;
+#result {
+	padding-bottom: var(--space-large);
 }
 
-#infos > :first-child {
-	margin-left: 0;
-	background-color: var(--color-accent);
-	color: var(--color-background);
-}
-
-#infos > :first-child:active {
-	color: var(--color-text);
-}
-
-.player {
-	color: var(--color-text);
-	background-color: var(--color-surface);
-}
-
-.player.active {
-	color: var(--color-accent);
-}
-
-.start,
-.gosolve {
+#newGame {
 	background-color: var(--color-dark);
-	display: block;
 	color: var(--color-background);
+	border: 0;
+	border-radius: var(--corner-radius);
+	padding: var(--space-medium) var(--space-large);
+	margin: var(--space-medium) var(--space-large) 0;
+	cursor: pointer;
 }
 
 /*
@@ -173,28 +146,76 @@ TIMELINE AND HAND
 -------------------------------------------------------------------
 */
 
+main,
+#timeline_container {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+}
+
 #timeline_container {
 	background-color: var(--color-surface);
 	border-block: 1px solid var(--color-border);
 }
 
+#timeline_container h2 {
+	align-self: flex-start;
+}
+
 #timeline,
 #cardStack {
 	display: flex;
-	flex-wrap: wrap;
 	overflow-x: auto;
-	padding-inline: var(--space-small);
+	padding: var(--space-small);
 }
 
 #timeline {
-	min-height: var(--timeline-height);
-	margin-bottom: 20px;
+	--card-size: clamp(200px, calc(100vw - 120px), 260px);
+	--gap-size: 44px;
+	--timeline-edge-space: calc(50% - var(--card-size) / 2 - var(--space-medium));
+	flex: 1 0 auto;
+	align-items: center;
+	margin-bottom: var(--space-medium);
+}
+
+/* Leave enough room to center even the first and last cards. */
+#timeline::before,
+#timeline::after {
+	content: "";
+	flex: 0 0 max(0px, calc(var(--timeline-edge-space) - var(--gap-size)));
+	transition-property: none;
+}
+
+#timeline.finished::before,
+#timeline.finished::after {
+	flex-basis: max(0px, var(--timeline-edge-space));
+}
+
+#cardStack {
+	--hand-card-width: var(--card-size);
+	scroll-snap-type: x mandatory;
+}
+
+#cardStack::before,
+#cardStack::after {
+	content: "";
+	flex: 0 0 max(0px, calc((100% - var(--hand-card-width)) / 2 - var(--space-medium)));
+}
+
+#cardStack .card {
+	width: var(--hand-card-width);
+	height: auto;
+	min-height: clamp(130px, 20dvh, 170px);
+	scroll-snap-align: center;
 }
 
 @media only screen and (max-width: 768px) {
-	#timeline,
 	#cardStack {
-		flex-wrap: nowrap;
+		--hand-card-width: min(70%, 360px);
+	}
+
+	#feedback {
+		min-height: 3em;
 	}
 }
 
@@ -205,7 +226,6 @@ CARDS
 */
 
 .card {
-	position: relative;
 	display: flex;
 	flex-direction: column;
 	flex: 0 0 auto;
@@ -217,34 +237,39 @@ CARDS
 	padding: var(--space-medium);
 	line-height: 1.3;
 	box-shadow: var(--card-shadow);
-	cursor: grab;
 	border-radius: var(--corner-radius);
-	-webkit-user-select: none;
-	user-select: none;
 }
 
-.card p {
-	margin: 0;
+.card p,
+button.card {
 	hyphens: auto;
 	overflow-wrap: break-word;
 }
 
-/* Keep trailing space when the last card is scrolled into view. */
-.card:last-child::after {
-	position: absolute;
-	left: 100%;
-	height: 1px;
-	width: 20px;
-	display: block;
-	content: "";
+.card p {
+	margin: 0;
 }
 
-.card .answer,
-#cardStack .answer {
-	display: none;
+#timeline .card {
+	cursor: pointer;
 }
 
-.card.solve .answer {
+button.card {
+	border: 2px solid transparent;
+	color: inherit;
+	text-align: left;
+	cursor: pointer;
+}
+
+button.card.selected {
+	border-color: var(--color-accent);
+}
+
+.card.misplaced {
+	box-shadow: inset 0 0 0 2px var(--color-error), var(--card-shadow);
+}
+
+.card .answer {
 	display: flex;
 	align-items: baseline;
 	justify-content: space-between;
@@ -258,25 +283,27 @@ CARDS
 	color: var(--color-success);
 }
 
-.card time.false {
-	color: var(--color-error);
-}
-
 .card .source {
 	color: var(--color-dark);
 }
 
 /*
 -------------------------------------------------------------------
-DRAG AND DROP
+PLACEMENT BUTTONS
 -------------------------------------------------------------------
 */
 
-.sortable-ghost {
-	background-color: var(--color-drag-preview);
-	cursor: grabbing;
+.gap {
+	flex: 0 0 var(--gap-size);
+	height: var(--gap-size);
+	background-color: var(--color-surface);
+	color: var(--color-dark);
+	border: 1px solid currentColor;
+	border-radius: var(--corner-radius);
+	cursor: pointer;
 }
 
-.sortable-drag {
-	opacity: 0.8;
+.gap:disabled {
+	opacity: 0.4;
+	cursor: default;
 }

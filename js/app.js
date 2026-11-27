@@ -7,9 +7,10 @@ let drawPile = [];
 let currentCard;
 let points = 0;
 let highScore = 0;
+let placementAnimation;
 
 const timeline = document.querySelector("#timeline");
-const feedback = document.querySelector("#feedback");
+const feedback = document.querySelector("#status");
 const hand = document.querySelector("#hand");
 const cardStack = document.querySelector("#cardStack");
 const progress = document.querySelector("#progress");
@@ -85,7 +86,8 @@ function showNextCard() {
 	currentCard = drawCard();
 	const element = cardTemplate.content.firstElementChild.cloneNode(true);
 	element.querySelector("p").textContent = currentCard.desc;
-	element.querySelector(".answer").remove();
+	element.querySelector("time").remove();
+	element.querySelector(".source").remove();
 	cardStack.replaceChildren(element);
 	progress.textContent = `${points} richtig · Highscore: ${highScore}`;
 }
@@ -118,7 +120,39 @@ function centerCard(container, card, behavior = reducedMotion.matches ? "auto" :
 	});
 }
 
+function animatePlacement(handCard, from, placedCard) {
+	const to = placedCard.getBoundingClientRect();
+	if (to.bottom <= 0 || to.top >= globalThis.innerHeight) {
+		return;
+	}
+
+	handCard.classList.add("in-flight");
+	timeline.parentElement.append(handCard);
+
+	const timing = { duration: 320, easing: "ease-in-out" };
+	const animation = handCard.animate({
+		transform: [
+			`translate(${from.left}px, ${from.top}px)`,
+			`translate(${to.left}px, ${to.top + (to.height - from.height) / 2}px)`,
+		],
+		opacity: [1, 1, 1, 0],
+	}, timing);
+	placedCard.animate({ opacity: [0, 0, 0, 1] }, timing);
+
+	placementAnimation = animation;
+	animation.onfinish = animation.oncancel = () => {
+		handCard.remove();
+		if (placementAnimation === animation) {
+			placementAnimation = null;
+		}
+	};
+}
+
 function placeCard(index, keyboard) {
+	placementAnimation?.cancel();
+	const handCard = cardStack.firstElementChild;
+	const handBounds = reducedMotion.matches ? null : handCard.getBoundingClientRect();
+	const handVisible = handBounds && handBounds.bottom > 0 && handBounds.top < globalThis.innerHeight;
 	const card = currentCard;
 	const previousYear = timelineCards[index - 1]?.card.date ?? -Infinity;
 	const nextYear = timelineCards[index]?.card.date ?? Infinity;
@@ -137,21 +171,26 @@ function placeCard(index, keyboard) {
 	}
 
 	const placedCard = timeline.querySelectorAll(".card")[index];
-	centerCard(timeline, placedCard);
+	centerCard(timeline, placedCard, handVisible ? "auto" : undefined);
 
 	if (keyboard) {
 		const nextButton = correct ? placedCard.previousElementSibling : newGameButton;
 		nextButton.focus({ preventScroll: correct });
 	}
+
+	if (handVisible) {
+		animatePlacement(handCard, handBounds, placedCard);
+	}
 }
 
 function startGame(keyboard = false) {
+	placementAnimation?.cancel();
 	drawPile = [];
 	points = 0;
 	highScore = Math.max(highScore, readHighScore());
 	timelineCards.splice(0, timelineCards.length, { card: drawCard(), misplaced: false });
 
-	feedback.textContent = "Ordne die Karten mit + von alt nach neu ein. Der erste Fehler beendet das Spiel.";
+	feedback.textContent = "";
 	hand.hidden = false;
 	result.hidden = true;
 

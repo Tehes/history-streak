@@ -8,7 +8,7 @@
 		<meta name="keywords" content="Anno Domini, board game, Brettspiel">
 		<meta name="author" content="Tino Sabetta">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="theme-color" content="#2B3648">
+		<meta name="theme-color" content="#202A39">
 
 		<link rel="stylesheet" href="./css/style.css" media="screen">
 		<link
@@ -25,31 +25,41 @@
 		</header>
 		<main>
 			<section id="timeline_container">
-				<h2>Zeitleiste</h2>
-				<p id="feedback"></p>
+				<div class="section-header">
+					<h2>Zeitleiste</h2>
+					<p id="feedback">
+						<span
+							class="instructions">Ordne die Karten mit + von alt nach neu ein. Der erste Fehler beendet das Spiel.</span>
+						<span id="status"></span>
+					</p>
+				</div>
 				<div id="timeline"></div>
 			</section>
 
 			<section id="hand">
-				<h2>Karte</h2><span id="progress" class="counter"></span>
-				<div id="cardStack"></div>
+				<div class="section-header">
+					<h2>Karte</h2>
+					<span id="progress" class="counter"></span>
+				</div>
+				<div id="cardStack" class="card-slot"></div>
 			</section>
 
 			<section id="result" hidden>
-				<h2>Ergebnis</h2>
-				<p id="score"></p>
-				<p id="highScore"></p>
-				<button id="newGame" type="button">Neues Spiel</button>
+				<div class="section-header">
+					<h2>Ergebnis</h2>
+					<span class="counter"><span id="score"></span> · <span id="highScore"></span></span>
+				</div>
+				<div class="card-slot">
+					<button id="newGame" type="button">Neues Spiel</button>
+				</div>
 			</section>
 		</main>
 
 		<template id="cardTemplate">
 			<div class="card">
+				<time></time>
 				<p></p>
-				<div class="answer">
-					<time></time>
-					<a class="source" target="_blank" rel="noopener" draggable="false">Quelle</a>
-				</div>
+				<a class="source" target="_blank" rel="noopener" draggable="false">Quelle</a>
 			</div>
 		</template>
 

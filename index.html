@@ -3,7 +3,8 @@
 	<head>
 		<meta charset="utf-8">
 		<title>Anno Domini</title>
-		<meta name="description" content="Ordne sieben historische Ereignisse auf einer Zeitleiste ein.">
+		<meta name="description"
+			content="Ordne historische Ereignisse auf einer Zeitleiste ein. Der erste Fehler beendet das Spiel.">
 		<meta name="keywords" content="Anno Domini, board game, Brettspiel">
 		<meta name="author" content="Tino Sabetta">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -30,14 +31,14 @@
 			</section>
 
 			<section id="hand">
-				<h2>Meine Karten</h2><span id="cardCount" class="counter"></span>
+				<h2>Karte</h2><span id="progress" class="counter"></span>
 				<div id="cardStack"></div>
 			</section>
 
 			<section id="result" hidden>
 				<h2>Ergebnis</h2>
 				<p id="score"></p>
-				<p id="pattern"></p>
+				<p id="highScore"></p>
 				<button id="newGame" type="button">Neues Spiel</button>
 			</section>
 		</main>

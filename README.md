@@ -8,13 +8,13 @@ Anno Domini is a solo browser game about placing historical events on a timeline
 
 ## How to Play
 
-1. Each game starts with one dated event on the timeline and seven more events to place. All eight cards are drawn at random.
-2. Choose any card from your hand, then select a gap on the timeline. Place older events to the left and newer events to
-   the right. Cards from the same year can go in either order.
-3. Each placement reveals the year and a source link. A correct placement earns one point. A misplaced card moves to its
-   correct position and remains marked on the timeline.
-4. After seven turns, review your score, the result of each turn in play order, and the completed timeline. Select
-   **Neues Spiel** to start another game.
+1. Each run starts with one dated event on the timeline. The remaining cards are drawn one at a time. When the deck
+   runs out, it is shuffled again and events can repeat.
+2. Click a plus on the timeline to place the current card. Place older events to the left and newer events to the
+   right. Cards from the same year can go in either order.
+3. Each placement reveals the year and a source link. Each correct placement earns one point and brings up the next
+   card. The first mistake ends the run. The card stays in the chosen gap and its year is shown in red.
+4. Review your score and your high score, which is saved in your browser. Select **Neues Spiel** to start another run.
 
 The game is in German. The deck contains 268 events from 105 to 2026.
 

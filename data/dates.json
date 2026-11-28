@@ -111,12 +111,12 @@
 	},
 	{
 		"date": 1653,
-		"desc": "Jean-Jacques Renouard de Villayer richtet in Paris eine Stadtpost ein. Briefe lassen sich in öffentliche Kästen einwerfen.",
+		"desc": "Jean-Jacques Renouard de Villayer richtet in Paris eine Stadtpost ein. Bewohner können ihre Sendungen in öffentliche Briefkästen einwerfen.",
 		"source": "https://patrimonia.nantes.fr/fiches-encyclopediques/jean-jacques-renouard-de-villayer-1607-1691/"
 	},
 	{
 		"date": 1884,
-		"desc": "Eine internationale Konferenz legt Greenwich als gemeinsamen Nullpunkt fest, von dem aus geografische Längengrade gezählt werden.",
+		"desc": "Eine internationale Konferenz bestimmt den Meridian von Greenwich zum Nullmeridian. Von dort aus werden die geografischen Längengrade gezählt.",
 		"source": "https://de.wikipedia.org/wiki/Nullmeridian"
 	},
 	{
@@ -371,7 +371,7 @@
 	},
 	{
 		"date": 1886,
-		"desc": "Carl Benz meldet einen Dreiradwagen zum Patent an, den er eigens für den Antrieb mit einem Benzinmotor konstruiert hat.",
+		"desc": "Carl Benz meldet seinen Motorwagen zum Patent an. Das dreirädrige Fahrzeug ist eigens für den Antrieb mit einem Benzinmotor gebaut.",
 		"source": "https://de.wikipedia.org/wiki/Benz_Patent-Motorwagen_Nummer_1"
 	},
 	{
@@ -386,7 +386,7 @@
 	},
 	{
 		"date": 1897,
-		"desc": "Rudolf Diesel stellt einen Motor vor, in dem sich der Kraftstoff durch die Hitze stark verdichteter Luft selbst entzündet.",
+		"desc": "Rudolf Diesel stellt einen funktionsfähigen Dieselmotor vor. Darin entzündet sich der Kraftstoff durch die Hitze stark verdichteter Luft.",
 		"source": "https://de.wikipedia.org/wiki/Dieselmotor"
 	},
 	{
@@ -416,7 +416,7 @@
 	},
 	{
 		"date": 1895,
-		"desc": "Wilhelm Conrad Röntgen entdeckt eine Strahlung, die durch Gewebe dringt. Auf einer Aufnahme werden die Knochen einer Hand sichtbar.",
+		"desc": "Wilhelm Conrad Röntgen entdeckt die Röntgenstrahlen. Auf einer Aufnahme machen sie die Knochen einer Hand sichtbar.",
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_Conrad_R%C3%B6ntgen"
 	},
 	{
@@ -596,7 +596,7 @@
 	},
 	{
 		"date": 1934,
-		"desc": "Hermann Kemper meldet eine Bahn zum Patent an, deren Wagen von Magnetkräften getragen werden und berührungslos über der Fahrbahn schweben.",
+		"desc": "Hermann Kemper meldet seine Magnetschwebebahn zum Patent an. Magnetkräfte lassen die Wagen berührungslos über der Fahrbahn schweben.",
 		"source": "https://de.wikipedia.org/wiki/Hermann_Kemper"
 	},
 	{
@@ -646,12 +646,12 @@
 	},
 	{
 		"date": 1941,
-		"desc": "Konrad Zuse führt die Z3 vor. Die Maschine arbeitet Rechenprogramme, die auf gelochtem Film gespeichert sind, selbstständig ab.",
+		"desc": "Konrad Zuse führt seinen Rechner Z3 vor. Er arbeitet selbstständig Programme ab, die auf gelochtem Film gespeichert sind.",
 		"source": "https://de.wikipedia.org/wiki/Zuse_Z3"
 	},
 	{
 		"date": 1945,
-		"desc": "Sieben südamerikanische Staaten treten den Alliierten bei, darunter Argentinien und Chile. Alle sieben gehören später zu den UN-Gründungsmitgliedern.",
+		"desc": "Sieben südamerikanische Staaten treten aufseiten der Alliierten in den Zweiten Weltkrieg ein. Alle sieben sind später UN-Gründungsmitglieder.",
 		"source": "https://open.bu.edu/server/api/core/bitstreams/26a0d6d7-5ee7-486f-8389-0906aa887042/content"
 	},
 	{
@@ -676,7 +676,7 @@
 	},
 	{
 		"date": 1951,
-		"desc": "George de Mestral meldet einen Verschluss zum Patent an, bei dem winzige Haken in Schlaufen greifen. Vorbild sind Kletten, die an Stoff und Fell haften.",
+		"desc": "George de Mestral meldet seinen Klettverschluss zum Patent an. Inspiriert von Kletten lässt er kleine Haken in Stoffschlaufen greifen.",
 		"source": "https://www.velcro.com/original-thinking/our-timeline-of-innovation/"
 	},
 	{
@@ -696,7 +696,7 @@
 	},
 	{
 		"date": 1963,
-		"desc": "Der Chromagraph von Rudolf Hell zerlegt Farbfotos elektronisch in die einzelnen Druckfarben. Das erleichtert die Vorbereitung für den Farbdruck.",
+		"desc": "Rudolf Hells Firma stellt den Farbscanner Chromagraph vor. Er zerlegt Farbfotos elektronisch in die einzelnen Druckfarben.",
 		"source": "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdlapi%2Fdownload&file_ID=11374&tlm_ID=3292"
 	},
 	{
@@ -751,7 +751,7 @@
 	},
 	{
 		"date": 1958,
-		"desc": "Artur Fischer meldet einen Kunststoffdübel zum Patent an, der sich beim Eindrehen der Schraube in der Bohrung festklemmt.",
+		"desc": "Artur Fischer meldet einen Spreizdübel aus Kunststoff zum Patent an. Beim Eindrehen der Schraube klemmt er sich in der Bohrung fest.",
 		"source": "https://patents.google.com/patent/DE1097117"
 	},
 	{
@@ -776,7 +776,7 @@
 	},
 	{
 		"date": 1961,
-		"desc": "Die DDR riegelt die Grenze zu West-Berlin ab und beginnt mit dem Mauerbau. Damit versperrt sie einen der wichtigsten Fluchtwege in den Westen.",
+		"desc": "Die DDR riegelt West-Berlin ab und beginnt mit dem Bau der Berliner Mauer. Damit versperrt sie einen wichtigen Fluchtweg in den Westen.",
 		"source": "https://de.wikipedia.org/wiki/Berliner_Mauer"
 	},
 	{
@@ -796,7 +796,7 @@
 	},
 	{
 		"date": 1962,
-		"desc": "Die USA entdecken sowjetische Atomraketen auf Kuba. Die Konfrontation bringt beide Mächte an den Rand eines Atomkriegs.",
+		"desc": "Die USA entdecken sowjetische Atomraketen auf Kuba. Die Kubakrise bringt die USA und die Sowjetunion an den Rand eines Atomkriegs.",
 		"source": "https://de.wikipedia.org/wiki/Kubakrise"
 	},
 	{
@@ -856,8 +856,8 @@
 	},
 	{
 		"date": 1969,
-		"desc": "Gäste des New Yorker Stonewall Inn wehren sich gegen eine Polizeirazzia. Der Aufstand gibt der Bewegung für die Rechte queerer Menschen Auftrieb.",
-		"source": "https://de.wikipedia.org/wiki/Stonewall"
+		"desc": "Gäste des New Yorker Stonewall Inn wehren sich gegen eine Polizeirazzia. An den Aufstand erinnert der Christopher Street Day.",
+		"source": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292948/die-geburtsstunde-des-gay-pride/"
 	},
 	{
 		"date": 1971,
@@ -1156,7 +1156,7 @@
 	},
 	{
 		"date": 1996,
-		"desc": "Nach der Festnahme von Marc Dutroux kommen Fehler der belgischen Ermittler ans Licht. Hunderttausende demonstrieren für eine bessere Justiz.",
+		"desc": "In Belgien wird Marc Dutroux nach dem Verschwinden mehrerer Mädchen festgenommen. Ermittlungsfehler bringen Hunderttausende auf die Straße.",
 		"source": "https://medialibrary.uantwerpen.be/oldcontent/container2608/files/Walgrave%20Manssens%202000%20-%20the%20making%20of%20the%20white%20march.pdf"
 	},
 	{
@@ -1256,7 +1256,7 @@
 	},
 	{
 		"date": 2006,
-		"desc": "Forschende berichten über einen Spiegeltest mit einer Asiatischen Elefantin. Sie berührt eine Markierung an ihrem Kopf, nachdem sie sie im Spiegel sieht.",
+		"desc": "Eine Asiatische Elefantin berührt im Spiegeltest eine Markierung am Kopf. Forschende werten das als Zeichen, dass sie sich selbst erkennt.",
 		"source": "https://doi.org/10.1073/pnas.0608062103"
 	},
 	{

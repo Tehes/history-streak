@@ -40,10 +40,11 @@ Server and open [http://127.0.0.1:5500/](http://127.0.0.1:5500/).
 ### Writing Cards
 
 Describe the event in one or two German sentences and make its historical significance concrete by showing what
-changed, what became possible, or why it marked a turning point. Call something a first only when the source supports
-it. At the minimum portrait viewport width of **390 CSS pixels**, the card measures **260 × 265 CSS pixels**. The
-full description must fit without scrolling even when the year and source link are visible. Judge length by how the
-text wraps.
+changed, what became possible, or why it marked a turning point. Use familiar names for events and inventions so
+players can tell at a glance what the card is about. If a later commemoration helps players recognize the event,
+name it and make the chronology clear. Call something a first only when the source supports it. At the minimum
+portrait viewport width of **390 CSS pixels**, the card measures **260 × 265 CSS pixels**. The full description must
+fit without scrolling even when the year and source link are visible. Judge length by how the text wraps.
 
 Use the [card guide](docs/card-guide.md) to find events for new cards, verify the year and source, and get each
 proposal approved before adding it to the deck. The writing and layout rules above apply to both new cards and

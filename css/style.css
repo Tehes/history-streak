@@ -224,6 +224,8 @@ main {
 
 #timeline_container {
 	background-color: var(--color-dark);
+	background-image: url("../svg/timeline-grain.svg");
+	background-blend-mode: soft-light;
 	border-block: 1px solid var(--color-border);
 }
 

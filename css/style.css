@@ -113,7 +113,6 @@ header h1 {
 h2 {
 	font-size: 1.3rem;
 	display: inline-block;
-	margin: var(--space-large) var(--space-small) 0 var(--space-large);
 	padding-bottom: var(--space-small);
 	border-bottom: 2px solid var(--color-accent);
 	text-transform: uppercase;
@@ -208,8 +207,11 @@ main {
 
 #timeline,
 #cardStack {
-	overflow-x: auto;
 	scroll-snap-type: x mandatory;
+}
+
+#cardStack {
+	overflow-x: auto;
 }
 
 #timeline,

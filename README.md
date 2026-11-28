@@ -37,4 +37,3 @@ Server and open [http://127.0.0.1:5500/](http://127.0.0.1:5500/).
 ## License
 
 The project is source-available under MIT with the Commons Clause. See [LICENSE.txt](LICENSE.txt) for the full terms.
-The bundled [SortableJS](js/sortable.js) library retains its MIT license.

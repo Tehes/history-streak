@@ -1,5 +1,7 @@
 # Anno Domini
 
+![Anno Domini gameplay](img/demo.png)
+
 Anno Domini is a solo browser game about placing historical events on a timeline.
 
 **[Play Anno Domini](https://tehes.github.io/annodomini/)**

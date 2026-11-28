@@ -143,6 +143,7 @@ Avoid:
 ## CSS Conventions
 
 - Prefer **CSS custom properties** for colors, spacing, shadows, timing
+- Always use `rem` for explicit font sizes
 - Respect `prefers-color-scheme` when present
 - **Scoped selectors over prefix inflation**
   - Prefer `#container .item` over BEM-style prefixes like `block__element`

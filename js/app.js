@@ -10,7 +10,10 @@ let highScore = 0;
 let placementAnimation;
 
 const timeline = document.querySelector("#timeline");
-const feedback = document.querySelector("#status");
+const timelineHeader = document.querySelector("#timeline_container .section-header");
+const timelineHeading = timelineHeader.querySelector("h2");
+const feedbackBlock = document.querySelector("#feedback");
+const feedback = document.querySelector("#status") ?? feedbackBlock;
 const hand = document.querySelector("#hand");
 const cardStack = document.querySelector("#cardStack");
 const progress = document.querySelector("#progress");
@@ -203,6 +206,10 @@ function startGame(keyboard = false) {
 }
 
 function init() {
+	new ResizeObserver(() => {
+		feedbackBlock.classList.toggle("beside-heading", feedbackBlock.offsetLeft > timelineHeading.offsetLeft);
+	}).observe(timelineHeader);
+
 	timeline.addEventListener("click", (event) => {
 		const card = event.target.closest(".card");
 		if (card && !event.target.closest("a")) {

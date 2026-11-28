@@ -4,7 +4,7 @@
 
 History Streak is a solo browser game about placing historical events on a timeline.
 
-**[Play History Streak](https://tehes.github.io/history-streak/)**
+**[Play History Streak](https://tehes.github.io/history-streak/)** 
 
 ---
 

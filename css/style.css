@@ -66,12 +66,12 @@ button {
 }
 
 @media (hover: hover) {
-	:is(#newGame, .gap, #shuffle:enabled):hover {
+	:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):hover {
 		background-color: var(--color-accent-hover);
 	}
 }
 
-:is(#newGame, .gap, #shuffle:enabled):active {
+:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):active {
 	background-color: var(--color-accent-active);
 	transform: translateY(1px);
 }
@@ -193,7 +193,8 @@ GAME FEEDBACK
 	visibility: hidden;
 }
 
-#newGame {
+#newGame,
+#continueGame {
 	align-self: center;
 	background-color: var(--color-accent);
 	color: var(--color-dark);
@@ -203,6 +204,7 @@ GAME FEEDBACK
 	border-radius: var(--corner-radius);
 	box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.4);
 	padding: var(--space-medium) var(--space-large);
+	margin-top: var(--space-medium);
 	cursor: pointer;
 }
 
@@ -293,6 +295,13 @@ main {
 	cursor: pointer;
 }
 
+#shuffle span {
+	width: 24px;
+	height: 24px;
+	background-color: var(--color-dark);
+	mask: url("../svg/shuffle.svg") center / contain no-repeat;
+}
+
 #shuffle:disabled {
 	opacity: 0.45;
 	cursor: default;
@@ -328,11 +337,6 @@ main {
 	content: "";
 	flex: 0 0 max(0px, calc(var(--timeline-edge-space) - var(--gap-size)));
 	transition-property: none;
-}
-
-#timeline.finished::before,
-#timeline.finished::after {
-	flex-basis: max(0px, var(--timeline-edge-space));
 }
 
 .card-slot {
@@ -399,7 +403,7 @@ CARDS
 	color: var(--color-error);
 }
 
-#cardStack .card,
+#cardStack .card:not(.misplaced),
 .card.in-flight {
 	justify-content: center;
 }
@@ -431,4 +435,8 @@ PLACEMENT BUTTONS
 	font-size: 1.6rem;
 	line-height: 1;
 	cursor: pointer;
+}
+
+.gap:disabled {
+	cursor: default;
 }

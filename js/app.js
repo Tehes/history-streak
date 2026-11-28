@@ -24,7 +24,6 @@ const shuffleButton = document.querySelector("#shuffle");
 const shuffleCount = document.querySelector("#shufflesLeft");
 const progress = document.querySelector("#progress");
 const cardTemplate = document.querySelector("#cardTemplate");
-const newGameTemplate = document.querySelector("#newGameTemplate");
 
 function drawCard(excludedCard) {
 	if (drawPile.length === 0) {
@@ -49,33 +48,28 @@ function readHighScore() {
 	}
 }
 
-function renderTimeline(finished = false) {
-	timeline.classList.toggle("finished", finished);
+function renderTimeline() {
 	timeline.replaceChildren();
 
 	for (let index = 0; index <= timelineCards.length; index++) {
-		if (!finished) {
-			const previous = timelineCards[index - 1];
-			const next = timelineCards[index];
-			const gap = document.createElement("button");
-			gap.type = "button";
-			gap.className = "gap";
-			gap.textContent = "+";
-			gap.title = previous && next
-				? `Zwischen ${previous.card.date} und ${next.card.date}`
-				: previous
-				? `Nach ${previous.card.date}`
-				: `Vor ${next.card.date}`;
-			gap.addEventListener("click", (event) => {
-				placeCard(index, event.detail === 0);
-			});
-			timeline.append(gap);
-		}
+		const previous = timelineCards[index - 1];
+		const card = timelineCards[index];
+		const gap = document.createElement("button");
+		gap.type = "button";
+		gap.className = "gap";
+		gap.textContent = "+";
+		gap.title = previous && card
+			? `Zwischen ${previous.date} und ${card.date}`
+			: previous
+			? `Nach ${previous.date}`
+			: `Vor ${card.date}`;
+		gap.addEventListener("click", (event) => {
+			placeCard(index, event.detail === 0);
+		});
+		timeline.append(gap);
 
-		if (index < timelineCards.length) {
-			const { card, misplaced } = timelineCards[index];
+		if (card) {
 			const element = cardTemplate.content.firstElementChild.cloneNode(true);
-			element.classList.toggle("misplaced", misplaced);
 			element.querySelector("p").textContent = card.desc;
 
 			const time = element.querySelector("time");
@@ -98,9 +92,57 @@ function showNextCard(excludedCard) {
 	progress.textContent = `Score: ${points} · Highscore: ${highScore}`;
 }
 
+function revealStrike(handCard, index, keyboard) {
+	const finished = strikes === maxStrikes;
+	if (finished) {
+		feedback.textContent = "Dritter Strike. Spiel beendet.";
+		finishGame();
+	} else {
+		feedback.textContent = `Strike ${strikes}: Richtiges Jahr: ${currentCard.date}.`;
+	}
+
+	const time = document.createElement("time");
+	time.textContent = currentCard.date;
+	time.dateTime = String(currentCard.date).padStart(4, "0");
+	const source = cardTemplate.content.querySelector(".source").cloneNode(true);
+	source.href = currentCard.source;
+	handCard.classList.add("misplaced");
+	handCard.prepend(time);
+
+	const gaps = timeline.querySelectorAll(".gap");
+	for (const gap of gaps) {
+		gap.disabled = true;
+	}
+	shuffleButton.disabled = true;
+
+	const button = document.createElement("button");
+	button.id = finished ? "newGame" : "continueGame";
+	button.type = "button";
+	button.textContent = finished ? "Neues Spiel" : "Weiter";
+	button.addEventListener("click", (event) => {
+		if (finished) {
+			startGame(event.detail === 0);
+			return;
+		}
+
+		showNextCard();
+		renderShuffle();
+		for (const gap of gaps) {
+			gap.disabled = false;
+		}
+		if (event.detail === 0) {
+			gaps[index].focus();
+		}
+	}, { once: true });
+	handCard.append(source, button);
+	if (keyboard) {
+		button.focus();
+	}
+}
+
 function renderShuffle() {
 	shuffleCount.textContent = shufflesLeft;
-	shuffleButton.disabled = shufflesLeft === 0 || strikes === maxStrikes;
+	shuffleButton.disabled = shufflesLeft === 0;
 }
 
 function finishGame() {
@@ -116,8 +158,6 @@ function finishGame() {
 	}
 
 	progress.textContent = `Score: ${points} · ${newHighScore ? "Neuer Highscore" : "Highscore"}: ${highScore}`;
-	cardStack.replaceChildren(newGameTemplate.content.cloneNode(true));
-	renderShuffle();
 }
 
 function centerCard(container, card, behavior = reducedMotion.matches ? "auto" : "smooth") {
@@ -163,38 +203,28 @@ function placeCard(index, keyboard) {
 	const handBounds = reducedMotion.matches ? null : handCard.getBoundingClientRect();
 	const handVisible = handBounds && handBounds.bottom > 0 && handBounds.top < globalThis.innerHeight;
 	const card = currentCard;
-	const previousYear = timelineCards[index - 1]?.card.date ?? -Infinity;
-	const nextYear = timelineCards[index]?.card.date ?? Infinity;
+	const previousYear = timelineCards[index - 1]?.date ?? -Infinity;
+	const nextYear = timelineCards[index]?.date ?? Infinity;
 	const correct = previousYear <= card.date && card.date <= nextYear;
 
 	if (!correct) {
 		strikeIcons[strikes].classList.add("active");
 		strikes++;
-
-		if (strikes < maxStrikes) {
-			feedback.textContent = `Strike ${strikes}: Richtiges Jahr: ${card.date}.`;
-			showNextCard();
-			return;
-		}
+		revealStrike(handCard, index, keyboard);
+		return;
 	}
 
-	timelineCards.splice(index, 0, { card, misplaced: !correct });
-	renderTimeline(!correct);
-	feedback.textContent = correct ? `Richtig eingeordnet (${card.date}).` : "Dritter Strike. Spiel beendet.";
-
-	if (correct) {
-		points++;
-		showNextCard();
-	} else {
-		finishGame();
-	}
+	timelineCards.splice(index, 0, card);
+	renderTimeline();
+	feedback.textContent = `Richtig eingeordnet (${card.date}).`;
+	points++;
+	showNextCard();
 
 	const placedCard = timeline.querySelectorAll(".card")[index];
 	centerCard(timeline, placedCard, handVisible ? "auto" : undefined);
 
 	if (keyboard) {
-		const nextButton = correct ? placedCard.previousElementSibling : cardStack.querySelector("#newGame");
-		nextButton.focus({ preventScroll: correct });
+		placedCard.previousElementSibling.focus({ preventScroll: true });
 	}
 
 	if (handVisible) {
@@ -209,7 +239,7 @@ function startGame(keyboard = false) {
 	strikes = 0;
 	shufflesLeft = maxShuffles;
 	highScore = Math.max(highScore, readHighScore());
-	timelineCards.splice(0, timelineCards.length, { card: drawCard(), misplaced: false });
+	timelineCards.splice(0, timelineCards.length, drawCard());
 
 	for (const icon of strikeIcons) {
 		icon.classList.remove("active");
@@ -237,11 +267,6 @@ function init() {
 		}
 	});
 
-	cardStack.addEventListener("click", (event) => {
-		if (event.target.id === "newGame") {
-			startGame(event.detail === 0);
-		}
-	});
 	shuffleButton.addEventListener("click", () => {
 		shufflesLeft--;
 		renderShuffle();

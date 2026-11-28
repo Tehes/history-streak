@@ -4,7 +4,7 @@
 
 History Streak is a solo browser game about placing historical events on a timeline.
 
-**[Play History Streak](https://tehes.github.io/history-streak/)** 
+**[Play History Streak](https://tehes.github.io/history-streak/)**
 
 ---
 
@@ -14,9 +14,9 @@ History Streak is a solo browser game about placing historical events on a timel
    runs out, it is shuffled again and events can repeat.
 2. Click a plus on the timeline to place the current card. Place older events to the left and newer events to the
    right. Cards from the same year can go in either order.
-3. Each correct placement reveals the year and a source link, earns one point, and brings up the next card. The first
-   two mistakes reveal the year and bring up the next card. The third mistake ends the run. The card stays in the chosen
-   gap and its year is shown in red.
+3. Each correct placement reveals the year and a source link, earns one point, and brings up the next card. Each mistake
+   reveals the year in red and a source link on the current card. Select **Weiter** after either of the first two
+   mistakes to draw the next card. The third mistake ends the run.
 4. Use the shuffle button beside the current card to draw a replacement without a strike. You can do this three times
    per run.
 5. Review your score and your high score, which is saved in your browser. Select **Neues Spiel** to start another run.

@@ -95,7 +95,7 @@ function showNextCard(excludedCard) {
 	element.querySelector("time").remove();
 	element.querySelector(".source").remove();
 	cardStack.replaceChildren(element);
-	progress.textContent = `${points} richtig · Highscore: ${highScore}`;
+	progress.textContent = `Score: ${points} · Highscore: ${highScore}`;
 }
 
 function renderShuffle() {
@@ -115,7 +115,7 @@ function finishGame() {
 		}
 	}
 
-	progress.textContent = `${points} richtig · ${newHighScore ? "Neuer Highscore" : "Highscore"}: ${highScore}`;
+	progress.textContent = `Score: ${points} · ${newHighScore ? "Neuer Highscore" : "Highscore"}: ${highScore}`;
 	cardStack.replaceChildren(newGameTemplate.content.cloneNode(true));
 	renderShuffle();
 }

@@ -1,0 +1,54 @@
+# History Streak Card Guide
+
+History Streak combines familiar events with surprising stories. Milestones like the Moon landing anchor the
+timeline, while unusual events test the player’s sense of when things happened. In the story of the first purchase
+made with a barcode scan, the pack of chewing gum is what sticks in your mind. The barcode helps place the event
+in time.
+
+## Choosing Events
+
+- **Why does the event matter historically?** Say what it made possible, what it revealed, or what changed as a
+  result. The impact can be on everyday life, a region, or a field. The end of an era, a political turning point,
+  or a newly established right can also make a good card. For a first, focus on what it changed or demonstrated.
+- **What helps players place the event in time?** Even an unusual event should offer a clue, such as a familiar
+  person, a technology, or some historical context. The clue can narrow down the period while leaving the exact
+  year open.
+- **Which moment tells the story best?** For an invention, it is often the first demonstration, the start of sales,
+  or the first practical use. A patent filing can work if it was the turning point. For an anniversary, look for
+  the original event.
+- **Where are the gaps in the deck?** Review how existing events and familiar milestones are distributed across
+  periods, then use that to focus the next search. For periods with few anchors, start with well-known turning
+  points that help players place other cards. Consider which regions and topics appear infrequently. When two
+  proposals are equally strong, favor the one that fills a gap.
+
+## Card Text and Sources
+
+Each card describes one event. Follow the [writing and layout rules in the README](../README.md#writing-cards).
+Store the verified year as a number in `date`, the card text in `desc`, and a link that supports the specific
+event and year in `source`. For claims about a first, the source must also support the scope, such as “in Germany”
+or “in regular operation.” If several years are possible, identify the specific moment first, then verify its year.
+
+## Finding Events Through Wikipedia
+
+The Wikipedia On This Day API can help find new events by calendar date. Use `year` and `text` as a starting point
+and consider the articles linked under `pages[].content_urls.desktop.page` as possible sources. Choose an article
+based on what it substantiates about the event. Cite a more suitable primary source when available. The game loads
+its deck from [data/dates.json](../data/dates.json).
+
+[Example request for November 28](https://de.wikipedia.org/api/rest_v1/feed/onthisday/events/11/28)
+
+The feed lists the launch of Mariner 4 in 1964. The mission history points to another moment worth a card. In 1965,
+the probe returned the first close-up images of Mars. The images make the scientific breakthrough tangible. For
+this card, use the year and source from the mission history. [NASA’s Mariner 4 mission page](https://science.nasa.gov/mission/mariner-4/)
+
+## Reviewing and Approving Proposals
+
+1. Read the current deck, identify periods with few anchors, and look for candidates in those periods. Focus on a
+   particular region or topic as well if useful.
+2. Check each event against the deck, including entries with different wording. Use a suitable source to verify
+   what makes each event historically significant and whether the source supports the year and the claim on the card.
+   Flag open questions and check how the text wraps using the rules in the README.
+3. Present a short, numbered list for selection. Include the year, card text, and source for each proposal. Briefly
+   explain why the event matters and how players can place it in time without knowing the exact year. If a proposal
+   came from the API, include the original entry as well.
+4. Add each card to `data/dates.json` only after it has been explicitly approved.

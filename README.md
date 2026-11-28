@@ -45,6 +45,10 @@ it. At the minimum portrait viewport width of **390 CSS pixels**, the card measu
 full description must fit without scrolling even when the year and source link are visible. Judge length by how the
 text wraps.
 
+Use the [card guide](docs/card-guide.md) to find events for new cards, verify the year and source, and get each
+proposal approved before adding it to the deck. The writing and layout rules above apply to both new cards and
+revisions to existing cards.
+
 ---
 
 ## License

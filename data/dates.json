@@ -1,8 +1,8 @@
 [
 	{
 		"date": 105,
-		"desc": "Laut chinesischer Chronik stellt Cai Lun am Kaiserhof verbessertes Schreibpapier vor.",
-		"source": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/woman-who-invented-notepaper-towards-a-comparative-historiography-of-paper-and-print/F4EDF2184F186400C08920F227007F29"
+		"desc": "Laut chinesischer Chronik stellt Cai Lun am Kaiserhof verbessertes Schreibpapier vor. Es lässt sich aus Baumrinde und alten Stoffen herstellen.",
+		"source": "https://commons.princeton.edu/rbwg/wp-content/uploads/sites/141/2019/09/History-of-the-Book-in-China.pdf"
 	},
 	{
 		"date": 200,
@@ -16,7 +16,7 @@
 	},
 	{
 		"date": 1066,
-		"desc": "Wilhelm der Eroberer wird nach seinem Sieg in England zum König der Engländer gekrönt.",
+		"desc": "Nach der Eroberung Englands wird Wilhelm der Eroberer zum König gekrönt. Damit beginnt die normannische Herrschaft über England.",
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_I._(England)"
 	},
 	{
@@ -31,7 +31,7 @@
 	},
 	{
 		"date": 1327,
-		"desc": "In Lincoln wird dem Parlament der Tod des abgesetzten englischen Königs Eduard II. bekannt gegeben.",
+		"desc": "Dem Parlament in Lincoln wird der Tod Eduards II. gemeldet. Wie der abgesetzte König in Gefangenschaft zu Tode kommt, bleibt umstritten.",
 		"source": "https://de.wikipedia.org/wiki/Eduard_II._(England)#Gefangenschaft_und_Tod"
 	},
 	{
@@ -41,27 +41,27 @@
 	},
 	{
 		"date": 1454,
-		"desc": "Auf dem Frankfurter Reichstag werden Probeseiten der gedruckten Gutenberg-Bibel gezeigt.",
+		"desc": "Auf dem Frankfurter Reichstag sind Probeseiten der Gutenberg-Bibel zu sehen. Der Druck mit beweglichen Metalllettern ermöglicht hohe Auflagen.",
 		"source": "https://digitale-sammlungen.de/de/gutenberg-bibel"
 	},
 	{
 		"date": 1492,
-		"desc": "Auf seiner ersten Atlantikfahrt geht Christoph Kolumbus auf einer Insel der Bahamas an Land.",
+		"desc": "Christoph Kolumbus landet auf den Bahamas. Seine Reisen leiten die dauerhafte europäische Kolonisierung Amerikas ein.",
 		"source": "https://de.wikipedia.org/wiki/Christoph_Kolumbus"
 	},
 	{
 		"date": 1516,
-		"desc": "Die bayerischen Herzöge schreiben in ihrer Landesordnung vor, welche Zutaten zum Bierbrauen verwendet werden dürfen.",
+		"desc": "Die bayerische Landesordnung schreibt vor, dass Bier nur aus Gerste, Hopfen und Wasser gebraut werden darf.",
 		"source": "https://de.wikipedia.org/wiki/Reinheitsgebot#Die_Bayerische_Landesordnung_von_1516"
 	},
 	{
 		"date": 1517,
-		"desc": "Martin Luther schickt seine 95 Thesen zum Ablasshandel an den Erzbischof Albrecht von Brandenburg.",
-		"source": "https://de.wikipedia.org/wiki/95_Thesen"
+		"desc": "Martin Luther schickt seine 95 Thesen zum Ablasshandel an den Erzbischof von Mainz. Die Debatte stößt die Reformation an.",
+		"source": "https://www.luthermuseen.de/news/hat-er-oder-hat-er-nicht"
 	},
 	{
 		"date": 1503,
-		"desc": "In einer handschriftlichen Randnotiz hält Agostino Vespucci fest, wer Leonardo da Vinci für die „Mona Lisa“ Modell sitzt.",
+		"desc": "Agostino Vespucci notiert, dass Leonardo Lisa del Giocondo porträtiert. Die Randnotiz hilft, das Modell der „Mona Lisa“ zu identifizieren.",
 		"source": "https://www.uni-heidelberg.de/presse/ruca/ruca08-3/mona.html"
 	},
 	{
@@ -71,7 +71,7 @@
 	},
 	{
 		"date": 1587,
-		"desc": "Maria Stuart wird nach 18-jähriger Gefangenschaft hingerichtet.",
+		"desc": "Maria Stuart wird nach 18 Jahren Gefangenschaft hingerichtet. Mit ihr stirbt eine Rivalin Elisabeths I. um den englischen Thron.",
 		"source": "https://de.wikipedia.org/wiki/Maria_Stuart"
 	},
 	{
@@ -81,12 +81,12 @@
 	},
 	{
 		"date": 1602,
-		"desc": "Die Niederländische Ostindien-Kompanie finanziert sich bei ihrer Gründung durch die Ausgabe von Aktien.",
+		"desc": "Die Niederländische Ostindien-Kompanie gibt bei ihrer Gründung Aktien aus. So können sich auch Privatleute am Handel mit Asien beteiligen.",
 		"source": "https://de.wikipedia.org/wiki/Niederl%C3%A4ndische_Ostindien-Kompanie"
 	},
 	{
 		"date": 1617,
-		"desc": "Pocahontas nimmt am englischen Königshof in London an einem Maskenfest Jakobs I. teil.",
+		"desc": "Pocahontas nimmt in London an einem Maskenfest Jakobs I. teil. Die Virginia Company wirbt mit ihrer Reise um Geld für die Kolonie.",
 		"source": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/"
 	},
 	{
@@ -101,27 +101,27 @@
 	},
 	{
 		"date": 1530,
-		"desc": "Der Drucker Robert Estienne setzt im Französischen den Akut auf ein geschlossenes e am Wortende.",
+		"desc": "Der Drucker Robert Estienne kennzeichnet das geschlossene e am Ende französischer Wörter mit einem Akzent, wie heute in „café“.",
 		"source": "https://www.guichetdusavoir.org/question/voir/50382"
 	},
 	{
 		"date": 1654,
-		"desc": "Otto von Guericke führt beim Reichstag in Regensburg Experimente zur Wirkung des Luftdrucks vor.",
-		"source": "https://de.wikipedia.org/wiki/Otto_von_Guericke#Leistung"
+		"desc": "Auf dem Regensburger Reichstag zeigt Otto von Guericke mit seiner Luftpumpe, dass sich künstlich ein Vakuum erzeugen lässt.",
+		"source": "https://www.deutsche-biographie.de/gnd11854330X.html"
 	},
 	{
 		"date": 1653,
-		"desc": "Jean-Jacques Renouard de Villayer lässt für die Pariser Stadtpost Briefkästen aufstellen.",
+		"desc": "Jean-Jacques Renouard de Villayer richtet in Paris eine Stadtpost ein. Briefe lassen sich in öffentliche Kästen einwerfen.",
 		"source": "https://patrimonia.nantes.fr/fiches-encyclopediques/jean-jacques-renouard-de-villayer-1607-1691/"
 	},
 	{
 		"date": 1884,
-		"desc": "Auf der Internationalen Meridiankonferenz wird der Meridian von Greenwich zum gemeinsamen Nullmeridian bestimmt.",
+		"desc": "Eine internationale Konferenz legt Greenwich als gemeinsamen Nullpunkt fest, von dem aus geografische Längengrade gezählt werden.",
 		"source": "https://de.wikipedia.org/wiki/Nullmeridian"
 	},
 	{
 		"date": 1671,
-		"desc": "Thomas Blood versucht, die englischen Kronjuwelen aus dem Tower of London zu stehlen.",
+		"desc": "Als Geistlicher verkleidet erschleicht sich Thomas Blood das Vertrauen des Wärters im Tower of London. Sein Versuch, die Kronjuwelen zu stehlen, scheitert.",
 		"source": "https://de.wikipedia.org/wiki/Thomas_Blood"
 	},
 	{
@@ -131,32 +131,32 @@
 	},
 	{
 		"date": 1720,
-		"desc": "Nach einem Ansturm auf die französische Banque Royale stellt die Bank ihre Zahlungen ein.",
+		"desc": "In Frankreich wollen Kunden ihre Banknoten gegen Münzen eintauschen. Die Banque Royale kann den Ansturm nicht bedienen und stellt ihre Zahlungen ein.",
 		"source": "https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde"
 	},
 	{
 		"date": 1760,
-		"desc": "Der Abbé Charles-Michel de l’Épée beginnt, zwei gehörlose Schwestern mithilfe von Gebärden zu unterrichten.",
+		"desc": "Charles-Michel de l’Épée unterrichtet zwei gehörlose Schwestern mit Gebärden. Aus diesem Unterricht entwickelt sich eine Schule für Gehörlose.",
 		"source": "https://de.wikipedia.org/wiki/Charles-Michel_de_l%E2%80%99Ep%C3%A9e"
 	},
 	{
 		"date": 1756,
-		"desc": "Im Londoner „Magasin des enfants“ erscheint Jeanne-Marie Leprince de Beaumonts Fassung von „Die Schöne und das Biest“.",
+		"desc": "Jeanne-Marie Leprince de Beaumont veröffentlicht „Die Schöne und das Biest“. Ihre Fassung wird zur bekanntesten Version des Märchens.",
 		"source": "https://de.wikipedia.org/wiki/Jeanne-Marie_Leprince_de_Beaumont"
 	},
 	{
 		"date": 1769,
-		"desc": "Der französische Schriftsteller Restif de la Bretonne veröffentlicht sein Buch „Le Pornographe“.",
-		"source": "https://de.wikipedia.org/wiki/Nicolas_Edme_Restif_de_la_Bretonne"
+		"desc": "Restif de la Bretonne veröffentlicht „Le Pornographe“. Das Buch ist ein Reformvorschlag, wie der Staat die Prostitution regeln soll.",
+		"source": "https://www.retifdelabretonne.net/revue-des-oeuvres-de-retif"
 	},
 	{
 		"date": 1776,
-		"desc": "Dreizehn britische Kolonien in Nordamerika erklären ihre Unabhängigkeit von Großbritannien.",
+		"desc": "Dreizehn britische Kolonien in Nordamerika erklären ihre Unabhängigkeit. Aus ihnen gehen die Vereinigten Staaten hervor.",
 		"source": "https://www.archives.gov/milestone-documents/declaration-of-independence"
 	},
 	{
 		"date": 1789,
-		"desc": "Beginn der Französischen Revolution",
+		"desc": "Eine Menschenmenge stürmt in Paris die Bastille, ein Gefängnis des Königs. Der Sturm wird zum Symbol der Französischen Revolution.",
 		"source": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Revolution"
 	},
 	{
@@ -166,8 +166,8 @@
 	},
 	{
 		"date": 1921,
-		"desc": "Der britische Zauberkünstler P. T. Selbit führt den Bühnentrick von der zersägten Jungfrau vor.",
-		"source": "https://de.wikipedia.org/wiki/Zers%C3%A4gte_Jungfrau"
+		"desc": "In London führt P. T. Selbit die Illusion der zersägten Jungfrau erstmals öffentlich vor. Sie wird zum Klassiker der Bühnenmagie.",
+		"source": "https://magic.museum/stories/history-of-sawing-a-woman-in-half"
 	},
 	{
 		"date": 1799,
@@ -181,17 +181,17 @@
 	},
 	{
 		"date": 1804,
-		"desc": "Napoleon Bonaparte krönt sich selbst zum Kaiser.",
-		"source": "https://de.wikipedia.org/wiki/Kaiserkr%C3%B6nung_Napoleons_I."
+		"desc": "Napoleon Bonaparte krönt sich selbst zum Kaiser der Franzosen. Aus der Republik ist ein erbliches Kaiserreich geworden.",
+		"source": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-consecration-and-coronation"
 	},
 	{
 		"date": 1815,
-		"desc": "Napoleon kehrt aus der Verbannung zurück und wird bei Waterloo besiegt.",
+		"desc": "Napoleons Niederlage bei Waterloo beendet seine Herrschaft der Hundert Tage. Er wird nach St. Helena verbannt.",
 		"source": "https://de.wikipedia.org/wiki/Schlacht_bei_Waterloo"
 	},
 	{
 		"date": 1818,
-		"desc": "Mary Shelleys Roman „Frankenstein“ erscheint zunächst anonym.",
+		"desc": "Mary Shelleys „Frankenstein“ erscheint anonym. Der Roman über einen Forscher, der aus toter Materie Leben schafft, wird zum Vorbild für Science-Fiction.",
 		"source": "https://de.wikipedia.org/wiki/Frankenstein_(Roman)"
 	},
 	{
@@ -226,7 +226,7 @@
 	},
 	{
 		"date": 1843,
-		"desc": "Friedrich Gottlob Keller gelingt es, aus Holzschliff und Lumpen Papier herzustellen.",
+		"desc": "Friedrich Gottlob Keller stellt Papier aus Holzschliff und Lumpen her. Das Verfahren ermöglicht später die Massenproduktion von günstigem Papier.",
 		"source": "https://de.wikipedia.org/wiki/Friedrich_Gottlob_Keller"
 	},
 	{
@@ -241,17 +241,17 @@
 	},
 	{
 		"date": 1847,
-		"desc": "Heinrich Hoffmanns Kinderbuch erscheint ab der vierten Auflage unter dem Titel „Struwwelpeter“.",
-		"source": "https://de.wikipedia.org/wiki/Struwwelpeter"
+		"desc": "Heinrich Hoffmanns Bildergeschichten erscheinen unter dem Titel „Struwwelpeter“. Darunter sind die Geschichten vom Daumenlutscher und vom Suppen-Kaspar.",
+		"source": "https://www.gnm.de/objekte/urmanuskript-des-struwwelpeters"
 	},
 	{
 		"date": 1848,
-		"desc": "Beginn des kalifornischen Goldrauschs",
+		"desc": "Ein Goldfund an einer Sägemühle löst den kalifornischen Goldrausch aus. Zehntausende machen sich auf den Weg nach Kalifornien.",
 		"source": "https://de.wikipedia.org/wiki/Kalifornischer_Goldrausch"
 	},
 	{
 		"date": 1848,
-		"desc": "Mexiko tritt im Vertrag von Guadalupe Hidalgo große Teile seines Staatsgebiets an die USA ab.",
+		"desc": "Der Vertrag von Guadalupe Hidalgo beendet den Krieg zwischen Mexiko und den USA. Mexiko tritt unter anderem das heutige Kalifornien ab.",
 		"source": "https://de.wikipedia.org/wiki/Vertrag_von_Guadalupe_Hidalgo"
 	},
 	{
@@ -266,12 +266,12 @@
 	},
 	{
 		"date": 1846,
-		"desc": "Nahe Baku stößt erstmals eine Bohrung erfolgreich auf Erdöl.",
+		"desc": "Eine Erdölbohrung bei Baku ist erfolgreich. In der Region folgen Hunderte weiterer Bohrungen und der Aufbau einer Erdölindustrie.",
 		"source": "https://www.history.alberta.ca/EnergyHeritage/oil/pre-modern-global-history/early-human-pre-industrial-history/baku-azerbaijan.aspx"
 	},
 	{
 		"date": 1855,
-		"desc": "Ernst Litfaß lässt in Berlin die ersten Litfaßsäulen aufstellen.",
+		"desc": "Ernst Litfaß lässt in Berlin die ersten Litfaßsäulen aufstellen. Öffentliche Plakate bekommen damit einen festen Platz im Straßenbild.",
 		"source": "https://de.wikipedia.org/wiki/Litfa%C3%9Fs%C3%A4ule"
 	},
 	{
@@ -281,27 +281,27 @@
 	},
 	{
 		"date": 1861,
-		"desc": "Johann Philipp Reis stellt sein Telephon vor.",
-		"source": "https://de.wikipedia.org/wiki/Philipp_Reis"
+		"desc": "Johann Philipp Reis führt sein Telephon vor. Per Draht überträgt es Gesang aus einem rund 100 Meter entfernten Gebäude.",
+		"source": "https://www.mfk-frankfurt.de/wp-content/uploads/20240111_Presseinformation_Todestag_Philipp_Reis-1.pdf"
 	},
 	{
 		"date": 1853,
-		"desc": "Eine Rohrpost verbindet in London die Börse mit dem zentralen Telegrafenamt.",
+		"desc": "Eine Rohrpost verbindet die Londoner Börse mit dem Telegrafenamt. Nachrichten reisen in Kapseln durch ein Rohr.",
 		"source": "https://de.wikipedia.org/wiki/Rohrpost"
 	},
 	{
 		"date": 1863,
-		"desc": "Der englische Fußballverband nimmt eine Abseitsregel in sein Regelwerk auf.",
+		"desc": "Der englische Fußballverband führt eine Abseitsregel ein. Wer bei einem Pass des eigenen Teams vor dem Ball steht, darf ihn nicht spielen.",
 		"source": "https://de.wikipedia.org/wiki/Abseitsregel"
 	},
 	{
 		"date": 1864,
-		"desc": "Der Chemiker Lothar Meyer veröffentlicht eine frühe Fassung des Periodensystems.",
-		"source": "https://de.wikipedia.org/wiki/Lothar_Meyer"
+		"desc": "In einer frühen Fassung des Periodensystems ordnet Lothar Meyer 28 Elemente danach, wie viele Bindungen ihre Atome eingehen können.",
+		"source": "https://lucienne.ens.psl.eu/s/lucienne/page/les-premieres-classifications-periodiques"
 	},
 	{
 		"date": 1866,
-		"desc": "Werner von Siemens entdeckt das dynamoelektrische Prinzip und baut eine Dynamomaschine.",
+		"desc": "Werner von Siemens baut einen Dynamo, der seine Elektromagnete mit selbst erzeugtem Strom versorgt. Das ebnet den Weg für große Stromgeneratoren.",
 		"source": "https://www.siemens.com/sv-se/company/history-heritage/history-timeline/"
 	},
 	{
@@ -311,42 +311,42 @@
 	},
 	{
 		"date": 1870,
-		"desc": "Das Gummi-Kondom wird serienmäßig hergestellt.",
+		"desc": "Kondome aus Gummi werden in Serie gefertigt. Die frühen Modelle sind etwa zwei Millimeter dick und haben eine Naht.",
 		"source": "https://de.wikipedia.org/wiki/Kondom"
 	},
 	{
 		"date": 1873,
-		"desc": "Levi Strauss und Jacob Davis erhalten ein Patent auf Arbeitshosen mit Nieten.",
+		"desc": "Levi Strauss und Jacob Davis lassen Arbeitshosen mit Nieten patentieren. Die Nieten verstärken beanspruchte Stellen wie die Taschenecken.",
 		"source": "https://de.wikipedia.org/wiki/Jeans"
 	},
 	{
 		"date": 1876,
-		"desc": "Robert Koch beschreibt den Lebenszyklus des Milzbranderregers.",
+		"desc": "Robert Koch zeigt am Beispiel des Milzbrands, dass ein bestimmtes Bakterium eine bestimmte Krankheit auslösen kann.",
 		"source": "https://de.wikipedia.org/wiki/Robert_Koch"
 	},
 	{
 		"date": 1876,
-		"desc": "Im Londoner Hauptpostamt wird ein früher Paternoster für den Pakettransport eingebaut.",
+		"desc": "Im Londoner Hauptpostamt befördert ein früher Paternoster Pakete in Fächern, die ohne Halt im Kreis laufen.",
 		"source": "https://de.wikipedia.org/wiki/Paternosteraufzug"
 	},
 	{
 		"date": 1881,
-		"desc": "Eine von Werner von Siemens gebaute elektrische Straßenbahn nimmt in Lichterfelde bei Berlin den Probebetrieb auf.",
+		"desc": "In Lichterfelde bei Berlin nimmt eine der ersten elektrischen Straßenbahnen den Betrieb auf. Der Strom für die Wagen fließt durch die Schienen.",
 		"source": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn"
 	},
 	{
 		"date": 1899,
-		"desc": "Der Name Aspirin wird als Warenzeichen eingetragen.",
+		"desc": "Bayer lässt den Namen „Aspirin“ eintragen und bringt Acetylsalicylsäure als Arzneimittel gegen Schmerzen und Fieber auf den Markt.",
 		"source": "https://de.wikipedia.org/wiki/Acetylsalicyls%C3%A4ure"
 	},
 	{
 		"date": 1882,
-		"desc": "Baubeginn der Sagrada Família",
+		"desc": "In Barcelona beginnt der Bau der Sagrada Família. Die Kirche wird zu Antoni Gaudís Lebenswerk und bleibt über ein Jahrhundert lang eine Baustelle.",
 		"source": "https://de.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
 	},
 	{
 		"date": 1883,
-		"desc": "Unter Reichskanzler Otto von Bismarck wird die gesetzliche Krankenversicherung für Arbeiter eingeführt.",
+		"desc": "Das Deutsche Reich führt die gesetzliche Krankenversicherung für Arbeiter ein. Sie deckt unter anderem ärztliche Behandlung und Krankengeld ab.",
 		"source": "https://de.wikipedia.org/wiki/Sozialgesetzgebung"
 	},
 	{
@@ -356,7 +356,7 @@
 	},
 	{
 		"date": 1885,
-		"desc": "Gottlieb Daimler und Wilhelm Maybach bauen ihren Reitwagen mit Benzinmotor.",
+		"desc": "Gottlieb Daimler und Wilhelm Maybach bauen einen hölzernen Reitwagen mit Benzinmotor. Er gilt als Vorläufer des Motorrads.",
 		"source": "https://de.wikipedia.org/wiki/Daimler-Reitwagen"
 	},
 	{
@@ -371,13 +371,13 @@
 	},
 	{
 		"date": 1886,
-		"desc": "Carl Benz meldet seinen Motorwagen zum Patent an.",
+		"desc": "Carl Benz meldet einen Dreiradwagen zum Patent an, den er eigens für den Antrieb mit einem Benzinmotor konstruiert hat.",
 		"source": "https://de.wikipedia.org/wiki/Benz_Patent-Motorwagen_Nummer_1"
 	},
 	{
 		"date": 1887,
-		"desc": "Emil Berliner meldet ein Patent auf die Schallplatte an.",
-		"source": "https://de.wikipedia.org/wiki/Emil_Berliner"
+		"desc": "Emil Berliner erhält ein Patent für sein Grammophon. Die späteren flachen Schallplatten lassen sich in großen Stückzahlen vervielfältigen.",
+		"source": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/"
 	},
 	{
 		"date": 1888,
@@ -386,12 +386,12 @@
 	},
 	{
 		"date": 1897,
-		"desc": "Rudolf Diesel stellt in München einen funktionsfähigen Dieselmotor vor.",
+		"desc": "Rudolf Diesel stellt einen Motor vor, in dem sich der Kraftstoff durch die Hitze stark verdichteter Luft selbst entzündet.",
 		"source": "https://de.wikipedia.org/wiki/Dieselmotor"
 	},
 	{
 		"date": 1890,
-		"desc": "Bei der US-Volkszählung werden die Daten mit Herman Holleriths Lochkartenmaschinen ausgewertet.",
+		"desc": "Bei der US-Volkszählung lesen Herman Holleriths Maschinen Angaben von Lochkarten. So lassen sich Millionen Datensätze maschinell auszählen.",
 		"source": "https://de.wikipedia.org/wiki/Herman_Hollerith"
 	},
 	{
@@ -406,7 +406,7 @@
 	},
 	{
 		"date": 1891,
-		"desc": "Otto Lilienthal unternimmt mit seinem Derwitzer Apparat die ersten Gleitflüge.",
+		"desc": "Otto Lilienthal unternimmt mit seinem Derwitzer Gleiter wiederholt kontrollierte Flüge. Er steuert, indem er sein Gewicht verlagert.",
 		"source": "https://de.wikipedia.org/wiki/Otto_Lilienthal"
 	},
 	{
@@ -416,7 +416,7 @@
 	},
 	{
 		"date": 1895,
-		"desc": "Der Physiker Wilhelm Conrad Röntgen entdeckt die Röntgenstrahlung.",
+		"desc": "Wilhelm Conrad Röntgen entdeckt eine Strahlung, die durch Gewebe dringt. Auf einer Aufnahme werden die Knochen einer Hand sichtbar.",
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_Conrad_R%C3%B6ntgen"
 	},
 	{
@@ -431,12 +431,12 @@
 	},
 	{
 		"date": 1902,
-		"desc": "Der Bosch-Ingenieur Gottlob Honold stellt einen Hochspannungsmagnetzünder mit Zündkerze vor.",
+		"desc": "Gottlob Honold entwickelt für Bosch einen Magnetzünder mit Zündkerze. Damit lassen sich auch schnell laufende Benzinmotoren zuverlässig zünden.",
 		"source": "https://www.bosch.com/de/stories/1886-1905-von-der-ersten-werkstatt-zur-fabrik/"
 	},
 	{
 		"date": 1903,
-		"desc": "Der Glastechniker Reinhold Burger erhält ein Patent auf seine Isolierflasche.",
+		"desc": "Reinhold Burger lässt eine doppelwandige Isolierflasche patentieren. Ein Vakuum zwischen den Wänden hält Getränke länger warm oder kalt.",
 		"source": "https://de.wikipedia.org/wiki/Reinhold_Burger"
 	},
 	{
@@ -446,7 +446,7 @@
 	},
 	{
 		"date": 1914,
-		"desc": "Josef Friedrich Schmidts Brettspiel „Mensch ärgere Dich nicht“ kommt in Serie.",
+		"desc": "„Mensch ärgere Dich nicht“ geht in Serie. Der Erfinder Josef Friedrich Schmidt verschenkt die ersten 3.000 Exemplare an Lazarette.",
 		"source": "https://www.schmidtspiele.de/details-93/110-jahre-mensch-aergere-dich-nicht-r-das-deutsche-gesellschaftsspiel-feiert-im-jahr-2024-jubilaeum.html"
 	},
 	{
@@ -456,27 +456,27 @@
 	},
 	{
 		"date": 1907,
-		"desc": "Ottomar Heinsius von Mayenburg beginnt in Dresden mit der Herstellung seiner Zahnpasta Chlorodont.",
-		"source": "https://de.wikipedia.org/wiki/Ottomar_von_Mayenburg"
+		"desc": "In Dresden beginnt die Herstellung von Chlorodont, einer Zahnpasta aus der Tube. Sie wird später zum Massenprodukt.",
+		"source": "https://www.emuseum.uni-tuebingen.de/objects/36242/der-werdegang-einer-chlorodonttube"
 	},
 	{
 		"date": 1908,
-		"desc": "Melitta Bentz lässt ihren Kaffeefilter mit Filterpapier als Gebrauchsmuster schützen.",
-		"source": "https://de.wikipedia.org/wiki/Melitta_Bentz"
+		"desc": "Melitta Bentz lässt ihren Kaffeefilter schützen. Beim Aufbrühen hält Papier in einem durchlöcherten Gefäß den Kaffeesatz zurück.",
+		"source": "https://www.dpma.de/english/our_office/publications/ingeniouswomen/110jahrekaffeefilter/index.html"
 	},
 	{
 		"date": 1881,
-		"desc": "In Berlin geht der erste sogenannte Fernsprechkiosk in Betrieb.",
+		"desc": "In Berlin öffnet der erste öffentliche Fernsprechkiosk der Stadt. Gegen Gebühr kann man auch ohne eigenen Anschluss telefonieren.",
 		"source": "https://de.wikipedia.org/wiki/Telefonzelle_(Deutschland)"
 	},
 	{
 		"date": 1914,
-		"desc": "Beginn des Ersten Weltkriegs",
+		"desc": "Österreich-Ungarn erklärt Serbien den Krieg. Binnen Tagen geraten weitere europäische Großmächte in den Ersten Weltkrieg.",
 		"source": "https://de.wikipedia.org/wiki/Erster_Weltkrieg"
 	},
 	{
 		"date": 1915,
-		"desc": "Albert Einstein legt die endgültigen Feldgleichungen der allgemeinen Relativitätstheorie vor.",
+		"desc": "Albert Einstein legt die Gleichungen der allgemeinen Relativitätstheorie vor. Sie beschreiben Gravitation als Krümmung von Raum und Zeit.",
 		"source": "https://de.wikipedia.org/wiki/Allgemeine_Relativit%C3%A4tstheorie"
 	},
 	{
@@ -496,7 +496,7 @@
 	},
 	{
 		"date": 1918,
-		"desc": "Beginn der Pandemie der Spanischen Grippe",
+		"desc": "Die Spanische Grippe breitet sich gegen Ende des Ersten Weltkriegs aus. Unter ihren Opfern sind auffallend viele junge Erwachsene.",
 		"source": "https://de.wikipedia.org/wiki/Spanische_Grippe"
 	},
 	{
@@ -506,12 +506,12 @@
 	},
 	{
 		"date": 1920,
-		"desc": "In den USA tritt die landesweite Alkoholprohibition in Kraft.",
-		"source": "https://de.wikipedia.org/wiki/Prohibition_in_den_Vereinigten_Staaten"
+		"desc": "In den USA beginnt die landesweite Prohibition. Herstellung, Verkauf und Transport alkoholischer Getränke werden verboten.",
+		"source": "https://constitution.congress.gov/constitution/amendment-18/"
 	},
 	{
 		"date": 1919,
-		"desc": "Der deutsche Spielfilm „Anders als die Andern“ erzählt offen von der Liebe zwischen zwei Männern.",
+		"desc": "„Anders als die Andern“ erzählt von der Liebe zweier Männer. Der Film wendet sich gegen die Strafverfolgung homosexueller Männer.",
 		"source": "https://de.wikipedia.org/wiki/Anders_als_die_Andern_(1919)"
 	},
 	{
@@ -536,13 +536,13 @@
 	},
 	{
 		"date": 1925,
-		"desc": "Die von Oskar Barnack entwickelte Kleinbildkamera Leica I kommt in den Handel.",
+		"desc": "Die Leica I kommt in den Handel. Mit der kleinen Kamera lässt sich auf dem 35-mm-Film fotografieren, der aus dem Kino bekannt ist.",
 		"source": "https://de.wikipedia.org/wiki/Oskar_Barnack"
 	},
 	{
 		"date": 1928,
-		"desc": "Fritz Pfleumer meldet sein Verfahren zur Herstellung eines magnetischen Tonbands zum Patent an.",
-		"source": "https://de.wikipedia.org/wiki/Fritz_Pfleumer"
+		"desc": "Fritz Pfleumer meldet ein Tonband aus beschichtetem Papier zum Patent an. Darauf lassen sich Töne magnetisch aufzeichnen und wieder abspielen.",
+		"source": "https://www.deutsche-biographie.de/sfz95468.html"
 	},
 	{
 		"date": 1928,
@@ -551,12 +551,12 @@
 	},
 	{
 		"date": 1928,
-		"desc": "Auf der Internationalen Luftfahrtausstellung in Berlin wird Boykows automatische Flugzeugsteuerung vorgestellt.",
+		"desc": "Johann Boykow stellt auf der Berliner Luftfahrtausstellung einen frühen Autopiloten vor. Er soll Flugzeuge für Luftaufnahmen auf Kurs halten.",
 		"source": "https://www.deutsches-museum.de/assets/Verlag/Download/Kultur_und_Technik/1989/Kultur_Technik_1989_Heft2.pdf"
 	},
 	{
 		"date": 1929,
-		"desc": "Beginn der Weltwirtschaftskrise",
+		"desc": "An der New Yorker Börse brechen die Aktienkurse ein. Der Crash wird zum Symbol für den Beginn der Weltwirtschaftskrise.",
 		"source": "https://de.wikipedia.org/wiki/Weltwirtschaftskrise"
 	},
 	{
@@ -571,7 +571,7 @@
 	},
 	{
 		"date": 1930,
-		"desc": "Manfred von Ardenne gelingt in seinem Labor eine elektronische Fernsehübertragung mit einer Kathodenstrahlröhre.",
+		"desc": "Manfred von Ardenne überträgt im Labor ein Fernsehbild mit Kathodenstrahlröhren. Die Bildabtastung kommt ohne rotierende Scheibe aus.",
 		"source": "https://de.wikipedia.org/wiki/Manfred_von_Ardenne"
 	},
 	{
@@ -586,17 +586,17 @@
 	},
 	{
 		"date": 1930,
-		"desc": "Der Moskauer Chirurg Sergei Judin überträgt einem Patienten Blut eines Verstorbenen.",
-		"source": "https://asclepio.revistas.csic.es/index.php/asclepio/article/download/1117/1902/3511"
+		"desc": "Der Moskauer Chirurg Sergei Judin rettet einen Patienten mit einer Bluttransfusion von einem Verstorbenen.",
+		"source": "https://jamanetwork.com/journals/jama/article-abstract/1155765"
 	},
 	{
 		"date": 1933,
-		"desc": "Reichspräsident Paul von Hindenburg ernennt Adolf Hitler zum Reichskanzler.",
+		"desc": "Paul von Hindenburg ernennt Adolf Hitler zum Reichskanzler. Damit beginnt die Errichtung der NS-Diktatur.",
 		"source": "https://de.wikipedia.org/wiki/Machtergreifung"
 	},
 	{
 		"date": 1934,
-		"desc": "Hermann Kemper meldet seine Magnetschwebebahn zum Patent an.",
+		"desc": "Hermann Kemper meldet eine Bahn zum Patent an, deren Wagen von Magnetkräften getragen werden und berührungslos über der Fahrbahn schweben.",
 		"source": "https://de.wikipedia.org/wiki/Hermann_Kemper"
 	},
 	{
@@ -611,12 +611,12 @@
 	},
 	{
 		"date": 1936,
-		"desc": "Hans von Ohain beginnt bei den Heinkel-Flugzeugwerken mit der Entwicklung eines Strahltriebwerks.",
+		"desc": "Hans von Ohain beginnt bei Heinkel mit der Entwicklung eines Strahltriebwerks. Es soll ein Flugzeug ohne Propeller antreiben.",
 		"source": "https://de.wikipedia.org/wiki/Hans_Joachim_Pabst_von_Ohain"
 	},
 	{
 		"date": 1936,
-		"desc": "Der von Henrich Focke entwickelte Hubschrauber Fw 61 absolviert seinen Erstflug.",
+		"desc": "Der von Henrich Focke entwickelte Hubschrauber Fw 61 hebt zum ersten Mal ab. Er kann auf der Stelle schweben und lässt sich gezielt steuern.",
 		"source": "https://de.wikipedia.org/wiki/Focke-Wulf_Fw_61"
 	},
 	{
@@ -641,17 +641,17 @@
 	},
 	{
 		"date": 1939,
-		"desc": "Beginn des Zweiten Weltkriegs in Europa mit dem deutschen Überfall auf Polen",
+		"desc": "Die deutsche Wehrmacht überfällt Polen. Damit beginnt der Zweite Weltkrieg in Europa.",
 		"source": "https://de.wikipedia.org/wiki/Zweiter_Weltkrieg"
 	},
 	{
 		"date": 1941,
-		"desc": "Konrad Zuse stellt seinen programmgesteuerten Rechner Z3 vor.",
+		"desc": "Konrad Zuse führt die Z3 vor. Die Maschine arbeitet Rechenprogramme, die auf gelochtem Film gespeichert sind, selbstständig ab.",
 		"source": "https://de.wikipedia.org/wiki/Zuse_Z3"
 	},
 	{
 		"date": 1945,
-		"desc": "Argentinien, Chile, Ecuador, Paraguay, Peru, Uruguay und Venezuela treten aufseiten der Alliierten in den Zweiten Weltkrieg ein.",
+		"desc": "Sieben südamerikanische Staaten treten den Alliierten bei, darunter Argentinien und Chile. Alle sieben gehören später zu den UN-Gründungsmitgliedern.",
 		"source": "https://open.bu.edu/server/api/core/bitstreams/26a0d6d7-5ee7-486f-8389-0906aa887042/content"
 	},
 	{
@@ -661,12 +661,12 @@
 	},
 	{
 		"date": 1945,
-		"desc": "Die Charta der Vereinten Nationen tritt in Kraft.",
+		"desc": "Die Charta der Vereinten Nationen tritt in Kraft. Die neue Organisation soll den Frieden sichern und Konflikte durch Zusammenarbeit lösen.",
 		"source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=1&mtdsg_no=I-1&src=TREATY"
 	},
 	{
 		"date": 1946,
-		"desc": "Louis Réard lässt seinen Bikini bei einer Modenschau in Paris vorführen.",
+		"desc": "Louis Réard lässt seinen Bikini in Paris vorführen. Der knappe Zweiteiler lässt den Bauchnabel frei und sorgt damit für Aufsehen.",
 		"source": "https://de.wikipedia.org/wiki/Bikini"
 	},
 	{
@@ -676,7 +676,7 @@
 	},
 	{
 		"date": 1951,
-		"desc": "Der Schweizer Ingenieur George de Mestral meldet seinen Klettverschluss in der Schweiz zum Patent an.",
+		"desc": "George de Mestral meldet einen Verschluss zum Patent an, bei dem winzige Haken in Schlaufen greifen. Vorbild sind Kletten, die an Stoff und Fell haften.",
 		"source": "https://www.velcro.com/original-thinking/our-timeline-of-innovation/"
 	},
 	{
@@ -691,13 +691,13 @@
 	},
 	{
 		"date": 1949,
-		"desc": "Mao Zedong ruft in Peking die Volksrepublik China aus.",
+		"desc": "Mao Zedong ruft in Peking die Volksrepublik China aus. Die Kommunisten haben im Bürgerkrieg weite Teile des Landes erobert.",
 		"source": "https://history.state.gov/milestones/1945-1952/chinese-rev"
 	},
 	{
 		"date": 1963,
-		"desc": "Rudolf Hells Firma stellt den Chromagraphen vor, einen Scanner für die Druckvorstufe.",
-		"source": "https://de.wikipedia.org/wiki/Rudolf_Hell"
+		"desc": "Der Chromagraph von Rudolf Hell zerlegt Farbfotos elektronisch in die einzelnen Druckfarben. Das erleichtert die Vorbereitung für den Farbdruck.",
+		"source": "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdlapi%2Fdownload&file_ID=11374&tlm_ID=3292"
 	},
 	{
 		"date": 1952,
@@ -711,22 +711,22 @@
 	},
 	{
 		"date": 1954,
-		"desc": "Adolf Dassler stattet die westdeutsche Fußballnationalmannschaft bei der Weltmeisterschaft mit Schraubstollenschuhen aus.",
-		"source": "https://de.wikipedia.org/wiki/Adolf_Dassler"
+		"desc": "Die westdeutsche Nationalelf trägt bei der WM Schuhe mit Schraubstollen. Die Stollen lassen sich wechseln und an den nassen Platz im Finale anpassen.",
+		"source": "https://sportmuseum.de/unser-museum/sammlung/Adidas-Fuballschuh-Argentinia--5-FIFA-Fussball-Weltmeisterschaft-1954-Schweiz"
 	},
 	{
 		"date": 1953,
-		"desc": "Erstbesteigung des Mount Everest",
+		"desc": "Edmund Hillary und Tenzing Norgay erreichen als erste Menschen nachweislich den Gipfel des Mount Everest.",
 		"source": "https://de.wikipedia.org/wiki/Mount_Everest"
 	},
 	{
 		"date": 1956,
-		"desc": "Die erste Ausgabe der Jugendzeitschrift „Bravo“ erscheint.",
+		"desc": "Die erste „Bravo“ erscheint als Zeitschrift für Film und Fernsehen. Aus dem Heft wird später ein Magazin für Jugendliche.",
 		"source": "https://de.wikipedia.org/wiki/Bravo_(deutsche_Zeitschrift)"
 	},
 	{
 		"date": 1956,
-		"desc": "IBM stellt mit der IBM 350 das erste Festplattenlaufwerk der Welt vor.",
+		"desc": "IBM stellt das erste Festplattenlaufwerk vor. Es speichert Daten auf Magnetscheiben, sodass einzelne Einträge direkt abrufbar sind.",
 		"source": "https://de.wikipedia.org/wiki/IBM_350"
 	},
 	{
@@ -736,28 +736,28 @@
 	},
 	{
 		"date": 1957,
-		"desc": "Die Prostituierte Rosemarie Nitribitt wird in Frankfurt am Main ermordet.",
+		"desc": "Die Frankfurter Prostituierte Rosemarie Nitribitt wird ermordet. Der Prozess endet später mit einem Freispruch und der Fall bleibt ungeklärt.",
 		"source": "https://de.wikipedia.org/wiki/Rosemarie_Nitribitt"
 	},
 	{
 		"date": 1957,
-		"desc": "Das Musical „West Side Story“ feiert am Broadway Premiere.",
+		"desc": "Das Musical „West Side Story“ hat am Broadway Premiere. Die Geschichte von Romeo und Julia spielt hier zwischen rivalisierenden New Yorker Straßengangs.",
 		"source": "https://www.westsidestory.com/notes-and-letters"
 	},
 	{
 		"date": 1957,
-		"desc": "Aus einer Bienenzucht in Brasilien entkommen Schwärme mit afrikanischen Bienenköniginnen.",
+		"desc": "Aus einer Bienenzucht in Brasilien entkommen Schwärme mit afrikanischen Königinnen. Ihre Nachkommen breiten sich über weite Teile Amerikas aus.",
 		"source": "https://de.wikipedia.org/wiki/Afrikanisierte_Honigbiene"
 	},
 	{
 		"date": 1958,
-		"desc": "Artur Fischer meldet einen Kunststoffspreizdübel zum Patent an.",
+		"desc": "Artur Fischer meldet einen Kunststoffdübel zum Patent an, der sich beim Eindrehen der Schraube in der Bohrung festklemmt.",
 		"source": "https://patents.google.com/patent/DE1097117"
 	},
 	{
 		"date": 1959,
-		"desc": "Volvo stattet seine ersten Autos serienmäßig mit Nils Bohlins Dreipunkt-Sicherheitsgurt aus.",
-		"source": "https://de.wikipedia.org/wiki/Nils_Bohlin"
+		"desc": "Volvo baut Nils Bohlins Dreipunktgurt erstmals serienmäßig ein. Ein einziger Gurt hält Becken und Oberkörper beim Aufprall zurück.",
+		"source": "https://www.volvocars.com/intl/media/press-releases/B9D7CD66A06448F7/"
 	},
 	{
 		"date": 1958,
@@ -766,7 +766,7 @@
 	},
 	{
 		"date": 1959,
-		"desc": "Kubas Diktator Fulgencio Batista flieht vor den Revolutionären um Fidel Castro.",
+		"desc": "Kubas Diktator Fulgencio Batista flieht. Die Revolutionäre um Fidel Castro übernehmen die Macht.",
 		"source": "https://de.wikipedia.org/wiki/Kubanische_Revolution"
 	},
 	{
@@ -776,7 +776,7 @@
 	},
 	{
 		"date": 1961,
-		"desc": "Beginn des Baus der Berliner Mauer",
+		"desc": "Die DDR riegelt die Grenze zu West-Berlin ab und beginnt mit dem Mauerbau. Damit versperrt sie einen der wichtigsten Fluchtwege in den Westen.",
 		"source": "https://de.wikipedia.org/wiki/Berliner_Mauer"
 	},
 	{
@@ -791,22 +791,22 @@
 	},
 	{
 		"date": 1961,
-		"desc": "Die Schering AG bringt ihre Antibabypille Anovlar in Westdeutschland und West-Berlin auf den Markt.",
+		"desc": "Mit Anovlar kommt die Antibabypille in Westdeutschland und West-Berlin auf den Markt. Sie erleichtert eine selbstbestimmte Familienplanung.",
 		"source": "https://de.wikipedia.org/wiki/Verh%C3%BCtungspille"
 	},
 	{
 		"date": 1962,
-		"desc": "Kubakrise",
+		"desc": "Die USA entdecken sowjetische Atomraketen auf Kuba. Die Konfrontation bringt beide Mächte an den Rand eines Atomkriegs.",
 		"source": "https://de.wikipedia.org/wiki/Kubakrise"
 	},
 	{
 		"date": 1962,
-		"desc": "Ein südafrikanisches Gericht verurteilt Nelson Mandela zu fünf Jahren Haft.",
+		"desc": "Der Apartheidgegner Nelson Mandela wird in Südafrika zu fünf Jahren Haft verurteilt. Das Regime wirft ihm unter anderem den Aufruf zum Streik vor.",
 		"source": "https://de.wikipedia.org/wiki/Nelson_Mandela"
 	},
 	{
 		"date": 1963,
-		"desc": "Tödliches Attentat auf John F. Kennedy",
+		"desc": "US-Präsident John F. Kennedy wird bei einer Fahrt durch Dallas erschossen. Sein Vizepräsident Lyndon B. Johnson übernimmt das Amt.",
 		"source": "https://de.wikipedia.org/wiki/Attentat_auf_John_F._Kennedy"
 	},
 	{
@@ -816,8 +816,8 @@
 	},
 	{
 		"date": 1961,
-		"desc": "Der Augenarzt Charles Campbell setzt einen Rubinlaser zur Behandlung ein.",
-		"source": "https://www.vagelos.columbia.edu/departments-centers/ophthalmology/about-us/our-history/milestones"
+		"desc": "Charles Campbell behandelt einen Tumor an der Netzhaut mit einem Rubinlaser. Der Eingriff zeigt, dass sich Gewebe im Auge gezielt mit Licht behandeln lässt.",
+		"source": "https://www.vagelos.columbia.edu/departments-centers/ophthalmology/about-us/our-history/collections/ruby-laser-prototype"
 	},
 	{
 		"date": 1964,
@@ -831,13 +831,13 @@
 	},
 	{
 		"date": 1967,
-		"desc": "Der erste Super Bowl",
+		"desc": "Im ersten Super Bowl treffen die Meister zweier US-Footballligen aufeinander. Die Green Bay Packers schlagen die Kansas City Chiefs.",
 		"source": "https://de.wikipedia.org/wiki/Super_Bowl_I"
 	},
 	{
 		"date": 1968,
-		"desc": "Der US-Bürgerrechtler Martin Luther King wird in Memphis ermordet.",
-		"source": "https://de.wikipedia.org/wiki/Martin_Luther_King"
+		"desc": "Der US-Bürgerrechtler Martin Luther King wird in Memphis ermordet. Sein Tod löst in vielen US-Städten Unruhen aus.",
+		"source": "https://www.justice.gov/crs/timeline-event/assassination-reverend-dr-martin-luther-king-jr"
 	},
 	{
 		"date": 1969,
@@ -846,33 +846,33 @@
 	},
 	{
 		"date": 1969,
-		"desc": "Helmut Gröttrup und Jürgen Dethloff melden in Deutschland ein grundlegendes Chipkartenpatent an.",
-		"source": "https://de.wikipedia.org/wiki/Chipkarte"
+		"desc": "Helmut Gröttrup und Jürgen Dethloff melden ein Chipkartenpatent an. Die Karte soll mit einem eingebauten Schaltkreis als elektronischer Schlüssel dienen.",
+		"source": "https://www.dpma.de/docs/postergalerie/postergalerie2014_33_chipkarte.pdf"
 	},
 	{
 		"date": 1969,
-		"desc": "Mit dem ARPANET nimmt ein Vorläufer des Internets seinen Betrieb auf.",
+		"desc": "US-Forschungseinrichtungen vernetzen ihre Rechner im ARPANET. Der Austausch von Daten in kleinen Paketen wird zur Grundlage des Internets.",
 		"source": "https://de.wikipedia.org/wiki/ARPANET"
 	},
 	{
 		"date": 1969,
-		"desc": "Nach einer Polizeirazzia im New Yorker Stonewall Inn kommt es in der Christopher Street zu einem Aufstand.",
+		"desc": "Gäste des New Yorker Stonewall Inn wehren sich gegen eine Polizeirazzia. Der Aufstand gibt der Bewegung für die Rechte queerer Menschen Auftrieb.",
 		"source": "https://de.wikipedia.org/wiki/Stonewall"
 	},
 	{
 		"date": 1971,
-		"desc": "Daimler-Benz meldet ein Airbag-Patent für Autos an.",
+		"desc": "Daimler-Benz meldet einen Airbag zum Patent an, der sich bei einem Aufprall automatisch vor den Insassen entfaltet.",
 		"source": "https://media.mercedes-benz.com/article/afabe33e-b2bc-4154-aa3a-2557c2a0b64f"
 	},
 	{
 		"date": 1971,
-		"desc": "Das erste Starbucks-Geschäft für Kaffee, Tee und Gewürze eröffnet in Seattle.",
+		"desc": "In Seattle eröffnet der erste Starbucks. Der Laden verkauft Kaffeebohnen, bevor aus ihm eine Kette von Kaffeehäusern wird.",
 		"source": "https://de.wikipedia.org/wiki/Starbucks"
 	},
 	{
 		"date": 1972,
-		"desc": "Terroristen überfallen das Quartier der israelischen Mannschaft im Olympischen Dorf in München.",
-		"source": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/512721/muenchner-olympia-attentat-1972/"
+		"desc": "Terroristen nehmen bei den Olympischen Spielen in München Mitglieder der israelischen Mannschaft als Geiseln. Elf israelische Teammitglieder sterben.",
+		"source": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/erinnerungsort-olympia-attentat-1972"
 	},
 	{
 		"date": 1972,
@@ -886,18 +886,18 @@
 	},
 	{
 		"date": 1973,
-		"desc": "Im Tennis-Showkampf „Battle of the Sexes“ schlägt Billie Jean King ihren Herausforderer Bobby Riggs.",
+		"desc": "Billie Jean King schlägt Bobby Riggs im „Battle of the Sexes“. Der Showkampf macht die Debatte um die Anerkennung von Frauen im Tennis zum TV-Ereignis.",
 		"source": "https://www.billiejeanking.com/battle-of-the-sexes/"
 	},
 	{
 		"date": 1973,
-		"desc": "DJ Kool Herc legt bei einer Party in der New Yorker Bronx verlängerte Breaks auf und prägt damit den frühen Hip-Hop.",
+		"desc": "DJ Kool Herc verlängert bei einer Party in der New Yorker Bronx die Rhythmuspassagen von Schallplatten. Damit prägt er den frühen Hip-Hop.",
 		"source": "https://www.smithsonianmag.com/arts-culture/they-were-just-having-back-school-party-apartment-rec-room-little-did-know-creating-hip-hip-180988814/"
 	},
 	{
 		"date": 1974,
-		"desc": "US-Präsident Richard Nixon tritt wegen der Watergate-Affäre zurück.",
-		"source": "https://de.wikipedia.org/wiki/Watergate-Aff%C3%A4re"
+		"desc": "Wegen der Watergate-Affäre legt Richard Nixon sein Amt nieder. Er ist der erste US-Präsident, der zurücktritt.",
+		"source": "https://visit.archives.gov/whats-on/explore-exhibits/president-resigns-50-years-later"
 	},
 	{
 		"date": 1974,
@@ -911,13 +911,13 @@
 	},
 	{
 		"date": 1977,
-		"desc": "US-Präsident Jimmy Carter nimmt öffentlich zur möglichen Stationierung der Neutronenbombe Stellung.",
+		"desc": "US-Präsident Jimmy Carter lässt offen, ob die USA die Neutronenbombe stationieren. Vor einer Entscheidung will er dem Kongress die Folgen darlegen.",
 		"source": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-109"
 	},
 	{
 		"date": 1977,
-		"desc": "Die RAF ermordet den deutschen Arbeitgeberpräsidenten Hanns Martin Schleyer.",
-		"source": "https://de.wikipedia.org/wiki/Hanns_Martin_Schleyer"
+		"desc": "Die RAF entführt und ermordet den Arbeitgeberpräsidenten Hanns Martin Schleyer. Der Fall steht im Zentrum der Krise, die als Deutscher Herbst bekannt wird.",
+		"source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/linksterrorismus-rote-armee-fraktion/deutscher-herbst.html"
 	},
 	{
 		"date": 1977,
@@ -936,22 +936,22 @@
 	},
 	{
 		"date": 1977,
-		"desc": "DJ Grand Wizard Theodore setzt die Scratch-Technik bei einem öffentlichen Auftritt im New Yorker Sparkle Club ein.",
+		"desc": "DJ Grand Wizard Theodore bewegt bei einem Auftritt in New York eine Platte unter der Nadel vor und zurück. Das Kratzen wird als Scratchen Teil der Musik.",
 		"source": "https://www.theguardian.com/music/2011/jun/13/grand-wizard-invents-scratching"
 	},
 	{
 		"date": 1979,
-		"desc": "Studentenführer Rudi Dutschke stirbt an den Spätfolgen eines Attentats.",
+		"desc": "Der Studentenführer Rudi Dutschke stirbt an den Folgen eines Attentats, das elf Jahre zurückliegt.",
 		"source": "https://de.wikipedia.org/wiki/Rudi_Dutschke"
 	},
 	{
 		"date": 1979,
-		"desc": "Die NBA führt die Dreipunktelinie ein.",
+		"desc": "In der NBA zählen Treffer von jenseits der neuen Dreipunktelinie drei Punkte. Das macht Distanzwürfe taktisch wertvoller.",
 		"source": "https://www.nba.com/news/history-3-pointer-evolution-nba-game-larry-bird-stephen-curry-james-harden"
 	},
 	{
 		"date": 1979,
-		"desc": "Die erste Weltklimakonferenz findet in Genf statt.",
+		"desc": "In Genf fordert die erste Weltklimakonferenz, schädliche Folgen des menschlichen Einflusses auf das Klima zu verhindern.",
 		"source": "https://lpr.adb.org/resource/proceedings-world-climate-conference-conference-experts-climate-and-mankind-geneva-12-23"
 	},
 	{
@@ -971,12 +971,12 @@
 	},
 	{
 		"date": 1981,
-		"desc": "Die Bundesrepublik schafft die Essigsäuresteuer ab.",
+		"desc": "Die Bundesrepublik schafft die Essigsäuresteuer ab. Die Abgabe gilt wegen ihres geringen Ertrags als Bagatellsteuer.",
 		"source": "https://www.bpb.de/medien/186073/BMF_Steuern%20von%20A%20bis%20Z.pdf"
 	},
 	{
 		"date": 1982,
-		"desc": "Argentinien besetzt die britischen Falklandinseln.",
+		"desc": "Argentinien besetzt die von Großbritannien verwalteten Falklandinseln. Großbritannien entsendet eine Flotte, um sie zurückzuerobern.",
 		"source": "https://de.wikipedia.org/wiki/Falklandkrieg"
 	},
 	{
@@ -996,17 +996,17 @@
 	},
 	{
 		"date": 1983,
-		"desc": "„Scotland Yard“ wird zum Spiel des Jahres gekürt.",
+		"desc": "In „Scotland Yard“ jagen Spieler gemeinsam einen meist unsichtbaren Mister X durch London. Das Brettspiel wird zum Spiel des Jahres gewählt.",
 		"source": "https://de.wikipedia.org/wiki/Scotland_Yard_(Spiel)"
 	},
 	{
 		"date": 1984,
-		"desc": "In Birmingham nimmt eine Magnetschwebebahn zwischen Flughafen und Bahnhof den öffentlichen Betrieb auf.",
+		"desc": "Eine Magnetschwebebahn verbindet in Birmingham den Flughafen mit dem Bahnhof. Sie ist die erste Bahn dieser Art im öffentlichen Betrieb.",
 		"source": "https://www.guinnessworldrecords.com/world-records/first-maglev-train-to-enter-public-service"
 	},
 	{
 		"date": 1983,
-		"desc": "Apple bringt den Bürocomputer Lisa mit grafischer Benutzeroberfläche und Maus auf den Markt.",
+		"desc": "Apple bringt den Bürocomputer Lisa auf den Markt. Mit der Maus lassen sich Programme und Dateien über Symbole auf dem Bildschirm auswählen.",
 		"source": "https://de.wikipedia.org/wiki/Apple_Lisa"
 	},
 	{
@@ -1026,12 +1026,12 @@
 	},
 	{
 		"date": 1986,
-		"desc": "Kernschmelze im Atomkraftwerk Tschernobyl",
+		"desc": "Ein Reaktor im Kernkraftwerk Tschernobyl explodiert. Radioaktive Stoffe gelangen in die Atmosphäre und verteilen sich über weite Teile Europas.",
 		"source": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/577382/1986-reaktorkatastrophe-von-tschernobyl/"
 	},
 	{
 		"date": 1987,
-		"desc": "Rudi Carrell präsentiert zum ersten Mal die Flirtshow „Herzblatt“.",
+		"desc": "Rudi Carrell startet die Flirtshow „Herzblatt“. Singles wählen zwischen drei Kandidaten, die sie zunächst nur hören können.",
 		"source": "https://de.wikipedia.org/wiki/Herzblatt_(Fernsehsendung)"
 	},
 	{
@@ -1041,17 +1041,17 @@
 	},
 	{
 		"date": 1995,
-		"desc": "Das Fraunhofer-Institut legt „.mp3“ als Dateiendung für sein Audioformat fest.",
-		"source": "https://www.iis.fraunhofer.de/content/dam/iis/de/doc/ame/FraunhoferIIS_Produktbrosch%C3%BCre_mp3.pdf"
+		"desc": "Das Fraunhofer-Institut legt die Dateiendung „.mp3“ fest. Das Format verkleinert Musikdateien, damit sie sich leichter speichern und verschicken lassen.",
+		"source": "https://www.iis.fraunhofer.de/de/magazin/panorama/2025/30-jahre-mp3.html"
 	},
 	{
 		"date": 1998,
-		"desc": "Larry Page und Sergey Brin gründen das Unternehmen Google.",
-		"source": "https://de.wikipedia.org/wiki/Google_LLC"
+		"desc": "Larry Page und Sergey Brin gründen Google. Ihre Suchmaschine bewertet Webseiten unter anderem danach, von welchen Seiten sie verlinkt werden.",
+		"source": "https://about.google/company-info/our-story/"
 	},
 	{
 		"date": 1989,
-		"desc": "Fall der Berliner Mauer",
+		"desc": "Die DDR öffnet die Grenzübergänge an der Berliner Mauer. Tausende Menschen gelangen noch in derselben Nacht in den Westteil der Stadt.",
 		"source": "https://de.wikipedia.org/wiki/Berliner_Mauer"
 	},
 	{
@@ -1076,17 +1076,17 @@
 	},
 	{
 		"date": 1990,
-		"desc": "Junghans bringt mit der Mega 1 die erste Funkarmbanduhr auf den Markt.",
+		"desc": "Junghans bringt die erste Funkarmbanduhr auf den Markt. Sie stellt sich nach einem per Funk empfangenen Zeitzeichen selbst.",
 		"source": "https://de.wikipedia.org/wiki/Funkuhr"
 	},
 	{
 		"date": 1991,
-		"desc": "Die Sowjetunion löst sich auf.",
+		"desc": "Die Sowjetunion löst sich auf. Ihre 15 ehemaligen Teilrepubliken sind nun eigenständige Staaten.",
 		"source": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
 	},
 	{
 		"date": 1991,
-		"desc": "„Das Schweigen der Lämmer“ kommt ins Kino.",
+		"desc": "„Das Schweigen der Lämmer“ kommt ins Kino. Bei der nächsten Oscarverleihung gewinnt der Thriller alle fünf Hauptpreise.",
 		"source": "https://de.wikipedia.org/wiki/Das_Schweigen_der_L%C3%A4mmer_(Film)"
 	},
 	{
@@ -1096,12 +1096,12 @@
 	},
 	{
 		"date": 1992,
-		"desc": "Der kolumbianische Drogenboss Pablo Escobar flieht aus dem Gefängnis La Catedral.",
+		"desc": "Pablo Escobar flieht aus dem Gefängnis La Catedral, als die kolumbianische Regierung ihn in ein anderes Gefängnis verlegen will.",
 		"source": "https://elpais.com/diario/1992/07/23/internacional/711842408_850215.html"
 	},
 	{
 		"date": 1993,
-		"desc": "Deutschland wechselt von vierstelligen auf fünfstellige Postleitzahlen.",
+		"desc": "Deutschland führt fünfstellige Postleitzahlen ein, um doppelt vergebene Nummern aus Ost und West zu ersetzen.",
 		"source": "https://de.wikipedia.org/wiki/Postleitzahl_(Deutschland)"
 	},
 	{
@@ -1116,12 +1116,12 @@
 	},
 	{
 		"date": 1994,
-		"desc": "Michael Schumacher wird erstmals Formel-1-Weltmeister.",
-		"source": "https://de.wikipedia.org/wiki/Michael_Schumacher"
+		"desc": "Michael Schumacher gewinnt im Benetton die Formel-1-Weltmeisterschaft. Er ist der erste Deutsche, dem das gelingt.",
+		"source": "https://www.michael-schumacher.de/en"
 	},
 	{
 		"date": 1994,
-		"desc": "Michael Jackson heiratet Lisa Marie Presley.",
+		"desc": "Popstar Michael Jackson heiratet Lisa Marie Presley, die einzige Tochter von Elvis Presley.",
 		"source": "https://de.wikipedia.org/wiki/Lisa_Marie_Presley"
 	},
 	{
@@ -1151,13 +1151,13 @@
 	},
 	{
 		"date": 1996,
-		"desc": "Die Sommerzeitregelungen der EU-Mitgliedstaaten werden vereinheitlicht.",
+		"desc": "Die EU vereinheitlicht die Sommerzeit. In allen Mitgliedstaaten endet sie künftig am letzten Sonntag im Oktober.",
 		"source": "https://de.wikipedia.org/wiki/Sommerzeit"
 	},
 	{
 		"date": 1996,
-		"desc": "Die belgische Polizei nimmt Marc Dutroux bei den Ermittlungen zum Verschwinden mehrerer Mädchen fest.",
-		"source": "https://de.wikipedia.org/wiki/Marc_Dutroux"
+		"desc": "Nach der Festnahme von Marc Dutroux kommen Fehler der belgischen Ermittler ans Licht. Hunderttausende demonstrieren für eine bessere Justiz.",
+		"source": "https://medialibrary.uantwerpen.be/oldcontent/container2608/files/Walgrave%20Manssens%202000%20-%20the%20making%20of%20the%20white%20march.pdf"
 	},
 	{
 		"date": 1996,
@@ -1166,7 +1166,7 @@
 	},
 	{
 		"date": 1995,
-		"desc": "Robbie Williams scheidet bei Take That aus.",
+		"desc": "Robbie Williams verlässt Take That. Die Boygroup tritt zunächst zu viert auf und löst sich wenige Monate später auf.",
 		"source": "https://de.wikipedia.org/wiki/Robbie_Williams"
 	},
 	{
@@ -1181,8 +1181,8 @@
 	},
 	{
 		"date": 1999,
-		"desc": "Der japanische Mobilfunkanbieter NTT Docomo veröffentlicht 176 von Shigetaka Kurita entworfene Emojis.",
-		"source": "https://www.moma.org/collection/works/196070"
+		"desc": "NTT Docomo führt 176 Emojis von Shigetaka Kurita ein. Mit den kleinen Symbolen lassen sich Nachrichten auf japanischen Handys um Bilder ergänzen.",
+		"source": "https://press.moma.org/wp-content/uploads/2024/11/MoMA_Pirouette-ObjectLabels_Final.pdf"
 	},
 	{
 		"date": 1999,
@@ -1191,17 +1191,17 @@
 	},
 	{
 		"date": 2000,
-		"desc": "An den Börsen platzt die sogenannte Dotcom-Blase.",
+		"desc": "Die Dotcom-Blase platzt. Viele Internetfirmen verlieren nach einem Boom, der von hohen Gewinnerwartungen getragen war, massiv an Börsenwert.",
 		"source": "https://de.wikipedia.org/wiki/Dotcom-Blase"
 	},
 	{
 		"date": 2001,
-		"desc": "Die Ölplattform P-36 des Konzerns Petrobras sinkt nach Explosionen vor der Küste Brasiliens.",
+		"desc": "Nach Explosionen sinkt vor Brasilien die P-36, eine der damals größten schwimmenden Ölplattformen der Welt.",
 		"source": "https://de.wikipedia.org/wiki/Petrobras_36"
 	},
 	{
 		"date": 2001,
-		"desc": "Terroranschläge auf das World Trade Center in New York",
+		"desc": "Bei den Terroranschlägen auf das World Trade Center stürzen beide Türme ein. Die USA reagieren auf die Anschläge mit dem Einmarsch in Afghanistan.",
 		"source": "https://de.wikipedia.org/wiki/Terroranschl%C3%A4ge_am_11._September_2001"
 	},
 	{
@@ -1216,12 +1216,12 @@
 	},
 	{
 		"date": 2003,
-		"desc": "Gegen Michael Jackson wird wegen des Verdachts auf sexuellen Missbrauch eines Kindes Anklage erhoben.",
-		"source": "https://news.pollstar.com/2003/12/18/michael-jackson-charged/"
+		"desc": "Gegen Michael Jackson wird wegen des Verdachts auf sexuellen Missbrauch eines Kindes Anklage erhoben. Das Verfahren endet später mit einem Freispruch.",
+		"source": "https://archives.fbi.gov/archives/news/stories/2009/december/jackson_122209"
 	},
 	{
 		"date": 2003,
-		"desc": "Ein großflächiger Stromausfall trifft den Nordosten der USA und Teile Kanadas.",
+		"desc": "Ein Stromausfall trifft im Nordosten der USA und in Teilen Kanadas rund 50 Millionen Menschen.",
 		"source": "https://www.energy.gov/oe/august-2003-blackout"
 	},
 	{
@@ -1231,8 +1231,8 @@
 	},
 	{
 		"date": 2004,
-		"desc": "Das chilenische Eherecht sieht nun die Möglichkeit einer Scheidung vor.",
-		"source": "https://www.bcn.cl/leychile/Navegar?idNorma=225128&idParte=0&idVersion="
+		"desc": "Chile führt die Scheidung ein. Ehepaare können dadurch eine gültig geschlossene Ehe auflösen und später erneut heiraten.",
+		"source": "https://www.bcn.cl/leychile/navegar?idLey=19947&idVersion=2004-05-17"
 	},
 	{
 		"date": 2005,
@@ -1246,7 +1246,7 @@
 	},
 	{
 		"date": 2005,
-		"desc": "Nach Hurrikan Katrina werden große Teile von New Orleans überflutet.",
+		"desc": "Nach Hurrikan Katrina brechen in New Orleans die Deiche. Große Teile der Stadt werden überflutet.",
 		"source": "https://de.wikipedia.org/wiki/Hurrikan_Katrina"
 	},
 	{
@@ -1256,7 +1256,7 @@
 	},
 	{
 		"date": 2006,
-		"desc": "Verhaltensforscher berichten, dass sich ein Asiatischer Elefant bei einem Spiegeltest selbst erkennt.",
+		"desc": "Forschende berichten über einen Spiegeltest mit einer Asiatischen Elefantin. Sie berührt eine Markierung an ihrem Kopf, nachdem sie sie im Spiegel sieht.",
 		"source": "https://doi.org/10.1073/pnas.0608062103"
 	},
 	{
@@ -1266,17 +1266,17 @@
 	},
 	{
 		"date": 2007,
-		"desc": "Steve Jobs stellt das erste iPhone mit berührungsempfindlichem Bildschirm vor.",
-		"source": "https://de.wikipedia.org/wiki/iPhone_(1._Generation)"
+		"desc": "Steve Jobs stellt das erste iPhone vor. Es vereint Telefon, Musikplayer und Internetzugang und lässt sich mit den Fingern auf dem Bildschirm bedienen.",
+		"source": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
 	},
 	{
 		"date": 2008,
-		"desc": "Satoshi Nakamoto veröffentlicht das Whitepaper zu Bitcoin.",
-		"source": "https://de.wikipedia.org/wiki/Bitcoin"
+		"desc": "Satoshi Nakamoto veröffentlicht das Bitcoin-Whitepaper. Es beschreibt, wie digitale Zahlungen ohne eine Bank als Vermittlerin funktionieren können.",
+		"source": "https://bitcoin.org/bitcoin.pdf"
 	},
 	{
 		"date": 2008,
-		"desc": "Die US-Investmentbank Lehman Brothers meldet Insolvenz an.",
+		"desc": "Die US-Investmentbank Lehman Brothers meldet Insolvenz an. Die Pleite verschärft die weltweite Finanzkrise.",
 		"source": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
 	},
 	{
@@ -1286,7 +1286,7 @@
 	},
 	{
 		"date": 2010,
-		"desc": "Lena Meyer-Landrut gewinnt mit „Satellite“ den Eurovision Song Contest.",
+		"desc": "Lena Meyer-Landrut gewinnt mit „Satellite“ den Eurovision Song Contest. Es ist der erste deutsche Sieg seit „Ein bißchen Frieden“.",
 		"source": "https://de.wikipedia.org/wiki/Eurovision_Song_Contest_2010"
 	},
 	{
@@ -1301,7 +1301,7 @@
 	},
 	{
 		"date": 2012,
-		"desc": "Am CERN melden Forscher die Entdeckung eines Teilchens, das zum Higgs-Boson passt.",
+		"desc": "Forschende am CERN melden ein neues Teilchen, das zum Higgs-Boson passt. Der Fund stützt die Erklärung, wie viele Elementarteilchen ihre Masse erhalten.",
 		"source": "https://www.atlas.cern/Discover/Physics/Higgs"
 	},
 	{
@@ -1311,7 +1311,7 @@
 	},
 	{
 		"date": 2015,
-		"desc": "Die US-Umweltbehörde macht Volkswagens illegale Abschalteinrichtung bei Dieselfahrzeugen öffentlich.",
+		"desc": "Die US-Umweltbehörde deckt auf, dass betroffene VW-Diesel den Abgastest erkennen. Im Straßenverkehr stoßen sie deutlich mehr Stickoxide aus.",
 		"source": "https://www.epa.gov/archive/epa/sites/production/files/2015-10/documents/vw-nov-caa-09-18-15.pdf"
 	},
 	{
@@ -1326,7 +1326,7 @@
 	},
 	{
 		"date": 2018,
-		"desc": "Greta Thunberg beginnt vor dem schwedischen Parlament ihren Schulstreik für das Klima.",
+		"desc": "Greta Thunberg beginnt vor dem schwedischen Parlament einen Schulstreik fürs Klima. Daraus wächst die internationale Bewegung Fridays for Future.",
 		"source": "https://de.wikipedia.org/wiki/Greta_Thunberg"
 	},
 	{
@@ -1341,12 +1341,12 @@
 	},
 	{
 		"date": 2019,
-		"desc": "Im chinesischen Wuhan wird eine Häufung von Lungenentzündungen bekannt, die später auf SARS-CoV-2 zurückgeführt wird.",
-		"source": "https://de.wikipedia.org/wiki/SARS-CoV-2"
+		"desc": "Im chinesischen Wuhan häufen sich Fälle einer neuartigen Lungenentzündung. Aus dem Ausbruch entwickelt sich die COVID-19-Pandemie.",
+		"source": "https://www.who.int/news/item/29-06-2020-covidtimeline"
 	},
 	{
 		"date": 2020,
-		"desc": "Das Vereinigte Königreich tritt aus der Europäischen Union aus.",
+		"desc": "Das Vereinigte Königreich tritt aus der EU aus. Es ist der erste Mitgliedstaat, der die Union verlässt.",
 		"source": "https://www.consilium.europa.eu/en/policies/united-kingdom/"
 	},
 	{

@@ -34,13 +34,13 @@ BASE
 }
 
 html {
+	background-color: var(--color-header);
 	min-height: 100dvh;
 }
 
 body {
 	display: flex;
 	flex-direction: column;
-	background-color: var(--color-background);
 	margin: 0;
 	min-height: inherit;
 	color: var(--color-surface);
@@ -194,6 +194,7 @@ main,
 main {
 	--card-size: min(260px, calc(100vw - 120px));
 	--card-height: 265px;
+	background-color: var(--color-background);
 }
 
 #timeline_container {

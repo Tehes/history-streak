@@ -1,10 +1,10 @@
-# Anno Domini
+# History Streak
 
-![Anno Domini gameplay](img/demo.png)
+![History Streak gameplay](img/demo.png)
 
-Anno Domini is a solo browser game about placing historical events on a timeline.
+History Streak is a solo browser game about placing historical events on a timeline.
 
-**[Play Anno Domini](https://tehes.github.io/annodomini/)**
+**[Play History Streak](https://tehes.github.io/history-streak/)**
 
 ---
 

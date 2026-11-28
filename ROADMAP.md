@@ -1,4 +1,4 @@
-# Anno Domini Solo Roadmap
+# History Streak Roadmap
 
 The solo game starts with one dated event on the timeline and draws one card at a time. The deck is reshuffled when it
 runs out. The first mistake ends the run and the misplaced card stays where it was played. The game shows the number

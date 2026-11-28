@@ -1,11 +1,15 @@
 import historicalDates from "../data/dates.json" with { type: "json" };
 
-const highScoreKey = "annodomini.highscore";
+const highScoreKey = "history-streak.highscore.strikes";
+const maxStrikes = 3;
+const maxShuffles = 3;
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const timelineCards = [];
 let drawPile = [];
 let currentCard;
 let points = 0;
+let strikes = 0;
+let shufflesLeft = maxShuffles;
 let highScore = 0;
 let placementAnimation;
 
@@ -14,18 +18,17 @@ const timelineHeader = document.querySelector("#timeline_container .section-head
 const timelineHeading = timelineHeader.querySelector("h2");
 const feedbackBlock = document.querySelector("#feedback");
 const feedback = document.querySelector("#status");
-const hand = document.querySelector("#hand");
 const cardStack = document.querySelector("#cardStack");
+const strikeIcons = document.querySelectorAll("#strikes span");
+const shuffleButton = document.querySelector("#shuffle");
+const shuffleCount = document.querySelector("#shufflesLeft");
 const progress = document.querySelector("#progress");
 const cardTemplate = document.querySelector("#cardTemplate");
-const result = document.querySelector("#result");
-const score = document.querySelector("#score");
-const highScoreResult = document.querySelector("#highScore");
-const newGameButton = document.querySelector("#newGame");
+const newGameTemplate = document.querySelector("#newGameTemplate");
 
-function drawCard() {
+function drawCard(excludedCard) {
 	if (drawPile.length === 0) {
-		drawPile = [...historicalDates];
+		drawPile = historicalDates.filter((card) => card !== excludedCard);
 
 		for (let index = drawPile.length - 1; index > 0; index--) {
 			const randomIndex = Math.floor(Math.random() * (index + 1));
@@ -85,14 +88,19 @@ function renderTimeline(finished = false) {
 	}
 }
 
-function showNextCard() {
-	currentCard = drawCard();
+function showNextCard(excludedCard) {
+	currentCard = drawCard(excludedCard);
 	const element = cardTemplate.content.firstElementChild.cloneNode(true);
 	element.querySelector("p").textContent = currentCard.desc;
 	element.querySelector("time").remove();
 	element.querySelector(".source").remove();
 	cardStack.replaceChildren(element);
 	progress.textContent = `${points} richtig · Highscore: ${highScore}`;
+}
+
+function renderShuffle() {
+	shuffleCount.textContent = shufflesLeft;
+	shuffleButton.disabled = shufflesLeft === 0 || strikes === maxStrikes;
 }
 
 function finishGame() {
@@ -107,11 +115,9 @@ function finishGame() {
 		}
 	}
 
-	score.textContent = `${points} richtig`;
-	highScoreResult.textContent = `${newHighScore ? "Neuer Highscore" : "Highscore"}: ${highScore}`;
-	hand.hidden = true;
-	cardStack.replaceChildren();
-	result.hidden = false;
+	progress.textContent = `${points} richtig · ${newHighScore ? "Neuer Highscore" : "Highscore"}: ${highScore}`;
+	cardStack.replaceChildren(newGameTemplate.content.cloneNode(true));
+	renderShuffle();
 }
 
 function centerCard(container, card, behavior = reducedMotion.matches ? "auto" : "smooth") {
@@ -161,10 +167,20 @@ function placeCard(index, keyboard) {
 	const nextYear = timelineCards[index]?.card.date ?? Infinity;
 	const correct = previousYear <= card.date && card.date <= nextYear;
 
-	timelineCards.splice(index, 0, { card, misplaced: !correct });
+	if (!correct) {
+		strikeIcons[strikes].classList.add("active");
+		strikes++;
 
+		if (strikes < maxStrikes) {
+			feedback.textContent = `Strike ${strikes}: Richtiges Jahr: ${card.date}.`;
+			showNextCard();
+			return;
+		}
+	}
+
+	timelineCards.splice(index, 0, { card, misplaced: !correct });
 	renderTimeline(!correct);
-	feedback.textContent = correct ? `Richtig eingeordnet (${card.date}).` : "Spiel beendet.";
+	feedback.textContent = correct ? `Richtig eingeordnet (${card.date}).` : "Dritter Strike. Spiel beendet.";
 
 	if (correct) {
 		points++;
@@ -177,7 +193,7 @@ function placeCard(index, keyboard) {
 	centerCard(timeline, placedCard, handVisible ? "auto" : undefined);
 
 	if (keyboard) {
-		const nextButton = correct ? placedCard.previousElementSibling : newGameButton;
+		const nextButton = correct ? placedCard.previousElementSibling : cardStack.querySelector("#newGame");
 		nextButton.focus({ preventScroll: correct });
 	}
 
@@ -190,14 +206,18 @@ function startGame(keyboard = false) {
 	placementAnimation?.cancel();
 	drawPile = [];
 	points = 0;
+	strikes = 0;
+	shufflesLeft = maxShuffles;
 	highScore = Math.max(highScore, readHighScore());
 	timelineCards.splice(0, timelineCards.length, { card: drawCard(), misplaced: false });
 
+	for (const icon of strikeIcons) {
+		icon.classList.remove("active");
+	}
 	feedback.textContent = "";
-	hand.hidden = false;
-	result.hidden = true;
 
 	renderTimeline();
+	renderShuffle();
 	showNextCard();
 	centerCard(timeline, timeline.querySelector(".card"), "auto");
 	if (keyboard) {
@@ -217,8 +237,15 @@ function init() {
 		}
 	});
 
-	newGameButton.addEventListener("click", (event) => {
-		startGame(event.detail === 0);
+	cardStack.addEventListener("click", (event) => {
+		if (event.target.id === "newGame") {
+			startGame(event.detail === 0);
+		}
+	});
+	shuffleButton.addEventListener("click", () => {
+		shufflesLeft--;
+		renderShuffle();
+		showNextCard(currentCard);
 	});
 	startGame();
 }

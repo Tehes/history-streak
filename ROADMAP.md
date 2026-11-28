@@ -1,8 +1,9 @@
 # History Streak Roadmap
 
 The solo game starts with one dated event on the timeline and draws one card at a time. The deck is reshuffled when it
-runs out. The first mistake ends the run and the misplaced card stays where it was played. The game shows the number
-of correct placements and saves the personal best in the browser. A new run is available immediately.
+runs out. Players can swap three cards per run. The third mistake ends the run and the misplaced card stays where it was
+played. The game shows the number of correct placements and saves the personal best in the browser. A new run is
+available immediately.
 
 ## Planned additions
 

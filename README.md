@@ -37,6 +37,14 @@ Server and open [http://127.0.0.1:5500/](http://127.0.0.1:5500/).
 - [`data/dates.json`](data/dates.json) contains each event’s year (`date`), German description (`desc`), and source URL
   (`source`).
 
+### Writing Cards
+
+Describe the event in one or two German sentences and make its historical significance concrete by showing what
+changed, what became possible, or why it marked a turning point. Call something a first only when the source supports
+it. At the minimum portrait viewport width of **390 CSS pixels**, the card measures **260 × 265 CSS pixels**. The
+full description must fit without scrolling even when the year and source link are visible. Judge length by how the
+text wraps.
+
 ---
 
 ## License

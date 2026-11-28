@@ -35,6 +35,11 @@
 		"source": "https://de.wikipedia.org/wiki/Eduard_II._(England)#Gefangenschaft_und_Tod"
 	},
 	{
+		"date": 1453,
+		"desc": "Osmanische Truppen unter Sultan Mehmed II. erobern Konstantinopel. Damit endet das Byzantinische Reich.",
+		"source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html"
+	},
+	{
 		"date": 1454,
 		"desc": "Auf dem Frankfurter Reichstag werden Probeseiten der gedruckten Gutenberg-Bibel gezeigt.",
 		"source": "https://digitale-sammlungen.de/de/gutenberg-bibel"
@@ -145,6 +150,11 @@
 		"source": "https://de.wikipedia.org/wiki/Nicolas_Edme_Restif_de_la_Bretonne"
 	},
 	{
+		"date": 1776,
+		"desc": "Dreizehn britische Kolonien in Nordamerika erklären ihre Unabhängigkeit von Großbritannien.",
+		"source": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+	},
+	{
 		"date": 1789,
 		"desc": "Beginn der Französischen Revolution",
 		"source": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Revolution"
@@ -163,6 +173,11 @@
 		"date": 1799,
 		"desc": "In Frankreich werden das Urmeter und das Urkilogramm aus Platin vorgestellt.",
 		"source": "https://www.arts-et-metiers.net/sites/arts-et-metiers/files/2021-10/field_media_document-365-pj_savants_revolution.pdf"
+	},
+	{
+		"date": 1804,
+		"desc": "Nach einem Aufstand versklavter Menschen erklärt Haiti seine Unabhängigkeit von Frankreich.",
+		"source": "https://www.unesco.org/en/articles/haiti-firmly-committed-heritage-and-culture-unesco"
 	},
 	{
 		"date": 1804,
@@ -258,6 +273,11 @@
 		"date": 1855,
 		"desc": "Ernst Litfaß lässt in Berlin die ersten Litfaßsäulen aufstellen.",
 		"source": "https://de.wikipedia.org/wiki/Litfa%C3%9Fs%C3%A4ule"
+	},
+	{
+		"date": 1859,
+		"desc": "Charles Darwin veröffentlicht sein Buch „Über die Entstehung der Arten“.",
+		"source": "https://www.darwinproject.ac.uk/about-darwin/origin-species"
 	},
 	{
 		"date": 1861,
@@ -635,9 +655,24 @@
 		"source": "https://open.bu.edu/server/api/core/bitstreams/26a0d6d7-5ee7-486f-8389-0906aa887042/content"
 	},
 	{
+		"date": 1945,
+		"desc": "Sowjetische Truppen befreien die Gefangenen des Konzentrations- und Vernichtungslagers Auschwitz.",
+		"source": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/soviet-forces-liberate-auschwitz"
+	},
+	{
+		"date": 1945,
+		"desc": "Die Charta der Vereinten Nationen tritt in Kraft.",
+		"source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=1&mtdsg_no=I-1&src=TREATY"
+	},
+	{
 		"date": 1946,
 		"desc": "Louis Réard lässt seinen Bikini bei einer Modenschau in Paris vorführen.",
 		"source": "https://de.wikipedia.org/wiki/Bikini"
+	},
+	{
+		"date": 1947,
+		"desc": "Britisch-Indien wird geteilt. Indien und Pakistan werden unabhängig.",
+		"source": "https://cdn.nationalarchives.gov.uk/documents/education/partition-video-downloadable.pdf"
 	},
 	{
 		"date": 1951,
@@ -653,6 +688,11 @@
 		"date": 1949,
 		"desc": "Neufundland und Labrador schließen sich als zehnte Provinz Kanada an.",
 		"source": "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/newfoundland-and-labrador.html"
+	},
+	{
+		"date": 1949,
+		"desc": "Mao Zedong ruft in Peking die Volksrepublik China aus.",
+		"source": "https://history.state.gov/milestones/1945-1952/chinese-rev"
 	},
 	{
 		"date": 1963,
@@ -1041,6 +1081,11 @@
 	},
 	{
 		"date": 1991,
+		"desc": "Die Sowjetunion löst sich auf.",
+		"source": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+	},
+	{
+		"date": 1991,
 		"desc": "„Das Schweigen der Lämmer“ kommt ins Kino.",
 		"source": "https://de.wikipedia.org/wiki/Das_Schweigen_der_L%C3%A4mmer_(Film)"
 	},
@@ -1063,6 +1108,11 @@
 		"date": 1993,
 		"desc": "Brandon Lee stirbt beim Dreh von „The Crow“ durch einen Schuss aus einer Requisitenwaffe.",
 		"source": "https://www.latimes.com/archives/la-xpm-1993-04-02-ca-18323-story.html"
+	},
+	{
+		"date": 1994,
+		"desc": "Südafrika hält seine ersten landesweiten Wahlen ab, bei denen alle Bevölkerungsgruppen das Wahlrecht haben.",
+		"source": "https://www.gov.za/issues/20years/milestones-20-years-freedom"
 	},
 	{
 		"date": 1994,

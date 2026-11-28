@@ -98,6 +98,10 @@ HEADER AND SECTION TITLES
 */
 
 header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-medium);
 	background-color: var(--color-header);
 	color: var(--color-surface);
 	padding: var(--space-large);
@@ -108,6 +112,28 @@ header h1 {
 	margin: 0;
 	font-size: inherit;
 	font-weight: inherit;
+}
+
+header .social {
+	display: flex;
+	gap: var(--space-medium);
+}
+
+header .social img {
+	display: block;
+	filter: invert(1);
+	opacity: 0.8;
+}
+
+@media (hover: hover) {
+	header .social a:hover img {
+		opacity: 1;
+	}
+}
+
+header .social a:active img {
+	opacity: 0.65;
+	transform: translateY(1px);
 }
 
 h2 {

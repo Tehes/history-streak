@@ -37,6 +37,9 @@ Server and open [http://127.0.0.1:5500/](http://127.0.0.1:5500/).
 - [`data/dates.json`](data/dates.json) contains each event’s year (`date`), German description (`desc`), and source URL
   (`source`).
 
+Run `deno task check-sources` to check source URLs. Reported links need manual review: websites may block automated
+requests, and a successful response does not confirm that a source still supports the card's claim.
+
 ### Writing Cards
 
 Describe the event in one or two German sentences and make its historical significance concrete by showing what

@@ -27,13 +27,15 @@ Each card describes one event. Follow the [writing and layout rules in the READM
 Store the verified year as a number in `date`, the card text in `desc`, and a link that supports the specific
 event and year in `source`. For claims about a first, the source must also support the scope, such as “in Germany”
 or “in regular operation.” If several years are possible, identify the specific moment first, then verify its year.
+Prefer a Wikipedia article when it supports the specific event, year, and claim on the card. Use another suitable
+source when Wikipedia does not provide a sufficiently precise match. Sources must be readable without payment or an
+account.
 
 ## Finding Events Through Wikipedia
 
 The Wikipedia On This Day API can help find new events by calendar date. Use `year` and `text` as a starting point
 and consider the articles linked under `pages[].content_urls.desktop.page` as possible sources. Choose an article
-based on what it substantiates about the event. Cite a more suitable primary source when available. The game loads
-its deck from [data/dates.json](../data/dates.json).
+based on what it substantiates about the event. The game loads its deck from [data/dates.json](../data/dates.json).
 
 [Example request for November 28](https://de.wikipedia.org/api/rest_v1/feed/onthisday/events/11/28)
 

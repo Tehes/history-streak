@@ -27,7 +27,7 @@
 	{
 		"date": 1173,
 		"desc": "In Pisa beginnt der Bau eines Glockenturms, der später für seine Schieflage berühmt wird.",
-		"source": "https://www.comune.pisa.it/Vivere-il-Comune/Luoghi/Torre-di-Pisa"
+		"source": "https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa"
 	},
 	{
 		"date": 1327,
@@ -37,7 +37,7 @@
 	{
 		"date": 1453,
 		"desc": "Osmanische Truppen unter Sultan Mehmed II. erobern Konstantinopel. Damit endet das Byzantinische Reich.",
-		"source": "https://www.metmuseum.org/it/toah/ht/08/eusb.html"
+		"source": "https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_(1453)"
 	},
 	{
 		"date": 1454,
@@ -57,12 +57,12 @@
 	{
 		"date": 1517,
 		"desc": "Martin Luther schickt seine 95 Thesen zum Ablasshandel an den Erzbischof von Mainz. Die Debatte stößt die Reformation an.",
-		"source": "https://www.luthermuseen.de/news/hat-er-oder-hat-er-nicht"
+		"source": "https://de.wikipedia.org/wiki/95_Thesen"
 	},
 	{
 		"date": 1503,
 		"desc": "Agostino Vespucci notiert, dass Leonardo Lisa del Giocondo porträtiert. Die Randnotiz hilft, das Modell der „Mona Lisa“ zu identifizieren.",
-		"source": "https://www.uni-heidelberg.de/presse/ruca/ruca08-3/mona.html"
+		"source": "https://de.wikipedia.org/wiki/Mona_Lisa"
 	},
 	{
 		"date": 1534,
@@ -87,7 +87,7 @@
 	{
 		"date": 1617,
 		"desc": "Pocahontas nimmt in London an einem Maskenfest Jakobs I. teil. Die Virginia Company wirbt mit ihrer Reise um Geld für die Kolonie.",
-		"source": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/"
+		"source": "https://en.wikipedia.org/wiki/Pocahontas"
 	},
 	{
 		"date": 1648,
@@ -97,7 +97,7 @@
 	{
 		"date": 1626,
 		"desc": "Ein Brief meldet den Kauf Manhattans von Indigenen für den Gegenwert von 60 Gulden.",
-		"source": "https://americanindian.si.edu/nk360/manhattan/schaghen-letter/schaghen-letter.cshtml"
+		"source": "https://de.wikipedia.org/wiki/Nieuw_Amsterdam"
 	},
 	{
 		"date": 1530,
@@ -107,12 +107,12 @@
 	{
 		"date": 1654,
 		"desc": "Auf dem Regensburger Reichstag zeigt Otto von Guericke mit seiner Luftpumpe, dass sich künstlich ein Vakuum erzeugen lässt.",
-		"source": "https://www.deutsche-biographie.de/gnd11854330X.html"
+		"source": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
 	},
 	{
 		"date": 1653,
 		"desc": "Jean-Jacques Renouard de Villayer richtet in Paris eine Stadtpost ein. Bewohner können ihre Sendungen in öffentliche Briefkästen einwerfen.",
-		"source": "https://patrimonia.nantes.fr/fiches-encyclopediques/jean-jacques-renouard-de-villayer-1607-1691/"
+		"source": "https://de.wikipedia.org/wiki/Jean-Jacques_Renouard_de_Villayer"
 	},
 	{
 		"date": 1884,
@@ -147,12 +147,12 @@
 	{
 		"date": 1769,
 		"desc": "Restif de la Bretonne veröffentlicht „Le Pornographe“. Das Buch ist ein Reformvorschlag, wie der Staat die Prostitution regeln soll.",
-		"source": "https://www.retifdelabretonne.net/revue-des-oeuvres-de-retif"
+		"source": "https://de.wikipedia.org/wiki/Pornografie"
 	},
 	{
 		"date": 1776,
 		"desc": "Dreizehn britische Kolonien in Nordamerika erklären ihre Unabhängigkeit. Aus ihnen gehen die Vereinigten Staaten hervor.",
-		"source": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+		"source": "https://de.wikipedia.org/wiki/Unabh%C3%A4ngigkeitserkl%C3%A4rung_der_Vereinigten_Staaten"
 	},
 	{
 		"date": 1789,
@@ -167,22 +167,22 @@
 	{
 		"date": 1921,
 		"desc": "In London führt P. T. Selbit die Illusion der zersägten Jungfrau erstmals öffentlich vor. Sie wird zum Klassiker der Bühnenmagie.",
-		"source": "https://magic.museum/stories/history-of-sawing-a-woman-in-half"
+		"source": "https://en.wikipedia.org/wiki/Sawing_a_woman_in_half"
 	},
 	{
 		"date": 1799,
 		"desc": "Frankreich legt mit zwei Stücken Platin fest, was im ganzen Land als ein Meter und als ein Kilogramm gilt.",
-		"source": "https://www.arts-et-metiers.net/sites/arts-et-metiers/files/2021-10/field_media_document-365-pj_savants_revolution.pdf"
+		"source": "https://de.wikipedia.org/wiki/Kilogramm"
 	},
 	{
 		"date": 1804,
 		"desc": "Nach einem Aufstand versklavter Menschen erklärt Haiti seine Unabhängigkeit von Frankreich.",
-		"source": "https://www.unesco.org/en/articles/haiti-firmly-committed-heritage-and-culture-unesco"
+		"source": "https://de.wikipedia.org/wiki/Haitianische_Revolution"
 	},
 	{
 		"date": 1804,
 		"desc": "Napoleon Bonaparte krönt sich selbst zum Kaiser der Franzosen. Aus der Republik ist ein erbliches Kaiserreich geworden.",
-		"source": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleons-consecration-and-coronation"
+		"source": "https://de.wikipedia.org/wiki/Kaiserkr%C3%B6nung_Napoleons_I."
 	},
 	{
 		"date": 1815,
@@ -197,7 +197,7 @@
 	{
 		"date": 1818,
 		"desc": "Der Zahnarzt Louis Nicolas Regnart mischt Quecksilber in eine Zahnfüllmasse, damit sie bei niedrigerer Temperatur schmilzt.",
-		"source": "https://www.helsetilsynet.no/globalassets/opplastinger/publikasjoner/utredningsserien/tannrestaureringsmaterialer_norge_ik-2652.pdf"
+		"source": "https://de.wikipedia.org/wiki/Geschichte_der_Zahnmedizin"
 	},
 	{
 		"date": 1818,
@@ -232,7 +232,7 @@
 	{
 		"date": 1961,
 		"desc": "England und Wales schaffen die Strafbarkeit des Suizidversuchs ab.",
-		"source": "https://hansard.parliament.uk/Commons/1969-05-21/debates/07d25302-420c-4520-a8e8-10fd03506911/AttemptedSuicides"
+		"source": "https://en.wikipedia.org/wiki/Suicide_Act_1961"
 	},
 	{
 		"date": 1846,
@@ -242,7 +242,7 @@
 	{
 		"date": 1847,
 		"desc": "Heinrich Hoffmanns Bildergeschichten erscheinen unter dem Titel „Struwwelpeter“. Darunter sind die Geschichten vom Daumenlutscher und vom Suppen-Kaspar.",
-		"source": "https://www.gnm.de/objekte/urmanuskript-des-struwwelpeters"
+		"source": "https://de.wikipedia.org/wiki/Struwwelpeter"
 	},
 	{
 		"date": 1848,
@@ -257,7 +257,7 @@
 	{
 		"date": 1850,
 		"desc": "Eine Hängebrücke in Angers stürzt ein, als ein Bataillon sie überquert. Mehr als 200 Menschen kommen ums Leben.",
-		"source": "https://archives.angers.fr/aide-memoire/angers-en-dates/almanach-d-angers/1849-1870/index.html"
+		"source": "https://de.wikipedia.org/wiki/H%C3%A4ngebr%C3%BCcke_von_Angers"
 	},
 	{
 		"date": 1893,
@@ -277,7 +277,7 @@
 	{
 		"date": 1859,
 		"desc": "In „Über die Entstehung der Arten“ erklärt Charles Darwin, wie aus gemeinsamen Vorfahren durch natürliche Selektion neue Arten entstehen.",
-		"source": "https://www.darwinproject.ac.uk/about-darwin/origin-species"
+		"source": "https://de.wikipedia.org/wiki/%C3%9Cber_die_Entstehung_der_Arten"
 	},
 	{
 		"date": 1861,
@@ -297,17 +297,17 @@
 	{
 		"date": 1864,
 		"desc": "In einer frühen Fassung des Periodensystems ordnet Lothar Meyer 28 Elemente danach, wie viele Bindungen ihre Atome eingehen können.",
-		"source": "https://lucienne.ens.psl.eu/s/lucienne/page/les-premieres-classifications-periodiques"
+		"source": "https://de.wikipedia.org/wiki/Periodensystem"
 	},
 	{
 		"date": 1866,
 		"desc": "Werner von Siemens baut einen Dynamo, der seine Elektromagnete mit selbst erzeugtem Strom versorgt. Das ebnet den Weg für große Stromgeneratoren.",
-		"source": "https://www.siemens.com/sv-se/company/history-heritage/history-timeline/"
+		"source": "https://de.wikipedia.org/wiki/Elektrischer_Generator"
 	},
 	{
 		"date": 1867,
 		"desc": "Die USA kaufen Alaska für 7,2 Millionen Dollar von Russland.",
-		"source": "https://www.archives.gov/seattle/anchorage-project/related-digital-content"
+		"source": "https://de.wikipedia.org/wiki/Kauf_Alaskas"
 	},
 	{
 		"date": 1870,
@@ -352,7 +352,7 @@
 	{
 		"date": 1883,
 		"desc": "An manchen US-Bahnhöfen ist es zweimal Mittag, als die Eisenbahnen auf einheitliche Zeitzonen umstellen.",
-		"source": "https://guides.loc.gov/this-month-in-business-history/november/day-of-two-noons"
+		"source": "https://en.wikipedia.org/wiki/Time_zone"
 	},
 	{
 		"date": 1885,
@@ -377,7 +377,7 @@
 	{
 		"date": 1887,
 		"desc": "Emil Berliner erhält ein Patent für sein Grammophon. Die späteren flachen Schallplatten lassen sich in großen Stückzahlen vervielfältigen.",
-		"source": "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/"
+		"source": "https://de.wikipedia.org/wiki/Grammophon"
 	},
 	{
 		"date": 1888,
@@ -412,7 +412,7 @@
 	{
 		"date": 1893,
 		"desc": "Neuseeland führt als erstes selbstregiertes Land das aktive Frauenwahlrecht bei Parlamentswahlen ein.",
-		"source": "https://nzhistory.govt.nz/womens-suffrage-day"
+		"source": "https://de.wikipedia.org/wiki/Frauenwahlrecht_in_Neuseeland"
 	},
 	{
 		"date": 1895,
@@ -422,7 +422,7 @@
 	{
 		"date": 1898,
 		"desc": "Kaiserin Elisabeth von Österreich stirbt nach einem Attentat in Genf.",
-		"source": "https://www.bar.admin.ch/de/ermordung-der-kaiserin-elisabeth-von-oesterreich"
+		"source": "https://de.wikipedia.org/wiki/Elisabeth_von_%C3%96sterreich"
 	},
 	{
 		"date": 1899,
@@ -432,7 +432,7 @@
 	{
 		"date": 1902,
 		"desc": "Gottlob Honold entwickelt für Bosch einen Magnetzünder mit Zündkerze. Damit lassen sich auch schnell laufende Benzinmotoren zuverlässig zünden.",
-		"source": "https://www.bosch.com/de/stories/1886-1905-von-der-ersten-werkstatt-zur-fabrik/"
+		"source": "https://en.wikipedia.org/wiki/Spark_plug"
 	},
 	{
 		"date": 1903,
@@ -447,7 +447,7 @@
 	{
 		"date": 1914,
 		"desc": "„Mensch ärgere Dich nicht“ geht in Serie. Der Erfinder Josef Friedrich Schmidt verschenkt die ersten 3.000 Exemplare an Lazarette.",
-		"source": "https://www.schmidtspiele.de/details-93/110-jahre-mensch-aergere-dich-nicht-r-das-deutsche-gesellschaftsspiel-feiert-im-jahr-2024-jubilaeum.html"
+		"source": "https://de.wikipedia.org/wiki/Mensch_%C3%A4rgere_Dich_nicht"
 	},
 	{
 		"date": 1906,
@@ -457,12 +457,12 @@
 	{
 		"date": 1907,
 		"desc": "In Dresden beginnt die Herstellung von Chlorodont, einer Zahnpasta aus der Tube. Sie wird später zum Massenprodukt.",
-		"source": "https://www.emuseum.uni-tuebingen.de/objects/36242/der-werdegang-einer-chlorodonttube"
+		"source": "https://de.wikipedia.org/wiki/Chlorodont"
 	},
 	{
 		"date": 1908,
 		"desc": "Melitta Bentz lässt ihren Kaffeefilter schützen. Beim Aufbrühen hält Papier in einem durchlöcherten Gefäß den Kaffeesatz zurück.",
-		"source": "https://www.dpma.de/english/our_office/publications/ingeniouswomen/110jahrekaffeefilter/index.html"
+		"source": "https://de.wikipedia.org/wiki/Melitta_Bentz"
 	},
 	{
 		"date": 1881,
@@ -482,7 +482,7 @@
 	{
 		"date": 1915,
 		"desc": "Wenceslao Moguel überlebt in Mexiko seine Hinrichtung durch ein Erschießungskommando.",
-		"source": "https://sipse.com/amp/novedades-yucatan/increible-recibio-nueve-balazos-y-sobrevivio-26032.html"
+		"source": "https://en.wikipedia.org/wiki/Wenceslao_Moguel"
 	},
 	{
 		"date": 1917,
@@ -502,12 +502,12 @@
 	{
 		"date": 1918,
 		"desc": "In Deutschland wird das Frauenwahlrecht gesetzlich verankert.",
-		"source": "https://www.bundestag.de/dokumente/textarchiv/1918-11-30-frauenwahlrecht-580156"
+		"source": "https://de.wikipedia.org/wiki/Frauenwahlrecht"
 	},
 	{
 		"date": 1920,
 		"desc": "In den USA beginnt die landesweite Prohibition. Herstellung, Verkauf und Transport alkoholischer Getränke werden verboten.",
-		"source": "https://constitution.congress.gov/constitution/amendment-18/"
+		"source": "https://de.wikipedia.org/wiki/Prohibition_in_den_Vereinigten_Staaten"
 	},
 	{
 		"date": 1919,
@@ -522,7 +522,7 @@
 	{
 		"date": 1922,
 		"desc": "Hans Riegel entwickelt bei Haribo den Tanzbären, den Vorläufer der Goldbären.",
-		"source": "https://www.haribo.com/de-de/ueber-uns/geschichte"
+		"source": "https://de.wikipedia.org/wiki/Haribo"
 	},
 	{
 		"date": 1922,
@@ -532,7 +532,7 @@
 	{
 		"date": 1923,
 		"desc": "Auf dem Höhepunkt der deutschen Hyperinflation kostet ein US-Dollar mehr als vier Billionen Papiermark.",
-		"source": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation"
+		"source": "https://de.wikipedia.org/wiki/Deutsche_Inflation_1914_bis_1923"
 	},
 	{
 		"date": 1925,
@@ -542,7 +542,7 @@
 	{
 		"date": 1928,
 		"desc": "Fritz Pfleumer meldet ein Tonband aus beschichtetem Papier zum Patent an. Darauf lassen sich Töne magnetisch aufzeichnen und wieder abspielen.",
-		"source": "https://www.deutsche-biographie.de/sfz95468.html"
+		"source": "https://de.wikipedia.org/wiki/Fritz_Pfleumer"
 	},
 	{
 		"date": 1928,
@@ -562,7 +562,7 @@
 	{
 		"date": 1929,
 		"desc": "In Atlantic City kommen günstige, in Serie produzierte Sonnenbrillen von Foster Grant in den Verkauf.",
-		"source": "https://blog.sciencemuseum.org.uk/9-surprising-moments-in-the-history-of-sunglasses/"
+		"source": "https://en.wikipedia.org/wiki/Sunglasses"
 	},
 	{
 		"date": 1929,
@@ -587,7 +587,7 @@
 	{
 		"date": 1930,
 		"desc": "Der Moskauer Chirurg Sergei Judin rettet einen Patienten mit einer Bluttransfusion von einem Verstorbenen.",
-		"source": "https://jamanetwork.com/journals/jama/article-abstract/1155765"
+		"source": "https://asclepio.revistas.csic.es/index.php/asclepio/article/download/1117/1901?inline=1"
 	},
 	{
 		"date": 1933,
@@ -607,7 +607,7 @@
 	{
 		"date": 1940,
 		"desc": "Leonard Howell gründet auf Jamaika die erste Rastafari-Siedlung.",
-		"source": "https://www.sciencedirect.com/org/science/article/pii/S1382237313000664"
+		"source": "https://en.wikipedia.org/wiki/Leonard_Howell"
 	},
 	{
 		"date": 1936,
@@ -627,7 +627,7 @@
 	{
 		"date": 1883,
 		"desc": "Der englische Arzt Mortimer Granville beschreibt in einem Buch sein Vibrationsgerät zur Behandlung von Nervenleiden.",
-		"source": "https://books.google.com/books?id=IsgrAQAAMAAJ"
+		"source": "https://en.wikipedia.org/wiki/Joseph_Mortimer_Granville"
 	},
 	{
 		"date": 1938,
@@ -637,7 +637,7 @@
 	{
 		"date": 1938,
 		"desc": "Jerry Siegel und Joe Shuster treten die Rechte an ihrer Comicfigur Superman für 130 Dollar an den Verlag ab.",
-		"source": "https://law.justia.com/cases/federal/district-courts/california/cacdce/2:2004cv08400/166317/293/"
+		"source": "https://en.wikipedia.org/wiki/Jerry_Siegel"
 	},
 	{
 		"date": 1939,
@@ -657,12 +657,12 @@
 	{
 		"date": 1945,
 		"desc": "Sowjetische Truppen befreien die Gefangenen des Konzentrations- und Vernichtungslagers Auschwitz.",
-		"source": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/soviet-forces-liberate-auschwitz"
+		"source": "https://de.wikipedia.org/wiki/KZ_Auschwitz-Birkenau"
 	},
 	{
 		"date": 1945,
 		"desc": "Die Charta der Vereinten Nationen tritt in Kraft. Die neue Organisation soll den Frieden sichern und Konflikte durch Zusammenarbeit lösen.",
-		"source": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=1&mtdsg_no=I-1&src=TREATY"
+		"source": "https://de.wikipedia.org/wiki/Charta_der_Vereinten_Nationen"
 	},
 	{
 		"date": 1946,
@@ -672,12 +672,12 @@
 	{
 		"date": 1947,
 		"desc": "Britisch-Indien wird geteilt. Indien und Pakistan werden unabhängig.",
-		"source": "https://cdn.nationalarchives.gov.uk/documents/education/partition-video-downloadable.pdf"
+		"source": "https://de.wikipedia.org/wiki/Teilung_Indiens"
 	},
 	{
 		"date": 1951,
 		"desc": "George de Mestral meldet seinen Klettverschluss zum Patent an. Inspiriert von Kletten lässt er kleine Haken in Stoffschlaufen greifen.",
-		"source": "https://www.velcro.com/original-thinking/our-timeline-of-innovation/"
+		"source": "https://en.wikipedia.org/wiki/Velcro"
 	},
 	{
 		"date": 1949,
@@ -687,17 +687,17 @@
 	{
 		"date": 1949,
 		"desc": "Neufundland und Labrador schließen sich als zehnte Provinz Kanada an.",
-		"source": "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/newfoundland-and-labrador.html"
+		"source": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador"
 	},
 	{
 		"date": 1949,
 		"desc": "Mao Zedong ruft in Peking die Volksrepublik China aus. Die Kommunisten haben im Bürgerkrieg weite Teile des Landes erobert.",
-		"source": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+		"source": "https://de.wikipedia.org/wiki/Geschichte_der_Volksrepublik_China"
 	},
 	{
 		"date": 1963,
 		"desc": "Rudolf Hells Firma stellt den Farbscanner Chromagraph vor. Er zerlegt Farbfotos elektronisch in die einzelnen Druckfarben.",
-		"source": "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdlapi%2Fdownload&file_ID=11374&tlm_ID=3292"
+		"source": "https://www.hellschreiber.com/hellschreiber-history.htm"
 	},
 	{
 		"date": 1952,
@@ -707,12 +707,12 @@
 	{
 		"date": 1952,
 		"desc": "Im kanadischen Forschungsreaktor NRX in Chalk River kommt es zur teilweisen Kernschmelze.",
-		"source": "https://www.cnsc-ccsn.gc.ca/eng/about-us/history/index.cfm?pedisable=false"
+		"source": "https://de.wikipedia.org/wiki/NRX-Reaktor"
 	},
 	{
 		"date": 1954,
 		"desc": "Die westdeutsche Nationalelf trägt bei der WM Schuhe mit Schraubstollen. Die Stollen lassen sich wechseln und an den nassen Platz im Finale anpassen.",
-		"source": "https://sportmuseum.de/unser-museum/sammlung/Adidas-Fuballschuh-Argentinia--5-FIFA-Fussball-Weltmeisterschaft-1954-Schweiz"
+		"source": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final"
 	},
 	{
 		"date": 1953,
@@ -742,7 +742,7 @@
 	{
 		"date": 1957,
 		"desc": "Das Musical „West Side Story“ hat am Broadway Premiere. Die Geschichte von Romeo und Julia spielt hier zwischen rivalisierenden New Yorker Straßengangs.",
-		"source": "https://www.westsidestory.com/notes-and-letters"
+		"source": "https://en.wikipedia.org/wiki/West_Side_Story"
 	},
 	{
 		"date": 1957,
@@ -757,12 +757,12 @@
 	{
 		"date": 1959,
 		"desc": "Volvo baut Nils Bohlins Dreipunktgurt erstmals serienmäßig ein. Ein einziger Gurt hält Becken und Oberkörper beim Aufprall zurück.",
-		"source": "https://www.volvocars.com/intl/media/press-releases/B9D7CD66A06448F7/"
+		"source": "https://de.wikipedia.org/wiki/Nils_Bohlin"
 	},
 	{
 		"date": 1958,
 		"desc": "Im kanadischen Mordfall Gaétane Bouchard wird eine Haarspur mithilfe der Neutronenaktivierungsanalyse mit dem Haar des Verdächtigen verglichen.",
-		"source": "https://ngl.cengage.com/assets/downloads/forsci_pro0000000541/4827_fun_ch3.pdf"
+		"source": "https://de.wikipedia.org/wiki/Neutronenaktivierungsanalyse"
 	},
 	{
 		"date": 1959,
@@ -817,7 +817,7 @@
 	{
 		"date": 1961,
 		"desc": "Charles Campbell behandelt einen Tumor an der Netzhaut mit einem Rubinlaser. Der Eingriff zeigt, dass sich Gewebe im Auge gezielt mit Licht behandeln lässt.",
-		"source": "https://www.vagelos.columbia.edu/departments-centers/ophthalmology/about-us/our-history/collections/ruby-laser-prototype"
+		"source": "https://en.wikipedia.org/wiki/Laser_medicine"
 	},
 	{
 		"date": 1964,
@@ -837,7 +837,7 @@
 	{
 		"date": 1968,
 		"desc": "Der US-Bürgerrechtler Martin Luther King wird in Memphis ermordet. Sein Tod löst in vielen US-Städten Unruhen aus.",
-		"source": "https://www.justice.gov/crs/timeline-event/assassination-reverend-dr-martin-luther-king-jr"
+		"source": "https://en.wikipedia.org/wiki/Assassination_of_Martin_Luther_King_Jr."
 	},
 	{
 		"date": 1969,
@@ -847,7 +847,7 @@
 	{
 		"date": 1969,
 		"desc": "Helmut Gröttrup und Jürgen Dethloff melden ein Chipkartenpatent an. Die Karte soll mit einem eingebauten Schaltkreis als elektronischer Schlüssel dienen.",
-		"source": "https://www.dpma.de/docs/postergalerie/postergalerie2014_33_chipkarte.pdf"
+		"source": "https://de.wikipedia.org/wiki/J%C3%BCrgen_Dethloff"
 	},
 	{
 		"date": 1969,
@@ -857,7 +857,7 @@
 	{
 		"date": 1969,
 		"desc": "Gäste des New Yorker Stonewall Inn wehren sich gegen eine Polizeirazzia. An den Aufstand erinnert der Christopher Street Day.",
-		"source": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/292948/die-geburtsstunde-des-gay-pride/"
+		"source": "https://de.wikipedia.org/wiki/Stonewall"
 	},
 	{
 		"date": 1971,
@@ -872,12 +872,12 @@
 	{
 		"date": 1972,
 		"desc": "Terroristen nehmen bei den Olympischen Spielen in München Mitglieder der israelischen Mannschaft als Geiseln. Elf israelische Teammitglieder sterben.",
-		"source": "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/erinnerungsort-olympia-attentat-1972"
+		"source": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Olympia-Attentat"
 	},
 	{
 		"date": 1972,
 		"desc": "Bei Christie’s in London wird der angebliche Penis Napoleons zur Versteigerung angeboten. Das Auktionshaus zieht das Stück zurück.",
-		"source": "https://www.sandiegoreader.com/news/1994/feb/17/disappeared-body-parts-dillinger-capone-napoleon-p/"
+		"source": "https://www.theguardian.com/film/2003/oct/16/france"
 	},
 	{
 		"date": 1973,
@@ -887,22 +887,22 @@
 	{
 		"date": 1973,
 		"desc": "Billie Jean King schlägt Bobby Riggs im „Battle of the Sexes“. Der Showkampf macht die Debatte um die Anerkennung von Frauen im Tennis zum TV-Ereignis.",
-		"source": "https://www.billiejeanking.com/battle-of-the-sexes/"
+		"source": "https://de.wikipedia.org/wiki/Billie_Jean_King"
 	},
 	{
 		"date": 1973,
 		"desc": "DJ Kool Herc verlängert bei einer Party in der New Yorker Bronx die Rhythmuspassagen von Schallplatten. Damit prägt er den frühen Hip-Hop.",
-		"source": "https://www.smithsonianmag.com/arts-culture/they-were-just-having-back-school-party-apartment-rec-room-little-did-know-creating-hip-hip-180988814/"
+		"source": "https://de.wikipedia.org/wiki/Hip-Hop"
 	},
 	{
 		"date": 1974,
 		"desc": "Wegen der Watergate-Affäre legt Richard Nixon sein Amt nieder. Er ist der erste US-Präsident, der zurücktritt.",
-		"source": "https://visit.archives.gov/whats-on/explore-exhibits/president-resigns-50-years-later"
+		"source": "https://de.wikipedia.org/wiki/Richard_Nixon"
 	},
 	{
 		"date": 1974,
 		"desc": "In einem US-Supermarkt wird erstmals eine Ware per Strichcode erfasst: eine Packung Kaugummi.",
-		"source": "https://support.gs1.org/support/solutions/articles/43000734073-gs1-historical-timeline"
+		"source": "https://de.wikipedia.org/wiki/Strichcode"
 	},
 	{
 		"date": 1978,
@@ -917,7 +917,7 @@
 	{
 		"date": 1977,
 		"desc": "Die RAF entführt und ermordet den Arbeitgeberpräsidenten Hanns Martin Schleyer. Der Fall steht im Zentrum der Krise, die als Deutscher Herbst bekannt wird.",
-		"source": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/linksterrorismus-rote-armee-fraktion/deutscher-herbst.html"
+		"source": "https://de.wikipedia.org/wiki/Deutscher_Herbst"
 	},
 	{
 		"date": 1977,
@@ -947,12 +947,12 @@
 	{
 		"date": 1979,
 		"desc": "In der NBA zählen Treffer von jenseits der neuen Dreipunktelinie drei Punkte. Das macht Distanzwürfe taktisch wertvoller.",
-		"source": "https://www.nba.com/news/history-3-pointer-evolution-nba-game-larry-bird-stephen-curry-james-harden"
+		"source": "https://en.wikipedia.org/wiki/Three-point_field_goal"
 	},
 	{
 		"date": 1979,
 		"desc": "In Genf fordert die erste Weltklimakonferenz, schädliche Folgen des menschlichen Einflusses auf das Klima zu verhindern.",
-		"source": "https://lpr.adb.org/resource/proceedings-world-climate-conference-conference-experts-climate-and-mankind-geneva-12-23"
+		"source": "https://de.wikipedia.org/wiki/UN-Klimakonferenz"
 	},
 	{
 		"date": 1980,
@@ -972,7 +972,7 @@
 	{
 		"date": 1981,
 		"desc": "Die Bundesrepublik schafft die Essigsäuresteuer ab. Die Abgabe gilt wegen ihres geringen Ertrags als Bagatellsteuer.",
-		"source": "https://www.bpb.de/medien/186073/BMF_Steuern%20von%20A%20bis%20Z.pdf"
+		"source": "https://de.wikipedia.org/wiki/Bagatellsteuer"
 	},
 	{
 		"date": 1982,
@@ -1002,7 +1002,7 @@
 	{
 		"date": 1984,
 		"desc": "Eine Magnetschwebebahn verbindet in Birmingham den Flughafen mit dem Bahnhof. Sie ist die erste Bahn dieser Art im öffentlichen Betrieb.",
-		"source": "https://www.guinnessworldrecords.com/world-records/first-maglev-train-to-enter-public-service"
+		"source": "https://de.wikipedia.org/wiki/Birmingham_Maglev"
 	},
 	{
 		"date": 1983,
@@ -1017,7 +1017,7 @@
 	{
 		"date": 1984,
 		"desc": "Josef Fritzl sperrt seine 18-jährige Tochter in den Keller seines Hauses in Amstetten. Er hält sie dort 24 Jahre lang gefangen.",
-		"source": "https://noe.orf.at/stories/3197736/"
+		"source": "https://de.wikipedia.org/wiki/Josef_Fritzl"
 	},
 	{
 		"date": 1985,
@@ -1027,7 +1027,7 @@
 	{
 		"date": 1986,
 		"desc": "Ein Reaktor im Kernkraftwerk Tschernobyl explodiert. Radioaktive Stoffe gelangen in die Atmosphäre und verteilen sich über weite Teile Europas.",
-		"source": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/577382/1986-reaktorkatastrophe-von-tschernobyl/"
+		"source": "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl"
 	},
 	{
 		"date": 1987,
@@ -1042,12 +1042,12 @@
 	{
 		"date": 1995,
 		"desc": "Das Fraunhofer-Institut legt die Dateiendung „.mp3“ fest. Das Format verkleinert Musikdateien, damit sie sich leichter speichern und verschicken lassen.",
-		"source": "https://www.iis.fraunhofer.de/de/magazin/panorama/2025/30-jahre-mp3.html"
+		"source": "https://de.wikipedia.org/wiki/MP3"
 	},
 	{
 		"date": 1998,
 		"desc": "Larry Page und Sergey Brin gründen Google. Ihre Suchmaschine bewertet Webseiten unter anderem danach, von welchen Seiten sie verlinkt werden.",
-		"source": "https://about.google/company-info/our-story/"
+		"source": "https://de.wikipedia.org/wiki/Google_LLC"
 	},
 	{
 		"date": 1989,
@@ -1057,7 +1057,7 @@
 	{
 		"date": 1990,
 		"desc": "Der Drogenboss Pablo Escobar setzt in Medellín Kopfgelder auf Polizisten aus.",
-		"source": "https://www.washingtonpost.com/archive/politics/1990/04/04/9-policemen-are-killed-in-colombia/e15ce885-8ccb-412d-8663-db44dd5aef7c/"
+		"source": "https://historicaltextarchive.org/books/17/chapter/4"
 	},
 	{
 		"date": 1989,
@@ -1082,7 +1082,7 @@
 	{
 		"date": 1991,
 		"desc": "Die Sowjetunion löst sich auf. Ihre 15 ehemaligen Teilrepubliken sind nun eigenständige Staaten.",
-		"source": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+		"source": "https://de.wikipedia.org/wiki/Zerfall_der_Sowjetunion"
 	},
 	{
 		"date": 1991,
@@ -1097,7 +1097,7 @@
 	{
 		"date": 1992,
 		"desc": "Pablo Escobar flieht aus dem Gefängnis La Catedral, als die kolumbianische Regierung ihn in ein anderes Gefängnis verlegen will.",
-		"source": "https://elpais.com/diario/1992/07/23/internacional/711842408_850215.html"
+		"source": "https://de.wikipedia.org/wiki/Pablo_Escobar"
 	},
 	{
 		"date": 1993,
@@ -1107,17 +1107,17 @@
 	{
 		"date": 1993,
 		"desc": "Brandon Lee stirbt beim Dreh von „The Crow“ durch einen Schuss aus einer Requisitenwaffe.",
-		"source": "https://www.latimes.com/archives/la-xpm-1993-04-02-ca-18323-story.html"
+		"source": "https://de.wikipedia.org/wiki/Brandon_Lee"
 	},
 	{
 		"date": 1994,
 		"desc": "Südafrika hält seine ersten landesweiten Wahlen ab, bei denen alle Bevölkerungsgruppen das Wahlrecht haben.",
-		"source": "https://www.gov.za/issues/20years/milestones-20-years-freedom"
+		"source": "https://de.wikipedia.org/wiki/Wahlen_in_S%C3%BCdafrika_1994"
 	},
 	{
 		"date": 1994,
 		"desc": "Michael Schumacher gewinnt im Benetton die Formel-1-Weltmeisterschaft. Er ist der erste Deutsche, dem das gelingt.",
-		"source": "https://www.michael-schumacher.de/en"
+		"source": "https://de.wikipedia.org/wiki/Michael_Schumacher"
 	},
 	{
 		"date": 1994,
@@ -1142,7 +1142,7 @@
 	{
 		"date": 1994,
 		"desc": "Ein Spielerstreik beendet die Saison der Major League Baseball vorzeitig. Die World Series fällt aus.",
-		"source": "https://www.mlb.com/postseason/history/1994"
+		"source": "https://de.wikipedia.org/wiki/World_Series_1994"
 	},
 	{
 		"date": 1996,
@@ -1157,12 +1157,12 @@
 	{
 		"date": 1996,
 		"desc": "In Belgien wird Marc Dutroux nach dem Verschwinden mehrerer Mädchen festgenommen. Ermittlungsfehler bringen Hunderttausende auf die Straße.",
-		"source": "https://medialibrary.uantwerpen.be/oldcontent/container2608/files/Walgrave%20Manssens%202000%20-%20the%20making%20of%20the%20white%20march.pdf"
+		"source": "https://de.wikipedia.org/wiki/Marc_Dutroux"
 	},
 	{
 		"date": 1996,
 		"desc": "Die britische Regierung vermutet BSE als Ursache einer neuen Form der Creutzfeldt-Jakob-Krankheit.",
-		"source": "https://api.parliament.uk/historic-hansard/written-answers/1996/may/08/bovine-spongiform-encephalopathy"
+		"source": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak"
 	},
 	{
 		"date": 1995,
@@ -1182,7 +1182,7 @@
 	{
 		"date": 1999,
 		"desc": "NTT Docomo führt 176 Emojis von Shigetaka Kurita ein. Mit den kleinen Symbolen lassen sich Nachrichten auf japanischen Handys um Bilder ergänzen.",
-		"source": "https://press.moma.org/wp-content/uploads/2024/11/MoMA_Pirouette-ObjectLabels_Final.pdf"
+		"source": "https://en.wikipedia.org/wiki/Emoji"
 	},
 	{
 		"date": 1999,
@@ -1212,17 +1212,17 @@
 	{
 		"date": 2002,
 		"desc": "Nach einem Streit mit dem Naturschutzverband WWF nennt sich die World Wrestling Federation WWE.",
-		"source": "https://corporate.wwe.com/about/news/2002/05-06-2002"
+		"source": "https://de.wikipedia.org/wiki/WWE"
 	},
 	{
 		"date": 2003,
 		"desc": "Gegen Michael Jackson wird wegen des Verdachts auf sexuellen Missbrauch eines Kindes Anklage erhoben. Das Verfahren endet später mit einem Freispruch.",
-		"source": "https://archives.fbi.gov/archives/news/stories/2009/december/jackson_122209"
+		"source": "https://en.wikipedia.org/wiki/Living_with_Michael_Jackson"
 	},
 	{
 		"date": 2003,
 		"desc": "Ein Stromausfall trifft im Nordosten der USA und in Teilen Kanadas rund 50 Millionen Menschen.",
-		"source": "https://www.energy.gov/oe/august-2003-blackout"
+		"source": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
 	},
 	{
 		"date": 2001,
@@ -1232,7 +1232,7 @@
 	{
 		"date": 2004,
 		"desc": "Chile führt die Scheidung ein. Ehepaare können dadurch eine gültig geschlossene Ehe auflösen und später erneut heiraten.",
-		"source": "https://www.bcn.cl/leychile/navegar?idLey=19947&idVersion=2004-05-17"
+		"source": "https://en.wikipedia.org/wiki/Divorce_law_by_country"
 	},
 	{
 		"date": 2005,
@@ -1257,7 +1257,7 @@
 	{
 		"date": 2006,
 		"desc": "Eine Asiatische Elefantin berührt im Spiegeltest eine Markierung am Kopf. Forschende werten das als Zeichen, dass sie sich selbst erkennt.",
-		"source": "https://doi.org/10.1073/pnas.0608062103"
+		"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
 	},
 	{
 		"date": 2004,
@@ -1267,17 +1267,17 @@
 	{
 		"date": 2007,
 		"desc": "Steve Jobs stellt das erste iPhone vor. Es vereint Telefon, Musikplayer und Internetzugang und lässt sich mit den Fingern auf dem Bildschirm bedienen.",
-		"source": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+		"source": "https://de.wikipedia.org/wiki/IPhone_(1._Generation)"
 	},
 	{
 		"date": 2008,
 		"desc": "Satoshi Nakamoto veröffentlicht das Bitcoin-Whitepaper. Es beschreibt, wie digitale Zahlungen ohne eine Bank als Vermittlerin funktionieren können.",
-		"source": "https://bitcoin.org/bitcoin.pdf"
+		"source": "https://de.wikipedia.org/wiki/Bitcoin"
 	},
 	{
 		"date": 2008,
 		"desc": "Die US-Investmentbank Lehman Brothers meldet Insolvenz an. Die Pleite verschärft die weltweite Finanzkrise.",
-		"source": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+		"source": "https://de.wikipedia.org/wiki/Lehman_Brothers"
 	},
 	{
 		"date": 2009,
@@ -1297,22 +1297,22 @@
 	{
 		"date": 2011,
 		"desc": "Im japanischen Kernkraftwerk Fukushima Daiichi kommt es in drei Reaktoren zur Kernschmelze.",
-		"source": "https://doris.bfs.de/jspui/bitstream/urn%3Anbn%3Ade%3A0221-2013060410695/3/Parlamentsbericht_2011.pdf"
+		"source": "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Fukushima"
 	},
 	{
 		"date": 2012,
 		"desc": "Forschende am CERN melden ein neues Teilchen, das zum Higgs-Boson passt. Der Fund stützt die Erklärung, wie viele Elementarteilchen ihre Masse erhalten.",
-		"source": "https://www.atlas.cern/Discover/Physics/Higgs"
+		"source": "https://de.wikipedia.org/wiki/Higgs-Boson"
 	},
 	{
 		"date": 2014,
 		"desc": "Ein Chirurgenteam in Kapstadt führt die weltweit erste erfolgreiche Penistransplantation durch.",
-		"source": "https://www.su.ac.za/en/about/node/2250?language=en"
+		"source": "https://en.wikipedia.org/wiki/Penis_transplantation"
 	},
 	{
 		"date": 2015,
 		"desc": "Die US-Umweltbehörde deckt auf, dass betroffene VW-Diesel den Abgastest erkennen. Im Straßenverkehr stoßen sie deutlich mehr Stickoxide aus.",
-		"source": "https://www.epa.gov/archive/epa/sites/production/files/2015-10/documents/vw-nov-caa-09-18-15.pdf"
+		"source": "https://de.wikipedia.org/wiki/Abgasskandal"
 	},
 	{
 		"date": 2016,
@@ -1332,7 +1332,7 @@
 	{
 		"date": 2018,
 		"desc": "Deutschland führt im Geburtenregister den Geschlechtseintrag „divers“ ein.",
-		"source": "https://epetitionen.bundestag.de/petitionen/_2017/_11/_28/Petition_75197.abschlussbegruendungpdf.pdf"
+		"source": "https://en.wikipedia.org/wiki/Third_Gender_Act_(Germany)"
 	},
 	{
 		"date": 2018,
@@ -1342,42 +1342,42 @@
 	{
 		"date": 2019,
 		"desc": "Im chinesischen Wuhan häufen sich Fälle einer neuartigen Lungenentzündung. Aus dem Ausbruch entwickelt sich die COVID-19-Pandemie.",
-		"source": "https://www.who.int/news/item/29-06-2020-covidtimeline"
+		"source": "https://de.wikipedia.org/wiki/COVID-19-Pandemie"
 	},
 	{
 		"date": 2020,
 		"desc": "Das Vereinigte Königreich tritt aus der EU aus. Es ist der erste Mitgliedstaat, der die Union verlässt.",
-		"source": "https://www.consilium.europa.eu/en/policies/united-kingdom/"
+		"source": "https://en.wikipedia.org/wiki/Brexit"
 	},
 	{
 		"date": 2021,
 		"desc": "Das Containerschiff Ever Given verkeilt sich quer im Suezkanal und blockiert ihn sechs Tage lang.",
-		"source": "https://gcaptain.com/wp-content/uploads/2023/07/Final-Investigation-Report-Ever-Given-23-March-2021.pdf"
+		"source": "https://de.wikipedia.org/wiki/Ever_Given"
 	},
 	{
 		"date": 2022,
 		"desc": "Russland beginnt eine großangelegte Invasion der Ukraine.",
-		"source": "https://www.un.org/sg/en/content/sg/statements/2022-02-24/statement-the-secretary-general-ukraine"
+		"source": "https://de.wikipedia.org/wiki/Russischer_%C3%9Cberfall_auf_die_Ukraine_seit_2022"
 	},
 	{
 		"date": 2022,
 		"desc": "Eine NASA-Sonde rammt gezielt den Asteroidenmond Dimorphos. Seine Umlaufzeit sinkt um rund 30 Minuten.",
-		"source": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+		"source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"
 	},
 	{
 		"date": 2023,
 		"desc": "Deutschland schaltet seine letzten Atomkraftwerke ab.",
-		"source": "https://www.bundesregierung.de/breg-de/schwerpunkte/bezahlbare-und-saubere-energie-1581908"
+		"source": "https://de.wikipedia.org/wiki/Kernenergie_in_Deutschland"
 	},
 	{
 		"date": 2024,
 		"desc": "Die Olympischen Sommerspiele in Paris werden an der Seine eröffnet, erstmals außerhalb eines Stadions.",
-		"source": "https://www.olympics.com/ioc/paris-2024-urban-games"
+		"source": "https://en.wikipedia.org/wiki/2024_Summer_Olympics_opening_ceremony"
 	},
 	{
 		"date": 2025,
 		"desc": "Mit Leo XIV. wird erstmals ein in den USA geborener Kardinal zum Papst gewählt.",
-		"source": "https://www.usccb.org/news/2025/vaticans-2025-year-brings-new-pope-renewed-focus-unity-peace"
+		"source": "https://en.wikipedia.org/wiki/Pope_Leo_XIV"
 	},
 	{
 		"date": 2025,
@@ -1387,6 +1387,6 @@
 	{
 		"date": 2026,
 		"desc": "Vier Menschen fliegen mit Artemis II um den Mond und entfernen sich dabei weiter von der Erde als alle Menschen vor ihnen.",
-		"source": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+		"source": "https://de.wikipedia.org/wiki/Artemis_2"
 	}
 ]

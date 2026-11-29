@@ -14,6 +14,6 @@
         }
     },
     "tasks": {
-        "start": "deno run -A xxx.js"
+        "check-sources": "deno run --allow-read=data/dates.json --allow-net scripts/check-sources.js"
     }
 }

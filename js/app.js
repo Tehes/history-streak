@@ -158,6 +158,7 @@ function finishGame() {
 	}
 
 	progress.textContent = `Score: ${points} · ${newHighScore ? "Neuer Highscore" : "Highscore"}: ${highScore}`;
+	globalThis.umami?.track("historyStreak", { score: points });
 }
 
 function centerCard(container, card, behavior = reducedMotion.matches ? "auto" : "smooth") {

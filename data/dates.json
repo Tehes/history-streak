@@ -10,6 +10,16 @@
 		"source": "https://de.wikipedia.org/wiki/Gladiator"
 	},
 	{
+		"date": 476,
+		"desc": "Der Heerführer Odoaker setzt Kaiser Romulus Augustulus ab. Das gilt als Ende des Weströmischen Reiches.",
+		"source": "https://de.wikipedia.org/wiki/Westr%C3%B6misches_Reich"
+	},
+	{
+		"date": 525,
+		"desc": "Der Mönch Dionysius Exiguus berechnet die Ostertermine. In seiner Tabelle zählt er die Jahre ab Christi Geburt, wie wir es heute noch tun.",
+		"source": "https://de.wikipedia.org/wiki/Dionysius_Exiguus"
+	},
+	{
 		"date": 752,
 		"desc": "Stephan stirbt vier Tage nach seiner Wahl zum Papst an einem Schlaganfall, noch vor seiner Bischofsweihe.",
 		"source": "https://de.wikipedia.org/wiki/Stephan_(II.)"
@@ -30,9 +40,19 @@
 		"source": "https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa"
 	},
 	{
+		"date": 1324,
+		"desc": "Mansa Musa, der Herrscher von Mali, pilgert nach Mekka. In Kairo verschenkt er so viel Gold, dass dort Berichten zufolge der Goldpreis sinkt.",
+		"source": "https://www.bl.uk/stories/blogs/posts/african-kings-on-medieval-and-renaissance-maps"
+	},
+	{
 		"date": 1327,
 		"desc": "Dem Parlament in Lincoln wird der Tod Eduards II. gemeldet. Wie der abgesetzte König in Gefangenschaft zu Tode kommt, bleibt umstritten.",
 		"source": "https://de.wikipedia.org/wiki/Eduard_II._(England)#Gefangenschaft_und_Tod"
+	},
+	{
+		"date": 1347,
+		"desc": "Der Schwarze Tod erreicht die Hafenstadt Messina auf Sizilien. In den folgenden Jahren sterben in Europa Millionen Menschen an der Pest.",
+		"source": "https://de.wikipedia.org/wiki/Schwarzer_Tod"
 	},
 	{
 		"date": 1453,
@@ -308,6 +328,11 @@
 		"date": 1867,
 		"desc": "Die USA kaufen Alaska für 7,2 Millionen Dollar von Russland.",
 		"source": "https://de.wikipedia.org/wiki/Kauf_Alaskas"
+	},
+	{
+		"date": 1868,
+		"desc": "Ein Erlass stellt in Japan die Kaiserherrschaft wieder her. Die Meiji-Restauration beendet die Herrschaft der Shogune.",
+		"source": "https://de.wikipedia.org/wiki/Meiji-Restauration"
 	},
 	{
 		"date": 1870,
@@ -750,6 +775,11 @@
 		"source": "https://de.wikipedia.org/wiki/Afrikanisierte_Honigbiene"
 	},
 	{
+		"date": 1957,
+		"desc": "Die britische Kolonie Goldküste wird als Ghana unabhängig. Das gibt anderen Unabhängigkeitsbewegungen in Afrika Auftrieb.",
+		"source": "https://www.bibb.de/dienst/publikationen/download/20501"
+	},
+	{
 		"date": 1958,
 		"desc": "Artur Fischer meldet einen Spreizdübel aus Kunststoff zum Patent an. Beim Eindrehen der Schraube klemmt er sich in der Bohrung fest.",
 		"source": "https://patents.google.com/patent/DE1097117"
@@ -1080,6 +1110,11 @@
 		"source": "https://de.wikipedia.org/wiki/Funkuhr"
 	},
 	{
+		"date": 1990,
+		"desc": "Die DDR tritt der Bundesrepublik bei. Nach mehr als 40 Jahren staatlicher Teilung ist Deutschland wiedervereint.",
+		"source": "https://de.wikipedia.org/wiki/Deutsche_Wiedervereinigung"
+	},
+	{
 		"date": 1991,
 		"desc": "Die Sowjetunion löst sich auf. Ihre 15 ehemaligen Teilrepubliken sind nun eigenständige Staaten.",
 		"source": "https://de.wikipedia.org/wiki/Zerfall_der_Sowjetunion"
@@ -1295,6 +1330,11 @@
 		"source": "https://de.wikipedia.org/wiki/Ausbruch_des_Eyjafjallaj%C3%B6kull_2010"
 	},
 	{
+		"date": 2010,
+		"desc": "In Chile bringt eine Rettungskapsel 33 Bergleute einzeln an die Oberfläche. Nach einem Einsturz waren sie 69 Tage lang eingeschlossen.",
+		"source": "https://de.wikipedia.org/wiki/Grubenungl%C3%BCck_von_San_Jos%C3%A9"
+	},
+	{
 		"date": 2011,
 		"desc": "Im japanischen Kernkraftwerk Fukushima Daiichi kommt es in drei Reaktoren zur Kernschmelze.",
 		"source": "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Fukushima"
@@ -1323,6 +1363,11 @@
 		"date": 2017,
 		"desc": "In Deutschland wird die Ehe für gleichgeschlechtliche Paare geöffnet.",
 		"source": "https://de.wikipedia.org/wiki/Gleichgeschlechtliche_Ehe"
+	},
+	{
+		"date": 2017,
+		"desc": "Kim Wall steigt für ein Interview in Peter Madsens U-Boot und verschwindet. Im Jahr darauf wird Madsen wegen Mordes an ihr verurteilt.",
+		"source": "https://de.wikipedia.org/wiki/Kim_Wall_(Journalistin)#Verschwinden_und_Tod"
 	},
 	{
 		"date": 2018,

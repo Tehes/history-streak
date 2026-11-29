@@ -21,7 +21,7 @@ History Streak is a solo browser game about placing historical events on a timel
    per run.
 5. Review your score and your high score, which is saved in your browser. Select **Neues Spiel** to start another run.
 
-The game is in German. The deck contains 278 events from 105 to 2026.
+The game is in German. The deck contains 287 events from 105 to 2026.
 
 ---
 
@@ -42,10 +42,11 @@ requests, and a successful response does not confirm that a source still support
 
 ### Writing Cards
 
-Describe the event in one or two German sentences and make its historical significance concrete by showing what
-changed, what became possible, or why it marked a turning point. Use familiar names for events and inventions so
-players can tell at a glance what the card is about. If a later commemoration helps players recognize the event,
-name it and make the chronology clear. Call something a first only when the source supports it. At the minimum
+Describe the event in one or two German sentences. For historical milestones, show what changed, what became
+possible, or why the event marked a turning point. For widely reported events, include the detail people are
+likely to remember. Use familiar names for events and inventions so players can tell at a glance what the card
+is about. If a later commemoration helps players recognize the event, name it and make the chronology clear.
+Call something a first only when the source supports it. At the minimum
 portrait viewport width of **390 CSS pixels**, the card measures **260 × 265 CSS pixels**. The full description must
 fit without scrolling even when the year and source link are visible. Judge length by how the text wraps.
 

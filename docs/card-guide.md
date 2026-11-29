@@ -10,6 +10,8 @@ in time.
 - **Why does the event matter historically?** Say what it made possible, what it revealed, or what changed as a
   result. The impact can be on everyday life, a region, or a field. The end of an era, a political turning point,
   or a newly established right can also make a good card. For a first, focus on what it changed or demonstrated.
+- **Did the event receive widespread media coverage?** A story many players remember from the news can be
+  worth a card in its own right. Focus on the moment or detail people are likely to recognize.
 - **What helps players place the event in time?** Even an unusual event should offer a clue, such as a familiar
   person, a technology, or some historical context. The clue can narrow down the period while leaving the exact
   year open.
@@ -47,9 +49,9 @@ this card, use the year and source from the mission history. [NASA’s Mariner 4
 
 1. Read the current deck, identify periods with few anchors, and look for candidates in those periods. Focus on a
    particular region or topic as well if useful.
-2. Check each event against the deck, including entries with different wording. Use a suitable source to verify
-   what makes each event historically significant and whether the source supports the year and the claim on the card.
-   Flag open questions and check how the text wraps using the rules in the README.
+2. Check each event against the deck, including entries with different wording. Check its historical significance
+   or the breadth of its media coverage, as applicable. Verify that the source supports the year and the claim on
+   the card. Flag open questions and check how the text wraps using the rules in the README.
 3. Present a short, numbered list for selection. Include the year, card text, and source for each proposal. Briefly
    explain why the event matters and how players can place it in time without knowing the exact year. If a proposal
    came from the API, include the original entry as well.

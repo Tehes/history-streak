@@ -1,10 +1,15 @@
 import historicalDates from "../data/dates.json" with { type: "json" };
 
 const highScoreKey = "history-streak.highscore.strikes";
+const drawnCardsKey = "history-streak.drawn-cards";
+const encoder = new TextEncoder();
+const tokenLength = 7;
+const tokenBase = 36;
 const maxStrikes = 3;
 const maxShuffles = 3;
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const timelineCards = [];
+const drawnCardKeys = new Set();
 let drawPile = [];
 let currentCard;
 let points = 0;
@@ -25,17 +30,64 @@ const shuffleCount = document.querySelector("#shufflesLeft");
 const progress = document.querySelector("#progress");
 const cardTemplate = document.querySelector("#cardTemplate");
 
-function drawCard(excludedCard) {
-	if (drawPile.length === 0) {
-		drawPile = historicalDates.filter((card) => card !== excludedCard);
-
-		for (let index = drawPile.length - 1; index > 0; index--) {
-			const randomIndex = Math.floor(Math.random() * (index + 1));
-			[drawPile[index], drawPile[randomIndex]] = [drawPile[randomIndex], drawPile[index]];
-		}
+function getCardKey(card) {
+	// FNV-1a hashes the UTF-8 text into a 32-bit value.
+	let hash = 0x811c9dc5;
+	for (const byte of encoder.encode(card.desc)) {
+		hash = Math.imul(hash ^ byte, 0x01000193);
 	}
 
-	return drawPile.pop();
+	const token = (hash >>> 0).toString(tokenBase).padStart(tokenLength, "0");
+	return `${card.date}_${token}`;
+}
+
+function shuffleDrawPile() {
+	for (let index = drawPile.length - 1; index > 0; index--) {
+		const randomIndex = Math.floor(Math.random() * (index + 1));
+		[drawPile[index], drawPile[randomIndex]] = [drawPile[randomIndex], drawPile[index]];
+	}
+}
+
+function restoreDrawPile() {
+	try {
+		const savedKeys = JSON.parse(sessionStorage.getItem(drawnCardsKey));
+		if (!Array.isArray(savedKeys)) {
+			return;
+		}
+
+		const saved = new Set(savedKeys);
+		drawPile = historicalDates.filter((card) => {
+			const key = getCardKey(card);
+			if (saved.has(key)) {
+				drawnCardKeys.add(key);
+				return false;
+			}
+			return true;
+		});
+		shuffleDrawPile();
+	} catch (error) {
+		console.warn("Could not restore the draw pile.", error);
+	}
+}
+
+function drawCard(excludedCard) {
+	if (drawPile.length === 0) {
+		drawnCardKeys.clear();
+		if (excludedCard) {
+			drawnCardKeys.add(getCardKey(excludedCard));
+		}
+		drawPile = historicalDates.filter((card) => card !== excludedCard);
+		shuffleDrawPile();
+	}
+
+	const card = drawPile.pop();
+	drawnCardKeys.add(getCardKey(card));
+	try {
+		sessionStorage.setItem(drawnCardsKey, JSON.stringify([...drawnCardKeys]));
+	} catch (error) {
+		console.warn("Could not save the draw pile.", error);
+	}
+	return card;
 }
 
 function readHighScore() {
@@ -235,7 +287,6 @@ function placeCard(index, keyboard) {
 
 function startGame(keyboard = false) {
 	placementAnimation?.cancel();
-	drawPile = [];
 	points = 0;
 	strikes = 0;
 	shufflesLeft = maxShuffles;
@@ -273,6 +324,7 @@ function init() {
 		renderShuffle();
 		showNextCard(currentCard);
 	});
+	restoreDrawPile();
 	startGame();
 }
 

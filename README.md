@@ -10,8 +10,8 @@ History Streak is a solo browser game about placing historical events on a timel
 
 ## How to Play
 
-1. Each run starts with one dated event on the timeline. The remaining cards are drawn one at a time. When the deck
-   runs out, it is shuffled again and events can repeat.
+1. Each run starts with one dated event on the timeline. Runs in the same browser tab share a deck, even after a
+   reload. When the deck runs out, it is shuffled again and events can repeat.
 2. Click a plus on the timeline to place the current card. Place older events to the left and newer events to the
    right. Cards from the same year can go in either order.
 3. Each correct placement reveals the year and a source link, earns one point, and brings up the next card. Each mistake

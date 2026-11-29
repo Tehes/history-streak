@@ -198,6 +198,7 @@ function renderShuffle() {
 }
 
 function finishGame() {
+	timeline.classList.add("finished");
 	highScore = Math.max(highScore, readHighScore());
 	const newHighScore = points > highScore;
 	if (newHighScore) {
@@ -297,6 +298,7 @@ function startGame(keyboard = false) {
 		icon.classList.remove("active");
 	}
 	feedback.textContent = "";
+	timeline.classList.remove("finished");
 
 	renderTimeline();
 	renderShuffle();

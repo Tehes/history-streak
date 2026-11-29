@@ -339,6 +339,11 @@ main {
 	transition-property: none;
 }
 
+#timeline.finished::before,
+#timeline.finished::after {
+	flex-basis: max(0px, var(--timeline-edge-space));
+}
+
 .card-slot {
 	min-height: calc(var(--card-height) + 2 * var(--space-medium) + var(--space-small) + var(--space-large));
 	align-items: center;
@@ -439,5 +444,8 @@ PLACEMENT BUTTONS
 
 .gap:disabled {
 	cursor: default;
-	visibility: hidden;
+}
+
+#timeline.finished .gap {
+	display: none;
 }

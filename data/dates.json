@@ -1410,6 +1410,11 @@
 		"source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"
 	},
 	{
+		"date": 2022,
+		"desc": "OpenAI veröffentlicht den KI-Chatbot ChatGPT. Damit kann ein breites Publikum generative KI nutzen und sich Fragen beantworten, Texte verfassen oder Programmcode schreiben lassen.",
+		"source": "https://openai.com/index/chatgpt/"
+	},
+	{
 		"date": 2023,
 		"desc": "Deutschland schaltet seine letzten Atomkraftwerke ab.",
 		"source": "https://de.wikipedia.org/wiki/Kernenergie_in_Deutschland"

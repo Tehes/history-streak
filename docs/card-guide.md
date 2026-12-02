@@ -12,9 +12,11 @@ in time.
   or a newly established right can also make a good card. For a first, focus on what it changed or demonstrated.
 - **Did the event receive widespread media coverage?** A story many players remember from the news can be
   worth a card in its own right. Focus on the moment or detail people are likely to recognize.
-- **What helps players place the event in time?** Even an unusual event should offer a clue, such as a familiar
-  person, a technology, or some historical context. The clue can narrow down the period while leaving the exact
-  year open.
+- **Is the event surprising or memorable?** An extraordinary, curious, or entertaining event can earn a card
+  even if it had little historical impact or received little media coverage.
+- **How difficult is the event to place?** A familiar person, a technology, or some historical context can
+  narrow down the period without giving away the year. Such clues make a card stronger but are not required.
+  Judge difficulty across the deck: keep some hard-to-place cards, but do not let them dominate.
 - **Which moment tells the story best?** For an invention, it is often the first demonstration, the start of sales,
   or the first practical use. A patent filing can work if it was the turning point. For an anniversary, look for
   the original event.
@@ -49,10 +51,10 @@ this card, use the year and source from the mission history. [NASA’s Mariner 4
 
 1. Read the current deck, identify periods with few anchors, and look for candidates in those periods. Focus on a
    particular region or topic as well if useful.
-2. Check each event against the deck, including entries with different wording. Check its historical significance
-   or the breadth of its media coverage, as applicable. Verify that the source supports the year and the claim on
+2. Check each event against the deck, including entries with different wording. Check what makes it worth playing: historical
+   significance, widespread coverage, or a surprising story. Consider how its difficulty fits the deck. Verify that the source supports the year and the claim on
    the card. Flag open questions and check how the text wraps using the rules in the README.
 3. Present a short, numbered list for selection. Include the year, card text, and source for each proposal. Briefly
-   explain why the event matters and how players can place it in time without knowing the exact year. If a proposal
-   came from the API, include the original entry as well.
+   explain why the event is worth a card and what, if anything, helps players place it in time without giving away
+   the year. If a proposal came from the API, include the original entry as well.
 4. Add each card to `data/dates.json` only after it has been explicitly approved.

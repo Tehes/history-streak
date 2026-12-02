@@ -1543,5 +1543,55 @@
 		"date": 1783,
 		"desc": "In Versailles hebt zum ersten Mal ein Heißluftballon mit Lebewesen an Bord ab. Im Korb sitzen ein Schaf, eine Ente und ein Hahn.",
 		"source": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
+	},
+	{
+		"date": 1431,
+		"desc": "Im Hundertjährigen Krieg wird Jeanne d’Arc in Rouen als Ketzerin hingerichtet. Fast 500 Jahre später spricht die katholische Kirche sie heilig.",
+		"source": "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110126.html"
+	},
+	{
+		"date": 1800,
+		"desc": "Alessandro Volta stellt die erste elektrische Batterie vor. Sie liefert einen stetigen Strom statt nur kurzer elektrischer Entladungen.",
+		"source": "https://makingscience.royalsociety.org/items/l-and-p_11_137/letter-account-of-electricity-excited-by-contact-and-conducting-substances-of-different-kinds-from-alessandro-volta-to-joseph-banks"
+	},
+	{
+		"date": 1817,
+		"desc": "Karl Drais fährt in Mannheim erstmals öffentlich mit einem Vorläufer des Fahrrads. Pedale hat die Laufmaschine nicht: Er stößt sich mit den Füßen vom Boden ab.",
+		"source": "https://www.mannheim.de/de/tourismus-entdecken/stadtgeschichte/stadtpunkte/buergertum-handel-industrie/karl-drais-und-seine-laufmaschine"
+	},
+	{
+		"date": 1637,
+		"desc": "In den Niederlanden steigt der Preis für die Zwiebeln einer Tulpensorte in gut einem Monat auf das Zwölffache. Kurz darauf platzt die Spekulationsblase.",
+		"source": "https://penelope.uchicago.edu/encyclopaedia_romana/aconite/tulipomania.html"
+	},
+	{
+		"date": 1665,
+		"desc": "Robert Hooke zeigt in seinem Buch „Micrographia“, wie Kork unter dem Mikroskop aussieht. Die winzigen Kammern nennt er Zellen.",
+		"source": "https://www.mbl.edu/research/research-centers/eugene-bell-center/featured-projects/seeing-cells-exhibit/seeing-cells-life"
+	},
+	{
+		"date": 1840,
+		"desc": "In Großbritannien erscheint die erste aufklebbare Briefmarke der Welt. Die schwarze Marke zeigt Königin Victoria und kostet einen Penny.",
+		"source": "https://www.royalmintmuseum.org.uk/journal/guest-articles/penny-black"
+	},
+	{
+		"date": 1796,
+		"desc": "Der englische Arzt Edward Jenner zeigt, dass eine Impfung vor Pocken schützen kann. Seine Methode wird zum Ausgangspunkt der modernen Schutzimpfung.",
+		"source": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+	},
+	{
+		"date": 1815,
+		"desc": "Auf der indonesischen Insel Sumbawa bricht der Vulkan Tambora aus. Im Jahr darauf fällt der Sommer in Teilen Europas und Nordamerikas ungewöhnlich kalt aus.",
+		"source": "https://www.hist.unibe.ch/unibe/portal/fak_historisch/dga/hist/content/e11168/e52524/e69145/e186327/e1752851/pane1753051/e205440/L-LuterbacherPfister2015_NatureGeosci_Tambora_ger.pdf#page=1"
+	},
+	{
+		"date": 1829,
+		"desc": "Louis Braille veröffentlicht erstmals seine Punktschrift. Blinde Menschen können die Buchstaben mit den Fingerspitzen lesen: Jeder besteht aus bis zu sechs erhabenen Punkten.",
+		"source": "https://www.perkins.org/tactile-books/"
+	},
+	{
+		"date": 1896,
+		"desc": "In Athen finden die ersten Olympischen Spiele der Neuzeit statt. Der Grieche Spyridon Louis gewinnt den Marathon und wird im Stadion gefeiert.",
+		"source": "https://www.olympics.com/ioc/news/athens-1896-125-years-of-shared-olympic-values"
 	}
 ]

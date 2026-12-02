@@ -1443,5 +1443,55 @@
 		"date": 2026,
 		"desc": "Vier Menschen fliegen mit Artemis II um den Mond und entfernen sich dabei weiter von der Erde als alle Menschen vor ihnen.",
 		"source": "https://de.wikipedia.org/wiki/Artemis_2"
+	},
+	{
+		"date": 79,
+		"desc": "Der Vesuv bricht aus und verschüttet die römische Stadt Pompeji. Unter der Asche bleiben ganze Straßenzüge erhalten.",
+		"source": "https://whc.unesco.org/en/list/829/"
+	},
+	{
+		"date": 537,
+		"desc": "Kaiser Justinian weiht in Konstantinopel die neu erbaute Hagia Sophia ein. Ihre gewaltige Kuppel überspannt den Hauptraum der Kirche.",
+		"source": "https://www.metmuseum.org/en/essays/hagia-sophia-532-37"
+	},
+	{
+		"date": 622,
+		"desc": "Mohammed wandert von Mekka nach Medina aus. Mit dem Jahr dieser Auswanderung beginnt die islamische Zeitrechnung.",
+		"source": "https://stories.hsm.ox.ac.uk/science-in-the-islamic-world-maps/"
+	},
+	{
+		"date": 794,
+		"desc": "Japans Kaiserhof zieht nach Heian-kyō, dem heutigen Kyoto. Die Stadt bleibt über tausend Jahre kaiserliche Hauptstadt.",
+		"source": "https://whc.unesco.org/en/list/688"
+	},
+	{
+		"date": 868,
+		"desc": "In China wird das buddhistische Diamant-Sutra auf eine Papierrolle gedruckt. Es ist das älteste erhaltene vollständige Druckbuch mit einem angegebenen Datum.",
+		"source": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/articles/buddhism-on-the-ground/buddhist-texts-the-diamond-sutra/"
+	},
+	{
+		"date": 1206,
+		"desc": "Mongolische Adlige rufen den Heerführer Temüdschin auf einer Versammlung zum Dschingis Khan aus. Damit beginnt das Mongolische Reich.",
+		"source": "https://artsandculture.google.com/asset/chinggis-khan-1162-1227/5AFDqz2Hqn6e9g?hl=en"
+	},
+	{
+		"date": 1291,
+		"desc": "Venedig verbannt Glasöfen aus der Stadt und verlegt die Glasherstellung nach Murano. Ein Grund dafür ist die Brandgefahr.",
+		"source": "https://archivio-correr.visitmuve.it/en/mostre-en/archivio-mostre-en/the-adventure-of-glass-a-millennium-of-venetian-art/2011/10/5801/dalle-origini-al-quattrocento-1/"
+	},
+	{
+		"date": 1521,
+		"desc": "Hernán Cortés und seine indigenen Verbündeten nehmen Tenochtitlán ein. Mit dem Fall der Hauptstadt endet die Herrschaft der Azteken.",
+		"source": "https://ciencia.unam.mx/leer/1141/especial-mexico-500-la-fuerza-indigena-en-la-caida-de-tenochtitlan-"
+	},
+	{
+		"date": 1543,
+		"desc": "Nikolaus Kopernikus veröffentlicht ein Buch, in dem die Erde um die Sonne kreist. Damit widerspricht er dem damals vorherrschenden Weltbild.",
+		"source": "https://library.si.edu/es/digital-library/book/nicolaicopernici00cope"
+	},
+	{
+		"date": 1799,
+		"desc": "Französische Soldaten finden in Ägypten den Stein von Rosette. Dieselbe Inschrift steht darauf in drei Schriften und hilft später, die Hieroglyphen zu entziffern.",
+		"source": "https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf#page=17"
 	}
 ]

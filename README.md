@@ -21,7 +21,7 @@ History Streak is a solo browser game about placing historical events on a timel
    per run.
 5. Review your score and your high score, which is saved in your browser. Select **Neues Spiel** to start another run.
 
-The game is in German. The deck contains 287 events from 105 to 2026.
+The game is in German. The deck contains 299 events from 79 to 2026.
 
 ---
 

@@ -1493,5 +1493,55 @@
 		"date": 1799,
 		"desc": "Französische Soldaten finden in Ägypten den Stein von Rosette. Dieselbe Inschrift steht darauf in drei Schriften und hilft später, die Hieroglyphen zu entziffern.",
 		"source": "https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf#page=17"
+	},
+	{
+		"date": 1021,
+		"desc": "Wikinger fällen in Neufundland Bäume. Die Jahrringe ihrer Holzstücke belegen, dass sie lange vor Kolumbus in Nordamerika waren.",
+		"source": "https://www.rug.nl/news/2021/10/europeans-in-the-americas-1000-years-ago?lang=en"
+	},
+	{
+		"date": 1202,
+		"desc": "Fibonacci zeigt in einem Rechenbuch, wie man mit den indisch-arabischen Ziffern rechnet. Seine Beispiele handeln unter anderem von Preisen und Währungen.",
+		"source": "https://research.aber.ac.uk/files/18097512/Tiddeman_Megan.pdf#page=185"
+	},
+	{
+		"date": 1522,
+		"desc": "Von fünf Schiffen der Magellan-Expedition kehrt nur die „Victoria“ nach Spanien zurück. Unter Juan Sebastián Elcano vollendet sie die erste Weltumsegelung.",
+		"source": "https://artsandculture.google.com/story/the-first-ships-to-circumnavigate-the-globe-fundacion-elkano/qQUBY6gpsDqhKQ?hl=en"
+	},
+	{
+		"date": 1569,
+		"desc": "Gerhard Mercator veröffentlicht eine Weltkarte für die Seefahrt. Darauf lässt sich ein Kurs mit gleichbleibender Kompassrichtung als gerade Linie einzeichnen.",
+		"source": "https://link.springer.com/article/10.1007/s42489-022-00115-5"
+	},
+	{
+		"date": 1582,
+		"desc": "In Rom folgt auf den 4. Oktober direkt der 15. Oktober. Bei der Einführung des gregorianischen Kalenders werden zehn Tage übersprungen.",
+		"source": "https://en.wikisource.org/wiki/Translation:Inter_gravissimas"
+	},
+	{
+		"date": 1635,
+		"desc": "Japans Shōgun verbietet seinen Untertanen die Ausreise und die Rückkehr aus dem Ausland. Die Kontakte zur Außenwelt bleiben über 200 Jahre stark eingeschränkt.",
+		"source": "https://afe.easia.columbia.edu/main_pop/ps/ps_japan-tokugawa-edicts-foreigners.htm"
+	},
+	{
+		"date": 1666,
+		"desc": "Der Große Brand von London beginnt in einer Bäckerei in der Pudding Lane. Innerhalb von vier Tagen zerstört er mehr als 13.000 Häuser.",
+		"source": "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/"
+	},
+	{
+		"date": 1687,
+		"desc": "Isaac Newton veröffentlicht seine „Principia“. Darin erklärt er, dass dieselbe Anziehungskraft einen Stein fallen lässt und den Mond auf seiner Bahn hält.",
+		"source": "https://www.loc.gov/item/2021667054/"
+	},
+	{
+		"date": 1215,
+		"desc": "Englands Adlige zwingen König Johann, die Magna Carta zu besiegeln. Freie Männer darf er nicht ohne rechtmäßiges Urteil oder gesetzliche Grundlage einsperren.",
+		"source": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/"
+	},
+	{
+		"date": 1783,
+		"desc": "In Versailles hebt zum ersten Mal ein Heißluftballon mit Lebewesen an Bord ab. Im Korb sitzen ein Schaf, eine Ente und ein Hahn.",
+		"source": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
 	}
 ]

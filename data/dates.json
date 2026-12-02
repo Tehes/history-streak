@@ -46,8 +46,8 @@
 	},
 	{
 		"date": 1327,
-		"desc": "Dem Parlament in Lincoln wird der Tod Eduards II. gemeldet. Wie der abgesetzte König in Gefangenschaft zu Tode kommt, bleibt umstritten.",
-		"source": "https://de.wikipedia.org/wiki/Eduard_II._(England)#Gefangenschaft_und_Tod"
+		"desc": "Das englische Parlament drängt König Eduard II. zur Abdankung. Seit über 300 Jahren ist in England kein gesalbter König mehr gegen seinen Willen vom Thron gedrängt worden.",
+		"source": "https://www.royal.uk/edward-ii"
 	},
 	{
 		"date": 1347,
@@ -166,8 +166,8 @@
 	},
 	{
 		"date": 1769,
-		"desc": "Restif de la Bretonne veröffentlicht „Le Pornographe“. Das Buch ist ein Reformvorschlag, wie der Staat die Prostitution regeln soll.",
-		"source": "https://de.wikipedia.org/wiki/Pornografie"
+		"desc": "Restif de la Bretonne schlägt in „Le Pornographe“ vor, Prostitution staatlich zu regeln. Das Wort im Buchtitel ist ein Vorläufer des heutigen Begriffs „Pornografie“.",
+		"source": "https://www.retifdelabretonne.net/les-mots-de-retif"
 	},
 	{
 		"date": 1776,
@@ -220,9 +220,9 @@
 		"source": "https://de.wikipedia.org/wiki/Geschichte_der_Zahnmedizin"
 	},
 	{
-		"date": 1818,
-		"desc": "Der schwerhörige Ludwig van Beethoven benutzt Konversationshefte, in die seine Gesprächspartner ihre Worte schreiben.",
-		"source": "https://de.wikipedia.org/wiki/Ludwig_van_Beethoven"
+		"date": 1824,
+		"desc": "Obwohl Beethoven taub ist, steht er bei der Uraufführung seiner Neunten Sinfonie mit auf der Bühne. Einem Bericht zufolge bemerkt er den Beifall erst, als ihn Sängerinnen zum Publikum drehen.",
+		"source": "https://internet.beethoven.de/de/ausstellung/beethoven-in-briefmarken/"
 	},
 	{
 		"date": 1820,
@@ -390,9 +390,9 @@
 		"source": "https://de.wikipedia.org/wiki/Daimler-Reitwagen"
 	},
 	{
-		"date": 1880,
-		"desc": "Die Bostoner Druckerei von Louis Prang veranstaltet ihren ersten Wettbewerb für Weihnachtskarten.",
-		"source": "https://www.hrm.org/louis-prang-co-christmas-card-competitions/"
+		"date": 1843,
+		"desc": "Henry Cole lässt in England eine Weihnachtskarte entwerfen und zum Verkauf anbieten. Sie gilt als erste kommerzielle Weihnachtskarte.",
+		"source": "https://www.vam.ac.uk/articles/the-first-christmas-card"
 	},
 	{
 		"date": 1885,
@@ -945,9 +945,9 @@
 		"source": "https://de.wikipedia.org/wiki/Louise_Brown"
 	},
 	{
-		"date": 1977,
-		"desc": "US-Präsident Jimmy Carter lässt offen, ob die USA die Neutronenbombe stationieren. Vor einer Entscheidung will er dem Kongress die Folgen darlegen.",
-		"source": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-109"
+		"date": 1978,
+		"desc": "Mitten im Kalten Krieg streiten die USA und ihre NATO-Partner über die Neutronenbombe. US-Präsident Jimmy Carter verschiebt die Produktion.",
+		"source": "https://www.bpb.de/system/files/apuz_files/1983-28-29/APuZ_1983_28-29.pdf#page=17"
 	},
 	{
 		"date": 1977,
@@ -965,9 +965,9 @@
 		"source": "https://de.wikipedia.org/wiki/Charlie_Chaplin"
 	},
 	{
-		"date": 1979,
-		"desc": "Ursula Buchfellner schafft es als erstes deutsches Playmate in den US-amerikanischen Playboy.",
-		"source": "https://de.wikipedia.org/wiki/Ursula_Buchfellner"
+		"date": 1953,
+		"desc": "Die erste Ausgabe des US-Magazins „Playboy“ erscheint mit Marilyn Monroe auf dem Titel.",
+		"source": "https://www.pbs.org/wgbh/americanexperience/features/miss-america-timeline/"
 	},
 	{
 		"date": 1977,
@@ -1005,9 +1005,9 @@
 		"source": "https://de.wikipedia.org/wiki/AIDS"
 	},
 	{
-		"date": 1981,
-		"desc": "Die Bundesrepublik schafft die Essigsäuresteuer ab. Die Abgabe gilt wegen ihres geringen Ertrags als Bagatellsteuer.",
-		"source": "https://de.wikipedia.org/wiki/Bagatellsteuer"
+		"date": 1902,
+		"desc": "Das Deutsche Kaiserreich führt eine Steuer auf Schaumwein ein, um den Ausbau der kaiserlichen Kriegsflotte mitzufinanzieren.",
+		"source": "https://dserver.bundestag.de/btd/14/066/1406619.pdf#page=1"
 	},
 	{
 		"date": 1982,
@@ -1265,9 +1265,9 @@
 		"source": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
 	},
 	{
-		"date": 2001,
-		"desc": "Die erste öffentliche Version von CRM114 erscheint, einer Software zur Klassifizierung von Texten, die sich als Spamfilter einsetzen lässt.",
-		"source": "https://trec.nist.gov/pubs/trec14/papers/crm.spam.pdf"
+		"date": 1978,
+		"desc": "Ein Computerhersteller schickt ungefragt Werbung für einen neuen Rechner an Nutzer des ARPANET, eines Vorläufers des Internets. Die Nachricht gilt als erste bekannte Spam-Mail.",
+		"source": "https://www.computerhistory.org/tdih/May/03/"
 	},
 	{
 		"date": 2004,

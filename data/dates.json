@@ -1593,5 +1593,65 @@
 		"date": 1896,
 		"desc": "In Athen finden die ersten Olympischen Spiele der Neuzeit statt. Der Grieche Spyridon Louis gewinnt den Marathon und wird im Stadion gefeiert.",
 		"source": "https://www.olympics.com/ioc/news/athens-1896-125-years-of-shared-olympic-values"
+	},
+	{
+		"date": 9,
+		"desc": "In der Varusschlacht verliert Rom drei ganze Legionen. Wenige Jahre später gibt Rom den Plan auf, sein Reich bis zur Elbe auszudehnen.",
+		"source": "https://de.wikipedia.org/wiki/Varusschlacht"
+	},
+	{
+		"date": 70,
+		"desc": "Die Römer zerstören den Zweiten Tempel in Jerusalem. Damit verliert das Judentum sein zentrales Heiligtum, in dem bis dahin die religiösen Opfer dargebracht wurden.",
+		"source": "https://en.wikipedia.org/wiki/Second_Temple"
+	},
+	{
+		"date": 80,
+		"desc": "Kaiser Titus eröffnet das Kolosseum in Rom. Zur Einweihung lässt er 100 Tage lang Spiele veranstalten.",
+		"source": "https://de.wikipedia.org/wiki/Kolosseum"
+	},
+	{
+		"date": 628,
+		"desc": "Der indische Mathematiker Brahmagupta schreibt Rechenregeln für die Null auf. Bei ihm ist sie nicht bloß ein Platzhalter, sondern eine Zahl, mit der man rechnen kann.",
+		"source": "https://en.wikipedia.org/wiki/Brahmagupta"
+	},
+	{
+		"date": 800,
+		"desc": "Papst Leo III. krönt Karl den Großen in Rom zum Kaiser. Damit gibt es im Westen erstmals seit dem Ende des Weströmischen Reichs wieder einen Kaiser.",
+		"source": "https://en.wikipedia.org/wiki/Charlemagne"
+	},
+	{
+		"date": 1099,
+		"desc": "Am Ende des Ersten Kreuzzugs erobern Kreuzfahrer Jerusalem. Die Stadt wird zum Zentrum eines Kreuzfahrerstaats und bleibt fast 90 Jahre unter ihrer Herrschaft.",
+		"source": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Jerusalem"
+	},
+	{
+		"date": 1258,
+		"desc": "Die Mongolen erobern Bagdad. Damit endet dort die Herrschaft der Abbasiden, deren Kalifat die islamische Welt jahrhundertelang geprägt hat.",
+		"source": "https://de.wikipedia.org/wiki/Abbasiden"
+	},
+	{
+		"date": 1498,
+		"desc": "Vasco da Gama erreicht Indien über das Kap der Guten Hoffnung. Damit hat Portugal einen direkten Seeweg zu den Gewürzmärkten Indiens.",
+		"source": "https://de.wikipedia.org/wiki/Vasco_da_Gama"
+	},
+	{
+		"date": 1769,
+		"desc": "James Watt patentiert eine Verbesserung der Dampfmaschine. Sie kühlt den Dampf getrennt vom Zylinder ab und braucht dadurch deutlich weniger Brennstoff.",
+		"source": "https://de.wikipedia.org/wiki/James_Watt"
+	},
+	{
+		"date": 1865,
+		"desc": "Ein Verfassungszusatz verbietet die Sklaverei in den USA. Er lässt eine Ausnahme zu: Zwangsarbeit als Strafe für eine Straftat.",
+		"source": "https://de.wikipedia.org/wiki/13._Zusatzartikel_zur_Verfassung_der_Vereinigten_Staaten"
+	},
+	{
+		"date": 1712,
+		"desc": "Beim ersten belegten Einsatz pumpt Thomas Newcomens Dampfmaschine Wasser aus einem englischen Kohlebergwerk. Die Technik setzt sich im Bergbau durch.",
+		"source": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine"
+	},
+	{
+		"date": 1771,
+		"desc": "Richard Arkwright baut in Cromford eine Baumwollspinnerei, deren Maschinen mit Wasserkraft laufen. So lässt sich Garn in einer Fabrik in größeren Mengen herstellen als in Heimarbeit.",
+		"source": "https://de.wikipedia.org/wiki/Richard_Arkwright"
 	}
 ]

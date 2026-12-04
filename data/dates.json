@@ -115,6 +115,11 @@
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_I._(England)"
 	},
 	{
+		"date": 1077,
+		"desc": "König Heinrich IV. zieht als Büßer zur Burg Canossa. Papst Gregor VII. hebt dort den Kirchenbann auf, der Heinrichs Herrschaft bedroht.",
+		"source": "https://www.deutsche-biographie.de/sfz70049.html"
+	},
+	{
 		"date": 1099,
 		"desc": "Am Ende des Ersten Kreuzzugs erobern Kreuzfahrer Jerusalem. Die Stadt wird zum Zentrum eines Kreuzfahrerstaats und bleibt fast 90 Jahre unter ihrer Herrschaft.",
 		"source": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Jerusalem"
@@ -230,6 +235,11 @@
 		"source": "https://de.wikipedia.org/wiki/Ferdinand_Magellan"
 	},
 	{
+		"date": 1526,
+		"desc": "Babur besiegt den Sultan von Delhi und begründet das Mogulreich. Einer seiner Nachfolger lässt später das Taj Mahal bauen.",
+		"source": "https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire"
+	},
+	{
 		"date": 1530,
 		"desc": "Der Drucker Robert Estienne kennzeichnet das geschlossene e am Ende französischer Wörter mit einem Akzent, wie heute in „café“.",
 		"source": "https://www.guichetdusavoir.org/question/voir/50382"
@@ -273,6 +283,11 @@
 		"date": 1617,
 		"desc": "Pocahontas nimmt in London an einem Maskenfest Jakobs I. teil. Die Virginia Company wirbt mit ihrer Reise um Geld für die Kolonie.",
 		"source": "https://en.wikipedia.org/wiki/Pocahontas"
+	},
+	{
+		"date": 1618,
+		"desc": "Auf der Prager Burg werfen Aufständische zwei Statthalter und einen Schreiber aus dem Fenster. Alle drei überleben den Sturz, der den Dreißigjährigen Krieg einleitet.",
+		"source": "https://www.lwl.org/westfaelischer-friede-download/wfd-w/1648/zeit/event/1618_01.htm"
 	},
 	{
 		"date": 1626,
@@ -378,6 +393,11 @@
 		"date": 1783,
 		"desc": "In Versailles hebt zum ersten Mal ein Heißluftballon mit Lebewesen an Bord ab. Im Korb sitzen ein Schaf, eine Ente und ein Hahn.",
 		"source": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+	},
+	{
+		"date": 1788,
+		"desc": "Elf britische Schiffe erreichen die Bucht des heutigen Sydney. Dort entsteht eine Strafkolonie, mit der die britische Kolonisierung Australiens beginnt.",
+		"source": "https://digital-classroom.nma.gov.au/defining-moments/first-fleet-arrives-sydney-cove"
 	},
 	{
 		"date": 1789,
@@ -505,9 +525,19 @@
 		"source": "https://www.history.alberta.ca/EnergyHeritage/oil/pre-modern-global-history/early-human-pre-industrial-history/baku-azerbaijan.aspx"
 	},
 	{
+		"date": 1846,
+		"desc": "In Boston betäubt der Zahnarzt William Morton bei einer öffentlichen Vorführung einen Patienten mit Äther. Ein Chirurg operiert ihn am Hals.",
+		"source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/"
+	},
+	{
 		"date": 1847,
 		"desc": "Heinrich Hoffmanns Bildergeschichten erscheinen unter dem Titel „Struwwelpeter“. Darunter sind die Geschichten vom Daumenlutscher und vom Suppen-Kaspar.",
 		"source": "https://de.wikipedia.org/wiki/Struwwelpeter"
+	},
+	{
+		"date": 1848,
+		"desc": "In London erscheint das „Kommunistische Manifest“ von Karl Marx und Friedrich Engels. Es ruft Arbeiter weltweit zum gemeinsamen Kampf auf.",
+		"source": "https://www.dhm.de/lemo/biografie/karl-marx"
 	},
 	{
 		"date": 1848,
@@ -578,6 +608,11 @@
 		"date": 1870,
 		"desc": "Kondome aus Gummi werden in Serie gefertigt. Die frühen Modelle sind etwa zwei Millimeter dick und haben eine Naht.",
 		"source": "https://de.wikipedia.org/wiki/Kondom"
+	},
+	{
+		"date": 1871,
+		"desc": "Im Spiegelsaal von Versailles rufen deutsche Fürsten den preußischen König Wilhelm I. zum Deutschen Kaiser aus.",
+		"source": "https://www.dhm.de/lemo/kapitel/kaiserreich/reich/reichsgruendung"
 	},
 	{
 		"date": 1873,
@@ -733,6 +768,11 @@
 		"date": 1903,
 		"desc": "Reinhold Burger lässt eine doppelwandige Isolierflasche patentieren. Ein Vakuum zwischen den Wänden hält Getränke länger warm oder kalt.",
 		"source": "https://de.wikipedia.org/wiki/Reinhold_Burger"
+	},
+	{
+		"date": 1903,
+		"desc": "Den Brüdern Wright gelingt der erste kontrollierte Flug mit einem Motorflugzeug. Orville bleibt zwölf Sekunden in der Luft.",
+		"source": "https://www.nps.gov/places/12-12-seconds-that-changed-the-world.htm"
 	},
 	{
 		"date": 1904,
@@ -951,6 +991,11 @@
 	},
 	{
 		"date": 1945,
+		"desc": "Die USA werfen eine Atombombe auf Hiroshima. Es ist der erste Einsatz einer Atomwaffe im Krieg.",
+		"source": "https://www.city.hiroshima.lg.jp/english/peace/1029867/1033035/1009888.html"
+	},
+	{
+		"date": 1945,
 		"desc": "Die Charta der Vereinten Nationen tritt in Kraft. Die neue Organisation soll den Frieden sichern und Konflikte durch Zusammenarbeit lösen.",
 		"source": "https://de.wikipedia.org/wiki/Charta_der_Vereinten_Nationen"
 	},
@@ -973,6 +1018,11 @@
 		"date": 1949,
 		"desc": "Neufundland und Labrador schließen sich als zehnte Provinz Kanada an.",
 		"source": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador"
+	},
+	{
+		"date": 1949,
+		"desc": "Der Parlamentarische Rat verkündet in Bonn das Grundgesetz. An seinem Anfang steht der Schutz der Menschenwürde.",
+		"source": "https://www.bundestag.de/dokumente/textarchiv/1949-05-23-grundgesetz-641776"
 	},
 	{
 		"date": 1949,

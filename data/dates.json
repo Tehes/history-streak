@@ -35,6 +35,16 @@
 		"source": "https://de.wikipedia.org/wiki/Mail%C3%A4nder_Vereinbarung"
 	},
 	{
+		"date": 330,
+		"desc": "Kaiser Konstantin weiht am Bosporus seine neue Residenz ein. Er lässt die Stadt nach römischem Vorbild ausbauen, mit Forum, Kapitol und Pferderennbahn.",
+		"source": "https://de.wikipedia.org/wiki/Konstantinopel#Sp%C3%A4tantike_und_Ostr%C3%B6misches_Reich"
+	},
+	{
+		"date": 395,
+		"desc": "Nach dem Tod von Theodosius regieren seine beiden Söhne das Römische Reich getrennt. Honorius übernimmt den Westen, Arcadius den Osten.",
+		"source": "https://de.wikipedia.org/wiki/Reichsteilung_von_395"
+	},
+	{
 		"date": 410,
 		"desc": "Alarichs Westgoten plündern Rom drei Tage lang. Damit fällt die Stadt zum ersten Mal seit rund 800 Jahren in die Hände eines fremden Heeres.",
 		"source": "https://de.wikipedia.org/wiki/Pl%C3%BCnderung_Roms_%28410%29"
@@ -110,6 +120,11 @@
 		"source": "https://de.wikipedia.org/wiki/L%E2%80%99Anse_aux_Meadows"
 	},
 	{
+		"date": 1054,
+		"desc": "Ein Gesandter aus Rom und der Patriarch von Konstantinopel schließen einander aus der Kirche aus. Ihr Streit wird zum Symbol für die Trennung von katholischer und orthodoxer Kirche.",
+		"source": "https://de.wikipedia.org/wiki/Morgenl%C3%A4ndisches_Schisma#Hergang"
+	},
+	{
 		"date": 1066,
 		"desc": "Nach der Eroberung Englands wird Wilhelm der Eroberer zum König gekrönt. Damit beginnt die normannische Herrschaft über England.",
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_I._(England)"
@@ -138,6 +153,11 @@
 		"date": 1202,
 		"desc": "Fibonacci zeigt in einem Rechenbuch, wie man mit den indisch-arabischen Ziffern rechnet. Seine Beispiele handeln unter anderem von Preisen und Währungen.",
 		"source": "https://de.wikipedia.org/wiki/Leonardo_Fibonacci"
+	},
+	{
+		"date": 1204,
+		"desc": "Der Vierte Kreuzzug soll Jerusalem zurückgewinnen. Stattdessen erobern die Kreuzfahrer das christliche Konstantinopel und setzen dort einen eigenen Kaiser ein.",
+		"source": "https://de.wikipedia.org/wiki/Vierter_Kreuzzug"
 	},
 	{
 		"date": 1206,
@@ -185,9 +205,19 @@
 		"source": "https://de.wikipedia.org/wiki/Kalmarer_Union"
 	},
 	{
+		"date": 1405,
+		"desc": "Chinas Kaiser schickt den Admiral Zheng He mit rund 300 Schiffen und über 27.000 Mann auf seine erste Expedition. Die Flotte soll anderen Herrschern zeigen, wie mächtig China ist.",
+		"source": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm"
+	},
+	{
 		"date": 1431,
 		"desc": "Im Hundertjährigen Krieg wird Jeanne d’Arc in Rouen als Ketzerin hingerichtet. Fast 500 Jahre später spricht die katholische Kirche sie heilig.",
 		"source": "https://de.wikipedia.org/wiki/Jeanne_d%E2%80%99Arc"
+	},
+	{
+		"date": 1446,
+		"desc": "König Sejong veröffentlicht das koreanische Alphabet. Er will, dass auch Menschen schreiben lernen können, die keine chinesischen Schriftzeichen beherrschen.",
+		"source": "https://de.wikipedia.org/wiki/Hunminjeongeum"
 	},
 	{
 		"date": 1453,
@@ -198,6 +228,11 @@
 		"date": 1454,
 		"desc": "Auf dem Frankfurter Reichstag sind Probeseiten der Gutenberg-Bibel zu sehen. Der Druck mit beweglichen Metalllettern ermöglicht hohe Auflagen.",
 		"source": "https://digitale-sammlungen.de/de/gutenberg-bibel"
+	},
+	{
+		"date": 1474,
+		"desc": "Im Norden Chinas wird der Ordos-Wall fertig. Er ist einer der ersten großen Abschnitte der Chinesischen Mauer aus der Ming-Zeit und soll Einfälle aus der Steppe abwehren.",
+		"source": "https://en.wikipedia.org/wiki/Ming_Great_Wall"
 	},
 	{
 		"date": 1492,
@@ -253,6 +288,11 @@
 		"date": 1543,
 		"desc": "Nikolaus Kopernikus veröffentlicht ein Buch, in dem die Erde um die Sonne kreist. Damit widerspricht er dem damals vorherrschenden Weltbild.",
 		"source": "https://de.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+	},
+	{
+		"date": 1545,
+		"desc": "Spanische Kolonisten gründen im heutigen Bolivien die Silberstadt Potosí. Sie entsteht am Fuß des Cerro Rico, wo das größte Silbervorkommen der Welt liegt.",
+		"source": "https://whc.unesco.org/en/activities/747/"
 	},
 	{
 		"date": 1569,
@@ -438,6 +478,11 @@
 		"date": 1804,
 		"desc": "Napoleon Bonaparte krönt sich selbst zum Kaiser der Franzosen. Aus der Republik ist ein erbliches Kaiserreich geworden.",
 		"source": "https://de.wikipedia.org/wiki/Kaiserkr%C3%B6nung_Napoleons_I."
+	},
+	{
+		"date": 1806,
+		"desc": "Mehrere Fürsten verlassen das Heilige Römische Reich und verbünden sich mit Napoleon. Franz II. erklärt das Reich daraufhin für beendet. Kaiser von Österreich bleibt er.",
+		"source": "https://de.wikipedia.org/wiki/Heiliges_R%C3%B6misches_Reich"
 	},
 	{
 		"date": 1815,
@@ -733,6 +778,11 @@
 		"date": 1896,
 		"desc": "In Athen finden die ersten Olympischen Spiele der Neuzeit statt. Der Grieche Spyridon Louis gewinnt den Marathon und wird im Stadion gefeiert.",
 		"source": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1896"
+	},
+	{
+		"date": 1896,
+		"desc": "Äthiopien besiegt bei Adwa die italienischen Truppen und verteidigt seine Unabhängigkeit. Der Sieg wird in Afrika zum Symbol des Widerstands gegen den Kolonialismus.",
+		"source": "https://www.si.edu/object/battle-adwa%3Anmafa_2003-19-1"
 	},
 	{
 		"date": 1897,

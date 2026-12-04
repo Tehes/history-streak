@@ -1,5 +1,25 @@
 [
 	{
+		"date": 9,
+		"desc": "In der Varusschlacht verliert Rom drei ganze Legionen. Wenige Jahre später gibt Rom den Plan auf, sein Reich bis zur Elbe auszudehnen.",
+		"source": "https://de.wikipedia.org/wiki/Varusschlacht"
+	},
+	{
+		"date": 70,
+		"desc": "Die Römer zerstören den Zweiten Tempel in Jerusalem. Damit verliert das Judentum sein zentrales Heiligtum, in dem bis dahin die religiösen Opfer dargebracht wurden.",
+		"source": "https://de.wikipedia.org/wiki/Jerusalemer_Tempel"
+	},
+	{
+		"date": 79,
+		"desc": "Der Vesuv bricht aus und verschüttet die römische Stadt Pompeji. Unter der Asche bleiben ganze Straßenzüge erhalten.",
+		"source": "https://de.wikipedia.org/wiki/Pompeji"
+	},
+	{
+		"date": 80,
+		"desc": "Kaiser Titus eröffnet das Kolosseum in Rom. Zur Einweihung lässt er 100 Tage lang Spiele veranstalten.",
+		"source": "https://de.wikipedia.org/wiki/Titus"
+	},
+	{
 		"date": 105,
 		"desc": "Laut chinesischer Chronik stellt Cai Lun am Kaiserhof verbessertes Schreibpapier vor. Es lässt sich aus Baumrinde und alten Stoffen herstellen.",
 		"source": "https://en.wikipedia.org/wiki/Cai_Lun"
@@ -8,6 +28,16 @@
 		"date": 200,
 		"desc": "Kaiser Septimius Severus verbietet Kämpfe weiblicher Gladiatoren.",
 		"source": "https://de.wikipedia.org/wiki/Gladiator"
+	},
+	{
+		"date": 313,
+		"desc": "Die römischen Kaiser Konstantin und Licinius vereinbaren in Mailand Religionsfreiheit. Christen und Anhänger anderer Religionen dürfen ihren Glauben frei ausüben.",
+		"source": "https://de.wikipedia.org/wiki/Mail%C3%A4nder_Vereinbarung"
+	},
+	{
+		"date": 410,
+		"desc": "Alarichs Westgoten plündern Rom drei Tage lang. Damit fällt die Stadt zum ersten Mal seit rund 800 Jahren in die Hände eines fremden Heeres.",
+		"source": "https://de.wikipedia.org/wiki/Pl%C3%BCnderung_Roms_%28410%29"
 	},
 	{
 		"date": 476,
@@ -20,14 +50,74 @@
 		"source": "https://de.wikipedia.org/wiki/Dionysius_Exiguus"
 	},
 	{
+		"date": 537,
+		"desc": "Kaiser Justinian weiht in Konstantinopel die neu erbaute Hagia Sophia ein. Ihre gewaltige Kuppel überspannt den Hauptraum der Kirche.",
+		"source": "https://de.wikipedia.org/wiki/Hagia_Sophia"
+	},
+	{
+		"date": 589,
+		"desc": "Kaiser Wendi erobert die Hauptstadt der Chen-Dynastie. Nach mehr als zwei Jahrhunderten der Teilung steht China wieder unter einem Kaiser.",
+		"source": "https://de.wikipedia.org/wiki/Sui-Dynastie"
+	},
+	{
+		"date": 622,
+		"desc": "Mohammed wandert von Mekka nach Medina aus. Mit dem Jahr dieser Auswanderung beginnt die islamische Zeitrechnung.",
+		"source": "https://de.wikipedia.org/wiki/Hidschra"
+	},
+	{
+		"date": 628,
+		"desc": "Der indische Mathematiker Brahmagupta schreibt Rechenregeln für die Null auf. Bei ihm ist sie nicht bloß ein Platzhalter, sondern eine Zahl, mit der man rechnen kann.",
+		"source": "https://de.wikipedia.org/wiki/Brahmagupta"
+	},
+	{
+		"date": 711,
+		"desc": "Tariq ibn Ziyad besiegt den Westgotenkönig Roderich. Der Sieg ebnet den Weg für al-Andalus, das muslimisch beherrschte Gebiet auf der Iberischen Halbinsel.",
+		"source": "https://de.wikipedia.org/wiki/Al-Andalus"
+	},
+	{
 		"date": 752,
 		"desc": "Stephan stirbt vier Tage nach seiner Wahl zum Papst an einem Schlaganfall, noch vor seiner Bischofsweihe.",
 		"source": "https://de.wikipedia.org/wiki/Stephan_(II.)"
 	},
 	{
+		"date": 794,
+		"desc": "Japans Kaiserhof zieht nach Heian-kyō, dem heutigen Kyoto. Die Stadt bleibt über tausend Jahre kaiserliche Hauptstadt.",
+		"source": "https://de.wikipedia.org/wiki/Heian-ky%C5%8D"
+	},
+	{
+		"date": 800,
+		"desc": "Papst Leo III. krönt Karl den Großen in Rom zum Kaiser. Damit gibt es im Westen erstmals seit dem Ende des Weströmischen Reichs wieder einen Kaiser.",
+		"source": "https://de.wikipedia.org/wiki/Karl_der_Gro%C3%9Fe"
+	},
+	{
+		"date": 868,
+		"desc": "In China wird das buddhistische Diamant-Sutra auf eine Papierrolle gedruckt. Es ist das älteste erhaltene vollständige Druckbuch mit einem angegebenen Datum.",
+		"source": "https://de.wikipedia.org/wiki/Diamant-Sutra"
+	},
+	{
+		"date": 962,
+		"desc": "Der Papst krönt Otto den Großen und Adelheid in Rom zum Kaiserpaar. Ottos Krönung gilt oft als Beginn des Heiligen Römischen Reichs.",
+		"source": "https://de.wikipedia.org/wiki/Otto_I._%28HRR%29"
+	},
+	{
+		"date": 1006,
+		"desc": "In der Chronik von St. Gallen erscheint ein auffallend heller neuer Stern. Heute gilt er als die wohl hellste historisch dokumentierte Supernova.",
+		"source": "https://de.wikipedia.org/wiki/Supernova_1006"
+	},
+	{
+		"date": 1021,
+		"desc": "Wikinger fällen in Neufundland Bäume. Die Jahrringe ihrer Holzstücke belegen, dass sie lange vor Kolumbus in Nordamerika waren.",
+		"source": "https://de.wikipedia.org/wiki/L%E2%80%99Anse_aux_Meadows"
+	},
+	{
 		"date": 1066,
 		"desc": "Nach der Eroberung Englands wird Wilhelm der Eroberer zum König gekrönt. Damit beginnt die normannische Herrschaft über England.",
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_I._(England)"
+	},
+	{
+		"date": 1099,
+		"desc": "Am Ende des Ersten Kreuzzugs erobern Kreuzfahrer Jerusalem. Die Stadt wird zum Zentrum eines Kreuzfahrerstaats und bleibt fast 90 Jahre unter ihrer Herrschaft.",
+		"source": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Jerusalem"
 	},
 	{
 		"date": 1139,
@@ -38,6 +128,31 @@
 		"date": 1173,
 		"desc": "In Pisa beginnt der Bau eines Glockenturms, der später für seine Schieflage berühmt wird.",
 		"source": "https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa"
+	},
+	{
+		"date": 1202,
+		"desc": "Fibonacci zeigt in einem Rechenbuch, wie man mit den indisch-arabischen Ziffern rechnet. Seine Beispiele handeln unter anderem von Preisen und Währungen.",
+		"source": "https://de.wikipedia.org/wiki/Leonardo_Fibonacci"
+	},
+	{
+		"date": 1206,
+		"desc": "Mongolische Adlige rufen den Heerführer Temüdschin auf einer Versammlung zum Dschingis Khan aus. Damit beginnt das Mongolische Reich.",
+		"source": "https://de.wikipedia.org/wiki/Dschingis_Khan"
+	},
+	{
+		"date": 1215,
+		"desc": "Englands Adlige zwingen König Johann, die Magna Carta zu besiegeln. Freie Männer darf er nicht ohne rechtmäßiges Urteil oder gesetzliche Grundlage einsperren.",
+		"source": "https://de.wikipedia.org/wiki/Magna_Carta"
+	},
+	{
+		"date": 1258,
+		"desc": "Die Mongolen erobern Bagdad. Damit endet dort die Herrschaft der Abbasiden, deren Kalifat die islamische Welt jahrhundertelang geprägt hat.",
+		"source": "https://de.wikipedia.org/wiki/Abbasiden"
+	},
+	{
+		"date": 1291,
+		"desc": "Venedig verbannt Glasöfen aus der Stadt und verlegt die Glasherstellung nach Murano. Ein Grund dafür ist die Brandgefahr.",
+		"source": "https://en.wikipedia.org/wiki/Murano_glass"
 	},
 	{
 		"date": 1324,
@@ -55,6 +170,21 @@
 		"source": "https://de.wikipedia.org/wiki/Schwarzer_Tod"
 	},
 	{
+		"date": 1378,
+		"desc": "Kardinäle wählen Clemens VII. zum Gegenpapst. Er lässt sich später in Avignon nieder, während Urban VI. von Rom aus weiter amtiert.",
+		"source": "https://de.wikipedia.org/wiki/Abendl%C3%A4ndisches_Schisma"
+	},
+	{
+		"date": 1397,
+		"desc": "In Kalmar wird Erik von Pommern zum gemeinsamen König von Dänemark, Norwegen und Schweden gekrönt. Die Reiche behalten in der Union ihre eigenen Gesetze.",
+		"source": "https://de.wikipedia.org/wiki/Kalmarer_Union"
+	},
+	{
+		"date": 1431,
+		"desc": "Im Hundertjährigen Krieg wird Jeanne d’Arc in Rouen als Ketzerin hingerichtet. Fast 500 Jahre später spricht die katholische Kirche sie heilig.",
+		"source": "https://de.wikipedia.org/wiki/Jeanne_d%E2%80%99Arc"
+	},
+	{
 		"date": 1453,
 		"desc": "Osmanische Truppen unter Sultan Mehmed II. erobern Konstantinopel. Damit endet das Byzantinische Reich.",
 		"source": "https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_(1453)"
@@ -70,6 +200,16 @@
 		"source": "https://de.wikipedia.org/wiki/Christoph_Kolumbus"
 	},
 	{
+		"date": 1498,
+		"desc": "Vasco da Gama erreicht Indien über das Kap der Guten Hoffnung. Damit hat Portugal einen direkten Seeweg zu den Gewürzmärkten Indiens.",
+		"source": "https://de.wikipedia.org/wiki/Vasco_da_Gama"
+	},
+	{
+		"date": 1503,
+		"desc": "Agostino Vespucci notiert, dass Leonardo Lisa del Giocondo porträtiert. Die Randnotiz hilft, das Modell der „Mona Lisa“ zu identifizieren.",
+		"source": "https://de.wikipedia.org/wiki/Mona_Lisa"
+	},
+	{
 		"date": 1516,
 		"desc": "Die bayerische Landesordnung schreibt vor, dass Bier nur aus Gerste, Hopfen und Wasser gebraut werden darf.",
 		"source": "https://de.wikipedia.org/wiki/Reinheitsgebot#Die_Bayerische_Landesordnung_von_1516"
@@ -80,14 +220,39 @@
 		"source": "https://de.wikipedia.org/wiki/95_Thesen"
 	},
 	{
-		"date": 1503,
-		"desc": "Agostino Vespucci notiert, dass Leonardo Lisa del Giocondo porträtiert. Die Randnotiz hilft, das Modell der „Mona Lisa“ zu identifizieren.",
-		"source": "https://de.wikipedia.org/wiki/Mona_Lisa"
+		"date": 1521,
+		"desc": "Hernán Cortés und seine indigenen Verbündeten nehmen Tenochtitlán ein. Mit dem Fall der Hauptstadt endet die Herrschaft der Azteken.",
+		"source": "https://de.wikipedia.org/wiki/Spanische_Eroberung_Mexikos"
+	},
+	{
+		"date": 1522,
+		"desc": "Fünf Schiffe brechen mit Magellan auf. Nur die ‚Victoria‘ vollendet die Weltumsegelung. Sie erreicht Spanien unter Juan Sebastián Elcano.",
+		"source": "https://de.wikipedia.org/wiki/Ferdinand_Magellan"
+	},
+	{
+		"date": 1530,
+		"desc": "Der Drucker Robert Estienne kennzeichnet das geschlossene e am Ende französischer Wörter mit einem Akzent, wie heute in „café“.",
+		"source": "https://www.guichetdusavoir.org/question/voir/50382"
 	},
 	{
 		"date": 1534,
 		"desc": "Heinrich VIII. löst die englische Kirche von Rom und lässt sich durch die Suprematsakte zu ihrem Oberhaupt erklären.",
 		"source": "https://de.wikipedia.org/wiki/Heinrich_VIII._(England)"
+	},
+	{
+		"date": 1543,
+		"desc": "Nikolaus Kopernikus veröffentlicht ein Buch, in dem die Erde um die Sonne kreist. Damit widerspricht er dem damals vorherrschenden Weltbild.",
+		"source": "https://de.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+	},
+	{
+		"date": 1569,
+		"desc": "Gerhard Mercator veröffentlicht eine Weltkarte für die Seefahrt. Darauf lässt sich ein Kurs mit gleichbleibender Kompassrichtung als gerade Linie einzeichnen.",
+		"source": "https://de.wikipedia.org/wiki/Mercator-Projektion"
+	},
+	{
+		"date": 1582,
+		"desc": "In Rom folgt auf den 4. Oktober direkt der 15. Oktober. Bei der Einführung des gregorianischen Kalenders werden zehn Tage übersprungen.",
+		"source": "https://en.wikipedia.org/wiki/Gregorian_calendar"
 	},
 	{
 		"date": 1587,
@@ -110,24 +275,24 @@
 		"source": "https://en.wikipedia.org/wiki/Pocahontas"
 	},
 	{
-		"date": 1648,
-		"desc": "Der Westfälische Frieden beendet den 30-jährigen Krieg.",
-		"source": "https://de.wikipedia.org/wiki/Westf%C3%A4lischer_Friede"
-	},
-	{
 		"date": 1626,
 		"desc": "Ein Brief meldet den Kauf Manhattans von Indigenen für den Gegenwert von 60 Gulden.",
 		"source": "https://de.wikipedia.org/wiki/Nieuw_Amsterdam"
 	},
 	{
-		"date": 1530,
-		"desc": "Der Drucker Robert Estienne kennzeichnet das geschlossene e am Ende französischer Wörter mit einem Akzent, wie heute in „café“.",
-		"source": "https://www.guichetdusavoir.org/question/voir/50382"
+		"date": 1635,
+		"desc": "Japans Shōgun verbietet seinen Untertanen die Ausreise und die Rückkehr aus dem Ausland. Die Kontakte zur Außenwelt bleiben über 200 Jahre stark eingeschränkt.",
+		"source": "https://de.wikipedia.org/wiki/Sakoku"
 	},
 	{
-		"date": 1654,
-		"desc": "Auf dem Regensburger Reichstag zeigt Otto von Guericke mit seiner Luftpumpe, dass sich künstlich ein Vakuum erzeugen lässt.",
-		"source": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
+		"date": 1637,
+		"desc": "In den Niederlanden steigt der Preis für die Zwiebeln einer Tulpensorte in gut einem Monat auf das Zwölffache. Kurz darauf platzt die Spekulationsblase.",
+		"source": "https://penelope.uchicago.edu/encyclopaedia_romana/aconite/tulipomania.html"
+	},
+	{
+		"date": 1648,
+		"desc": "Der Westfälische Frieden beendet den 30-jährigen Krieg.",
+		"source": "https://de.wikipedia.org/wiki/Westf%C3%A4lischer_Friede"
 	},
 	{
 		"date": 1653,
@@ -135,14 +300,39 @@
 		"source": "https://de.wikipedia.org/wiki/Jean-Jacques_Renouard_de_Villayer"
 	},
 	{
-		"date": 1884,
-		"desc": "Eine internationale Konferenz bestimmt den Meridian von Greenwich zum Nullmeridian. Von dort aus werden die geografischen Längengrade gezählt.",
-		"source": "https://de.wikipedia.org/wiki/Nullmeridian"
+		"date": 1654,
+		"desc": "Auf dem Regensburger Reichstag zeigt Otto von Guericke mit seiner Luftpumpe, dass sich künstlich ein Vakuum erzeugen lässt.",
+		"source": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
+	},
+	{
+		"date": 1665,
+		"desc": "Robert Hooke zeigt in seinem Buch „Micrographia“, wie Kork unter dem Mikroskop aussieht. Die winzigen Kammern nennt er Zellen.",
+		"source": "https://de.wikipedia.org/wiki/Robert_Hooke"
+	},
+	{
+		"date": 1666,
+		"desc": "Der Große Brand von London beginnt in einer Bäckerei in der Pudding Lane. Innerhalb von vier Tagen zerstört er mehr als 13.000 Häuser.",
+		"source": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Brand_von_London"
 	},
 	{
 		"date": 1671,
 		"desc": "Als Geistlicher verkleidet erschleicht sich Thomas Blood das Vertrauen des Wärters im Tower of London. Sein Versuch, die Kronjuwelen zu stehlen, scheitert.",
 		"source": "https://de.wikipedia.org/wiki/Thomas_Blood"
+	},
+	{
+		"date": 1687,
+		"desc": "Isaac Newton veröffentlicht seine „Principia“. Darin erklärt er, dass dieselbe Anziehungskraft einen Stein fallen lässt und den Mond auf seiner Bahn hält.",
+		"source": "https://de.wikipedia.org/wiki/Philosophiae_Naturalis_Principia_Mathematica"
+	},
+	{
+		"date": 1692,
+		"desc": "Ein Sondergericht in Salem lässt Berichte über Geistererscheinungen als Beweise zu. In den Hexenprozessen werden 19 Menschen gehängt.",
+		"source": "https://www.neh.gov/article/records-salem-witch-trials"
+	},
+	{
+		"date": 1712,
+		"desc": "Beim ersten belegten Einsatz pumpt Thomas Newcomens Dampfmaschine Wasser aus einem englischen Kohlebergwerk. Die Technik setzt sich im Bergbau durch.",
+		"source": "https://de.wikipedia.org/wiki/Thomas_Newcomen"
 	},
 	{
 		"date": 1717,
@@ -155,14 +345,14 @@
 		"source": "https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde"
 	},
 	{
-		"date": 1760,
-		"desc": "Charles-Michel de l’Épée unterrichtet zwei gehörlose Schwestern mit Gebärden. Aus diesem Unterricht entwickelt sich eine Schule für Gehörlose.",
-		"source": "https://de.wikipedia.org/wiki/Charles-Michel_de_l%E2%80%99Ep%C3%A9e"
-	},
-	{
 		"date": 1756,
 		"desc": "Jeanne-Marie Leprince de Beaumont veröffentlicht „Die Schöne und das Biest“. Ihre Fassung wird zur bekanntesten Version des Märchens.",
 		"source": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast"
+	},
+	{
+		"date": 1760,
+		"desc": "Charles-Michel de l’Épée unterrichtet zwei gehörlose Schwestern mit Gebärden. Aus diesem Unterricht entwickelt sich eine Schule für Gehörlose.",
+		"source": "https://de.wikipedia.org/wiki/Charles-Michel_de_l%E2%80%99Ep%C3%A9e"
 	},
 	{
 		"date": 1769,
@@ -170,9 +360,24 @@
 		"source": "https://de.wikipedia.org/wiki/Pornografie"
 	},
 	{
+		"date": 1769,
+		"desc": "James Watt patentiert eine Verbesserung der Dampfmaschine. Sie kühlt den Dampf getrennt vom Zylinder ab und braucht dadurch deutlich weniger Brennstoff.",
+		"source": "https://de.wikipedia.org/wiki/James_Watt"
+	},
+	{
+		"date": 1771,
+		"desc": "Richard Arkwright baut in Cromford eine Baumwollspinnerei, deren Maschinen mit Wasserkraft laufen. So lässt sich Garn in einer Fabrik in größeren Mengen herstellen als in Heimarbeit.",
+		"source": "https://de.wikipedia.org/wiki/Richard_Arkwright"
+	},
+	{
 		"date": 1776,
 		"desc": "Dreizehn britische Kolonien in Nordamerika erklären ihre Unabhängigkeit. Aus ihnen gehen die Vereinigten Staaten hervor.",
 		"source": "https://de.wikipedia.org/wiki/Unabh%C3%A4ngigkeitserkl%C3%A4rung_der_Vereinigten_Staaten"
+	},
+	{
+		"date": 1783,
+		"desc": "In Versailles hebt zum ersten Mal ein Heißluftballon mit Lebewesen an Bord ab. Im Korb sitzen ein Schaf, eine Ente und ein Hahn.",
+		"source": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
 	},
 	{
 		"date": 1789,
@@ -185,14 +390,24 @@
 		"source": "https://de.wikipedia.org/wiki/New_York_Stock_Exchange"
 	},
 	{
-		"date": 1921,
-		"desc": "In London führt P. T. Selbit die Illusion der zersägten Jungfrau erstmals öffentlich vor. Sie wird zum Klassiker der Bühnenmagie.",
-		"source": "https://en.wikipedia.org/wiki/Sawing_a_woman_in_half"
+		"date": 1796,
+		"desc": "Der englische Arzt Edward Jenner zeigt, dass eine Impfung vor Pocken schützen kann. Seine Methode wird zum Ausgangspunkt der modernen Schutzimpfung.",
+		"source": "https://de.wikipedia.org/wiki/Edward_Jenner"
 	},
 	{
 		"date": 1799,
 		"desc": "Frankreich legt mit zwei Stücken Platin fest, was im ganzen Land als ein Meter und als ein Kilogramm gilt.",
 		"source": "https://de.wikipedia.org/wiki/Kilogramm"
+	},
+	{
+		"date": 1799,
+		"desc": "Französische Soldaten finden in Ägypten den Stein von Rosette. Dieselbe Inschrift steht darauf in drei Schriften und hilft später, die Hieroglyphen zu entziffern.",
+		"source": "https://de.wikipedia.org/wiki/Stein_von_Rosette"
+	},
+	{
+		"date": 1800,
+		"desc": "Alessandro Volta stellt die erste elektrische Batterie vor. Sie liefert einen stetigen Strom statt nur kurzer elektrischer Entladungen.",
+		"source": "https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule"
 	},
 	{
 		"date": 1804,
@@ -210,6 +425,16 @@
 		"source": "https://de.wikipedia.org/wiki/Schlacht_bei_Waterloo"
 	},
 	{
+		"date": 1815,
+		"desc": "Auf der indonesischen Insel Sumbawa bricht der Vulkan Tambora aus. Im Jahr darauf fällt der Sommer in Teilen Europas und Nordamerikas ungewöhnlich kalt aus.",
+		"source": "https://de.wikipedia.org/wiki/Jahr_ohne_Sommer"
+	},
+	{
+		"date": 1817,
+		"desc": "Karl Drais fährt in Mannheim erstmals öffentlich mit einem Vorläufer des Fahrrads. Pedale hat die Laufmaschine nicht: Er stößt sich mit den Füßen vom Boden ab.",
+		"source": "https://de.wikipedia.org/wiki/Karl_von_Drais"
+	},
+	{
 		"date": 1818,
 		"desc": "Mary Shelleys „Frankenstein“ erscheint anonym. Der Roman über einen Forscher, der aus toter Materie Leben schafft, wird zum Vorbild für Science-Fiction.",
 		"source": "https://de.wikipedia.org/wiki/Frankenstein_(Roman)"
@@ -220,19 +445,14 @@
 		"source": "https://de.wikipedia.org/wiki/Geschichte_der_Zahnmedizin"
 	},
 	{
-		"date": 1824,
-		"desc": "Obwohl Beethoven taub ist, steht er bei der Uraufführung seiner Neunten Sinfonie mit auf der Bühne. Einem Bericht zufolge bemerkt er den Beifall erst, als ihn eine Sängerin zum Publikum dreht.",
-		"source": "https://de.wikipedia.org/wiki/9._Sinfonie_(Beethoven)"
-	},
-	{
 		"date": 1820,
 		"desc": "Der Missouri-Kompromiss verbietet im Louisiana-Kaufgebiet Sklaverei nördlich von 36° 30′, außer in Missouri.",
 		"source": "https://de.wikipedia.org/wiki/Missouri-Kompromiss"
 	},
 	{
-		"date": 1828,
-		"desc": "In einer Wiener Zeitung erscheint eine Anzeige für eine neuartige Mundharmonika mit zwei Oktaven.",
-		"source": "https://de.wikipedia.org/wiki/Anton_Reinlein"
+		"date": 1824,
+		"desc": "Obwohl Beethoven taub ist, steht er bei der Uraufführung seiner Neunten Sinfonie mit auf der Bühne. Einem Bericht zufolge bemerkt er den Beifall erst, als ihn eine Sängerin zum Publikum dreht.",
+		"source": "https://de.wikipedia.org/wiki/9._Sinfonie_(Beethoven)"
 	},
 	{
 		"date": 1824,
@@ -250,19 +470,39 @@
 		"source": "https://en.wikipedia.org/wiki/Locomotion_No._1"
 	},
 	{
+		"date": 1828,
+		"desc": "In einer Wiener Zeitung erscheint eine Anzeige für eine neuartige Mundharmonika mit zwei Oktaven.",
+		"source": "https://de.wikipedia.org/wiki/Anton_Reinlein"
+	},
+	{
+		"date": 1829,
+		"desc": "Louis Braille veröffentlicht erstmals seine Punktschrift. Blinde Menschen können die Buchstaben mit den Fingerspitzen lesen: Jeder besteht aus bis zu sechs erhabenen Punkten.",
+		"source": "https://en.wikipedia.org/wiki/Louis_Braille"
+	},
+	{
+		"date": 1840,
+		"desc": "In Großbritannien erscheint die erste aufklebbare Briefmarke der Welt. Die schwarze Marke zeigt Königin Victoria und kostet einen Penny.",
+		"source": "https://de.wikipedia.org/wiki/One_Penny_Black"
+	},
+	{
 		"date": 1843,
 		"desc": "Friedrich Gottlob Keller stellt Papier aus Holzschliff und Lumpen her. Das Verfahren ermöglicht später die Massenproduktion von günstigem Papier.",
 		"source": "https://de.wikipedia.org/wiki/Friedrich_Gottlob_Keller"
 	},
 	{
-		"date": 1961,
-		"desc": "England und Wales schaffen die Strafbarkeit des Suizidversuchs ab.",
-		"source": "https://en.wikipedia.org/wiki/Suicide_Act_1961"
+		"date": 1843,
+		"desc": "Henry Cole lässt in England eine Weihnachtskarte entwerfen und zum Verkauf anbieten. Sie gilt als erste kommerzielle Weihnachtskarte.",
+		"source": "https://de.wikipedia.org/wiki/Henry_Cole"
 	},
 	{
 		"date": 1846,
 		"desc": "Die österreichische Reisende Ida Pfeiffer bricht allein zu ihrer ersten Weltreise auf.",
 		"source": "https://de.wikipedia.org/wiki/Ida_Pfeiffer"
+	},
+	{
+		"date": 1846,
+		"desc": "Eine Erdölbohrung bei Baku ist erfolgreich. In der Region folgen Hunderte weiterer Bohrungen und der Aufbau einer Erdölindustrie.",
+		"source": "https://www.history.alberta.ca/EnergyHeritage/oil/pre-modern-global-history/early-human-pre-industrial-history/baku-azerbaijan.aspx"
 	},
 	{
 		"date": 1847,
@@ -285,14 +525,9 @@
 		"source": "https://de.wikipedia.org/wiki/H%C3%A4ngebr%C3%BCcke_von_Angers"
 	},
 	{
-		"date": 1893,
-		"desc": "Heinrich Göbel behauptet im US-Patentstreit um die Glühlampe unter Eid, er habe sie vor Thomas Edison entwickelt.",
-		"source": "https://de.wikipedia.org/wiki/Heinrich_G%C3%B6bel"
-	},
-	{
-		"date": 1846,
-		"desc": "Eine Erdölbohrung bei Baku ist erfolgreich. In der Region folgen Hunderte weiterer Bohrungen und der Aufbau einer Erdölindustrie.",
-		"source": "https://www.history.alberta.ca/EnergyHeritage/oil/pre-modern-global-history/early-human-pre-industrial-history/baku-azerbaijan.aspx"
+		"date": 1853,
+		"desc": "Eine Rohrpost verbindet die Londoner Börse mit dem Telegrafenamt. Nachrichten reisen in Kapseln durch ein Rohr.",
+		"source": "https://de.wikipedia.org/wiki/Rohrpost"
 	},
 	{
 		"date": 1855,
@@ -310,11 +545,6 @@
 		"source": "https://thot.physikalischer-verein.de/wiki/Philipp_Reis"
 	},
 	{
-		"date": 1853,
-		"desc": "Eine Rohrpost verbindet die Londoner Börse mit dem Telegrafenamt. Nachrichten reisen in Kapseln durch ein Rohr.",
-		"source": "https://de.wikipedia.org/wiki/Rohrpost"
-	},
-	{
 		"date": 1863,
 		"desc": "Der englische Fußballverband führt eine Abseitsregel ein. Wer bei einem Pass des eigenen Teams vor dem Ball steht, darf ihn nicht spielen.",
 		"source": "https://de.wikipedia.org/wiki/Abseitsregel"
@@ -323,6 +553,11 @@
 		"date": 1864,
 		"desc": "In einer frühen Fassung des Periodensystems ordnet Lothar Meyer 28 Elemente danach, wie viele Bindungen ihre Atome eingehen können.",
 		"source": "https://de.wikipedia.org/wiki/Periodensystem"
+	},
+	{
+		"date": 1865,
+		"desc": "Ein Verfassungszusatz verbietet die Sklaverei in den USA. Er lässt eine Ausnahme zu: Zwangsarbeit als Strafe für eine Straftat.",
+		"source": "https://de.wikipedia.org/wiki/13._Zusatzartikel_zur_Verfassung_der_Vereinigten_Staaten"
 	},
 	{
 		"date": 1866,
@@ -365,14 +600,19 @@
 		"source": "https://de.wikipedia.org/wiki/Elektrische_Stra%C3%9Fenbahn_Lichterfelde%E2%80%93Kadettenanstalt"
 	},
 	{
-		"date": 1899,
-		"desc": "Bayer lässt den Namen „Aspirin“ eintragen und bringt Acetylsalicylsäure als Arzneimittel gegen Schmerzen und Fieber auf den Markt.",
-		"source": "https://de.wikipedia.org/wiki/Acetylsalicyls%C3%A4ure"
+		"date": 1881,
+		"desc": "In Berlin öffnet der erste öffentliche Fernsprechkiosk der Stadt. Gegen Gebühr kann man auch ohne eigenen Anschluss telefonieren.",
+		"source": "https://de.wikipedia.org/wiki/Telefonzelle_(Deutschland)"
 	},
 	{
 		"date": 1882,
 		"desc": "In Barcelona beginnt der Bau der Sagrada Família. Die Kirche wird zu Antoni Gaudís Lebenswerk und bleibt über ein Jahrhundert lang eine Baustelle.",
 		"source": "https://de.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+	},
+	{
+		"date": 1882,
+		"desc": "Im brasilianischen Bundesstaat Bahia wird erstmals der Anbau von Sojabohnen dokumentiert.",
+		"source": "https://pt.wikipedia.org/wiki/Produ%C3%A7%C3%A3o_de_soja_no_Brasil"
 	},
 	{
 		"date": 1883,
@@ -385,14 +625,19 @@
 		"source": "https://en.wikipedia.org/wiki/Time_zone"
 	},
 	{
+		"date": 1883,
+		"desc": "Der englische Arzt Mortimer Granville beschreibt in einem Buch sein Vibrationsgerät zur Behandlung von Nervenleiden.",
+		"source": "https://de.wikipedia.org/wiki/Joseph_Mortimer_Granville"
+	},
+	{
+		"date": 1884,
+		"desc": "Eine internationale Konferenz bestimmt den Meridian von Greenwich zum Nullmeridian. Von dort aus werden die geografischen Längengrade gezählt.",
+		"source": "https://de.wikipedia.org/wiki/Nullmeridian"
+	},
+	{
 		"date": 1885,
 		"desc": "Gottlieb Daimler und Wilhelm Maybach bauen einen hölzernen Reitwagen mit Benzinmotor. Er gilt als Vorläufer des Motorrads.",
 		"source": "https://de.wikipedia.org/wiki/Daimler-Reitwagen"
-	},
-	{
-		"date": 1843,
-		"desc": "Henry Cole lässt in England eine Weihnachtskarte entwerfen und zum Verkauf anbieten. Sie gilt als erste kommerzielle Weihnachtskarte.",
-		"source": "https://de.wikipedia.org/wiki/Henry_Cole"
 	},
 	{
 		"date": 1885,
@@ -413,11 +658,6 @@
 		"date": 1888,
 		"desc": "Im Londoner East End beginnt die Mordserie, die Jack the Ripper zugeschrieben wird.",
 		"source": "https://de.wikipedia.org/wiki/Jack_the_Ripper"
-	},
-	{
-		"date": 1897,
-		"desc": "Rudolf Diesel stellt einen funktionsfähigen Dieselmotor vor. Darin entzündet sich der Kraftstoff durch die Hitze stark verdichteter Luft.",
-		"source": "https://de.wikipedia.org/wiki/Dieselmotor"
 	},
 	{
 		"date": 1890,
@@ -441,6 +681,11 @@
 	},
 	{
 		"date": 1893,
+		"desc": "Heinrich Göbel behauptet im US-Patentstreit um die Glühlampe unter Eid, er habe sie vor Thomas Edison entwickelt.",
+		"source": "https://de.wikipedia.org/wiki/Heinrich_G%C3%B6bel"
+	},
+	{
+		"date": 1893,
 		"desc": "Neuseeland führt als erstes selbstregiertes Land das aktive Frauenwahlrecht bei Parlamentswahlen ein.",
 		"source": "https://de.wikipedia.org/wiki/Frauenwahlrecht_in_Neuseeland"
 	},
@@ -450,9 +695,24 @@
 		"source": "https://de.wikipedia.org/wiki/Wilhelm_Conrad_R%C3%B6ntgen"
 	},
 	{
+		"date": 1896,
+		"desc": "In Athen finden die ersten Olympischen Spiele der Neuzeit statt. Der Grieche Spyridon Louis gewinnt den Marathon und wird im Stadion gefeiert.",
+		"source": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1896"
+	},
+	{
+		"date": 1897,
+		"desc": "Rudolf Diesel stellt einen funktionsfähigen Dieselmotor vor. Darin entzündet sich der Kraftstoff durch die Hitze stark verdichteter Luft.",
+		"source": "https://de.wikipedia.org/wiki/Dieselmotor"
+	},
+	{
 		"date": 1898,
 		"desc": "Kaiserin Elisabeth von Österreich stirbt nach einem Attentat in Genf.",
 		"source": "https://de.wikipedia.org/wiki/Elisabeth_von_%C3%96sterreich"
+	},
+	{
+		"date": 1899,
+		"desc": "Bayer lässt den Namen „Aspirin“ eintragen und bringt Acetylsalicylsäure als Arzneimittel gegen Schmerzen und Fieber auf den Markt.",
+		"source": "https://de.wikipedia.org/wiki/Acetylsalicyls%C3%A4ure"
 	},
 	{
 		"date": 1899,
@@ -465,6 +725,11 @@
 		"source": "https://en.wikipedia.org/wiki/Spark_plug"
 	},
 	{
+		"date": 1902,
+		"desc": "Das Deutsche Kaiserreich führt eine Steuer auf Schaumwein ein, um den Ausbau der kaiserlichen Kriegsflotte mitzufinanzieren.",
+		"source": "https://de.wikipedia.org/wiki/Schaumweinsteuer"
+	},
+	{
 		"date": 1903,
 		"desc": "Reinhold Burger lässt eine doppelwandige Isolierflasche patentieren. Ein Vakuum zwischen den Wänden hält Getränke länger warm oder kalt.",
 		"source": "https://de.wikipedia.org/wiki/Reinhold_Burger"
@@ -473,11 +738,6 @@
 		"date": 1904,
 		"desc": "General Lothar von Trotha erlässt in Deutsch-Südwestafrika seinen Vernichtungsbefehl gegen die Herero.",
 		"source": "https://de.wikipedia.org/wiki/V%C3%B6lkermord_an_den_Herero_und_Nama"
-	},
-	{
-		"date": 1914,
-		"desc": "„Mensch ärgere Dich nicht“ geht in Serie. Der Erfinder Josef Friedrich Schmidt verschenkt die ersten 3.000 Exemplare an Lazarette.",
-		"source": "https://www.schmidtspiele.de/details-93/110-jahre-mensch-aergere-dich-nicht-r-das-deutsche-gesellschaftsspiel-feiert-im-jahr-2024-jubilaeum.html"
 	},
 	{
 		"date": 1906,
@@ -495,9 +755,9 @@
 		"source": "https://de.wikipedia.org/wiki/Melitta_Bentz"
 	},
 	{
-		"date": 1881,
-		"desc": "In Berlin öffnet der erste öffentliche Fernsprechkiosk der Stadt. Gegen Gebühr kann man auch ohne eigenen Anschluss telefonieren.",
-		"source": "https://de.wikipedia.org/wiki/Telefonzelle_(Deutschland)"
+		"date": 1914,
+		"desc": "„Mensch ärgere Dich nicht“ geht in Serie. Der Erfinder Josef Friedrich Schmidt verschenkt die ersten 3.000 Exemplare an Lazarette.",
+		"source": "https://www.schmidtspiele.de/details-93/110-jahre-mensch-aergere-dich-nicht-r-das-deutsche-gesellschaftsspiel-feiert-im-jahr-2024-jubilaeum.html"
 	},
 	{
 		"date": 1914,
@@ -535,14 +795,19 @@
 		"source": "https://de.wikipedia.org/wiki/Frauenwahlrecht"
 	},
 	{
+		"date": 1919,
+		"desc": "„Anders als die Andern“ erzählt von der Liebe zweier Männer. Der Film wendet sich gegen die Strafverfolgung homosexueller Männer.",
+		"source": "https://de.wikipedia.org/wiki/Anders_als_die_Andern_(1919)"
+	},
+	{
 		"date": 1920,
 		"desc": "In den USA beginnt die landesweite Prohibition. Herstellung, Verkauf und Transport alkoholischer Getränke werden verboten.",
 		"source": "https://de.wikipedia.org/wiki/Prohibition_in_den_Vereinigten_Staaten"
 	},
 	{
-		"date": 1919,
-		"desc": "„Anders als die Andern“ erzählt von der Liebe zweier Männer. Der Film wendet sich gegen die Strafverfolgung homosexueller Männer.",
-		"source": "https://de.wikipedia.org/wiki/Anders_als_die_Andern_(1919)"
+		"date": 1921,
+		"desc": "In London führt P. T. Selbit die Illusion der zersägten Jungfrau erstmals öffentlich vor. Sie wird zum Klassiker der Bühnenmagie.",
+		"source": "https://en.wikipedia.org/wiki/Sawing_a_woman_in_half"
 	},
 	{
 		"date": 1921,
@@ -605,19 +870,14 @@
 		"source": "https://de.wikipedia.org/wiki/Manfred_von_Ardenne"
 	},
 	{
-		"date": 1936,
-		"desc": "Das US-Finanzministerium baut bei Fort Knox einen Tresor für einen Teil seiner Goldreserven.",
-		"source": "https://de.wikipedia.org/wiki/Fort_Knox"
+		"date": 1930,
+		"desc": "Der Moskauer Chirurg Sergei Judin rettet einen Patienten mit einer Bluttransfusion von einem Verstorbenen.",
+		"source": "https://en.wikipedia.org/wiki/Cadaveric_blood_transfusion"
 	},
 	{
 		"date": 1931,
 		"desc": "Gangsterboss Al Capone wird wegen Steuerhinterziehung zu elf Jahren Haft verurteilt.",
 		"source": "https://de.wikipedia.org/wiki/Al_Capone"
-	},
-	{
-		"date": 1930,
-		"desc": "Der Moskauer Chirurg Sergei Judin rettet einen Patienten mit einer Bluttransfusion von einem Verstorbenen.",
-		"source": "https://en.wikipedia.org/wiki/Cadaveric_blood_transfusion"
 	},
 	{
 		"date": 1933,
@@ -635,9 +895,9 @@
 		"source": "https://de.wikipedia.org/wiki/Bonnie_und_Clyde"
 	},
 	{
-		"date": 1940,
-		"desc": "Leonard Howell gründet auf Jamaika die erste Rastafari-Siedlung.",
-		"source": "https://en.wikipedia.org/wiki/Leonard_Howell"
+		"date": 1936,
+		"desc": "Das US-Finanzministerium baut bei Fort Knox einen Tresor für einen Teil seiner Goldreserven.",
+		"source": "https://de.wikipedia.org/wiki/Fort_Knox"
 	},
 	{
 		"date": 1936,
@@ -655,11 +915,6 @@
 		"source": "https://de.wikipedia.org/wiki/Flagge_Liechtensteins"
 	},
 	{
-		"date": 1883,
-		"desc": "Der englische Arzt Mortimer Granville beschreibt in einem Buch sein Vibrationsgerät zur Behandlung von Nervenleiden.",
-		"source": "https://de.wikipedia.org/wiki/Joseph_Mortimer_Granville"
-	},
-	{
 		"date": 1938,
 		"desc": "Otto Hahn und Fritz Straßmann weisen bei Versuchen mit Uran die Kernspaltung experimentell nach.",
 		"source": "https://de.wikipedia.org/wiki/Kernspaltung"
@@ -673,6 +928,11 @@
 		"date": 1939,
 		"desc": "Die deutsche Wehrmacht überfällt Polen. Damit beginnt der Zweite Weltkrieg in Europa.",
 		"source": "https://de.wikipedia.org/wiki/Zweiter_Weltkrieg"
+	},
+	{
+		"date": 1940,
+		"desc": "Leonard Howell gründet auf Jamaika die erste Rastafari-Siedlung.",
+		"source": "https://en.wikipedia.org/wiki/Leonard_Howell"
 	},
 	{
 		"date": 1941,
@@ -705,11 +965,6 @@
 		"source": "https://de.wikipedia.org/wiki/Teilung_Indiens"
 	},
 	{
-		"date": 1951,
-		"desc": "George de Mestral meldet seinen Klettverschluss zum Patent an. Inspiriert von Kletten lässt er kleine Haken in Stoffschlaufen greifen.",
-		"source": "https://de.wikipedia.org/wiki/Klettverschluss"
-	},
-	{
 		"date": 1949,
 		"desc": "Herta Heuwer kreiert an ihrem West-Berliner Imbissstand eine Curry-Bratwurst mit eigener Soße.",
 		"source": "https://de.wikipedia.org/wiki/Herta_Heuwer"
@@ -725,9 +980,9 @@
 		"source": "https://de.wikipedia.org/wiki/Geschichte_der_Volksrepublik_China"
 	},
 	{
-		"date": 1963,
-		"desc": "Rudolf Hells Firma stellt den Farbscanner Chromagraph vor. Er zerlegt Farbfotos elektronisch in die einzelnen Druckfarben.",
-		"source": "https://www.hellschreiber.com/hellschreiber-history.htm"
+		"date": 1951,
+		"desc": "George de Mestral meldet seinen Klettverschluss zum Patent an. Inspiriert von Kletten lässt er kleine Haken in Stoffschlaufen greifen.",
+		"source": "https://de.wikipedia.org/wiki/Klettverschluss"
 	},
 	{
 		"date": 1952,
@@ -740,14 +995,19 @@
 		"source": "https://de.wikipedia.org/wiki/NRX-Reaktor"
 	},
 	{
-		"date": 1954,
-		"desc": "Die westdeutsche Nationalelf trägt bei der WM Schuhe mit Schraubstollen. Die Stollen lassen sich wechseln und an den nassen Platz im Finale anpassen.",
-		"source": "https://de.wikipedia.org/wiki/Wunder_von_Bern"
-	},
-	{
 		"date": 1953,
 		"desc": "Edmund Hillary und Tenzing Norgay erreichen als erste Menschen nachweislich den Gipfel des Mount Everest.",
 		"source": "https://de.wikipedia.org/wiki/Mount_Everest"
+	},
+	{
+		"date": 1953,
+		"desc": "Die erste Ausgabe des US-Magazins „Playboy“ erscheint mit Marilyn Monroe auf dem Titel.",
+		"source": "https://en.wikipedia.org/wiki/Marilyn_Monroe"
+	},
+	{
+		"date": 1954,
+		"desc": "Die westdeutsche Nationalelf trägt bei der WM Schuhe mit Schraubstollen. Die Stollen lassen sich wechseln und an den nassen Platz im Finale anpassen.",
+		"source": "https://de.wikipedia.org/wiki/Wunder_von_Bern"
 	},
 	{
 		"date": 1956,
@@ -790,14 +1050,14 @@
 		"source": "https://patents.google.com/patent/DE1097117"
 	},
 	{
-		"date": 1959,
-		"desc": "Volvo baut Nils Bohlins Dreipunktgurt erstmals serienmäßig ein. Ein einziger Gurt hält Becken und Oberkörper beim Aufprall zurück.",
-		"source": "https://de.wikipedia.org/wiki/Nils_Bohlin"
-	},
-	{
 		"date": 1958,
 		"desc": "Im kanadischen Mordfall Gaétane Bouchard wird eine Haarspur mithilfe der Neutronenaktivierungsanalyse mit dem Haar des Verdächtigen verglichen.",
 		"source": "https://d-nb.info/458337218/04#page=16"
+	},
+	{
+		"date": 1959,
+		"desc": "Volvo baut Nils Bohlins Dreipunktgurt erstmals serienmäßig ein. Ein einziger Gurt hält Becken und Oberkörper beim Aufprall zurück.",
+		"source": "https://de.wikipedia.org/wiki/Nils_Bohlin"
 	},
 	{
 		"date": 1959,
@@ -808,6 +1068,11 @@
 		"date": 1959,
 		"desc": "Mit Nikita Chruschtschow besucht erstmals ein sowjetischer Regierungschef die USA.",
 		"source": "https://de.wikipedia.org/wiki/Nikita_Sergejewitsch_Chruschtschow"
+	},
+	{
+		"date": 1961,
+		"desc": "England und Wales schaffen die Strafbarkeit des Suizidversuchs ab.",
+		"source": "https://en.wikipedia.org/wiki/Suicide_Act_1961"
 	},
 	{
 		"date": 1961,
@@ -830,6 +1095,11 @@
 		"source": "https://de.wikipedia.org/wiki/Verh%C3%BCtungspille"
 	},
 	{
+		"date": 1961,
+		"desc": "Charles Campbell behandelt einen Tumor an der Netzhaut mit einem Rubinlaser. Der Eingriff zeigt, dass sich Gewebe im Auge gezielt mit Licht behandeln lässt.",
+		"source": "https://en.wikipedia.org/wiki/Laser_medicine"
+	},
+	{
 		"date": 1962,
 		"desc": "Die USA entdecken sowjetische Atomraketen auf Kuba. Die Kubakrise bringt die USA und die Sowjetunion an den Rand eines Atomkriegs.",
 		"source": "https://de.wikipedia.org/wiki/Kubakrise"
@@ -841,6 +1111,11 @@
 	},
 	{
 		"date": 1963,
+		"desc": "Rudolf Hells Firma stellt den Farbscanner Chromagraph vor. Er zerlegt Farbfotos elektronisch in die einzelnen Druckfarben.",
+		"source": "https://www.hellschreiber.com/hellschreiber-history.htm"
+	},
+	{
+		"date": 1963,
 		"desc": "US-Präsident John F. Kennedy wird bei einer Fahrt durch Dallas erschossen. Sein Vizepräsident Lyndon B. Johnson übernimmt das Amt.",
 		"source": "https://de.wikipedia.org/wiki/Attentat_auf_John_F._Kennedy"
 	},
@@ -848,11 +1123,6 @@
 		"date": 1964,
 		"desc": "Bill English baut nach Zeichnungen von Douglas Engelbart den ersten Prototyp der Computermaus.",
 		"source": "https://en.wikipedia.org/wiki/Computer_mouse#History"
-	},
-	{
-		"date": 1961,
-		"desc": "Charles Campbell behandelt einen Tumor an der Netzhaut mit einem Rubinlaser. Der Eingriff zeigt, dass sich Gewebe im Auge gezielt mit Licht behandeln lässt.",
-		"source": "https://en.wikipedia.org/wiki/Laser_medicine"
 	},
 	{
 		"date": 1964,
@@ -940,16 +1210,6 @@
 		"source": "https://de.wikipedia.org/wiki/Strichcode"
 	},
 	{
-		"date": 1978,
-		"desc": "Louise Brown kommt als erstes durch In-vitro-Fertilisation gezeugtes Kind zur Welt.",
-		"source": "https://de.wikipedia.org/wiki/Louise_Brown"
-	},
-	{
-		"date": 1978,
-		"desc": "Mitten im Kalten Krieg streiten die USA und ihre NATO-Partner über die Neutronenbombe. US-Präsident Jimmy Carter verschiebt die Produktion.",
-		"source": "https://www.bpb.de/system/files/apuz_files/1983-28-29/APuZ_1983_28-29.pdf#page=17"
-	},
-	{
 		"date": 1977,
 		"desc": "Die RAF entführt und ermordet den Arbeitgeberpräsidenten Hanns Martin Schleyer. Der Fall steht im Zentrum der Krise, die als Deutscher Herbst bekannt wird.",
 		"source": "https://de.wikipedia.org/wiki/Deutscher_Herbst"
@@ -960,19 +1220,29 @@
 		"source": "https://de.wikipedia.org/wiki/Jean-B%C3%A9del_Bokassa"
 	},
 	{
+		"date": 1977,
+		"desc": "DJ Grand Wizard Theodore bewegt bei einem Auftritt in New York eine Platte unter der Nadel vor und zurück. Das Kratzen wird als Scratchen Teil der Musik.",
+		"source": "https://www.theguardian.com/music/2011/jun/13/grand-wizard-invents-scratching"
+	},
+	{
+		"date": 1978,
+		"desc": "Louise Brown kommt als erstes durch In-vitro-Fertilisation gezeugtes Kind zur Welt.",
+		"source": "https://de.wikipedia.org/wiki/Louise_Brown"
+	},
+	{
+		"date": 1978,
+		"desc": "Mitten im Kalten Krieg streiten die USA und ihre NATO-Partner über die Neutronenbombe. US-Präsident Jimmy Carter verschiebt die Produktion.",
+		"source": "https://www.bpb.de/system/files/apuz_files/1983-28-29/APuZ_1983_28-29.pdf#page=17"
+	},
+	{
 		"date": 1978,
 		"desc": "Grabräuber stehlen Charlie Chaplins Leichnam vom Friedhof in Corsier-sur-Vevey.",
 		"source": "https://de.wikipedia.org/wiki/Charlie_Chaplin"
 	},
 	{
-		"date": 1953,
-		"desc": "Die erste Ausgabe des US-Magazins „Playboy“ erscheint mit Marilyn Monroe auf dem Titel.",
-		"source": "https://en.wikipedia.org/wiki/Marilyn_Monroe"
-	},
-	{
-		"date": 1977,
-		"desc": "DJ Grand Wizard Theodore bewegt bei einem Auftritt in New York eine Platte unter der Nadel vor und zurück. Das Kratzen wird als Scratchen Teil der Musik.",
-		"source": "https://www.theguardian.com/music/2011/jun/13/grand-wizard-invents-scratching"
+		"date": 1978,
+		"desc": "Ein Computerhersteller schickt ungefragt Werbung für einen neuen Rechner an Nutzer des ARPANET, eines Vorläufers des Internets. Die Nachricht gilt als erste bekannte Spam-Mail.",
+		"source": "https://en.wikipedia.org/wiki/Gary_Thuerk"
 	},
 	{
 		"date": 1979,
@@ -1005,11 +1275,6 @@
 		"source": "https://de.wikipedia.org/wiki/AIDS"
 	},
 	{
-		"date": 1902,
-		"desc": "Das Deutsche Kaiserreich führt eine Steuer auf Schaumwein ein, um den Ausbau der kaiserlichen Kriegsflotte mitzufinanzieren.",
-		"source": "https://de.wikipedia.org/wiki/Schaumweinsteuer"
-	},
-	{
 		"date": 1982,
 		"desc": "Argentinien besetzt die von Großbritannien verwalteten Falklandinseln. Großbritannien entsendet eine Flotte, um sie zurückzuerobern.",
 		"source": "https://de.wikipedia.org/wiki/Falklandkrieg"
@@ -1018,11 +1283,6 @@
 		"date": 1982,
 		"desc": "Nicole holt mit „Ein bißchen Frieden“ den ersten deutschen Sieg beim Eurovision Song Contest.",
 		"source": "https://de.wikipedia.org/wiki/Eurovision_Song_Contest_1982"
-	},
-	{
-		"date": 1882,
-		"desc": "Im brasilianischen Bundesstaat Bahia wird erstmals der Anbau von Sojabohnen dokumentiert.",
-		"source": "https://pt.wikipedia.org/wiki/Produ%C3%A7%C3%A3o_de_soja_no_Brasil"
 	},
 	{
 		"date": 1983,
@@ -1035,14 +1295,14 @@
 		"source": "https://de.wikipedia.org/wiki/Scotland_Yard_(Spiel)"
 	},
 	{
-		"date": 1984,
-		"desc": "Eine Magnetschwebebahn verbindet in Birmingham den Flughafen mit dem Bahnhof. Sie ist die erste Bahn dieser Art im öffentlichen Betrieb.",
-		"source": "https://de.wikipedia.org/wiki/Birmingham_Maglev"
-	},
-	{
 		"date": 1983,
 		"desc": "Apple bringt den Bürocomputer Lisa auf den Markt. Mit der Maus lassen sich Programme und Dateien über Symbole auf dem Bildschirm auswählen.",
 		"source": "https://de.wikipedia.org/wiki/Apple_Lisa"
+	},
+	{
+		"date": 1984,
+		"desc": "Eine Magnetschwebebahn verbindet in Birmingham den Flughafen mit dem Bahnhof. Sie ist die erste Bahn dieser Art im öffentlichen Betrieb.",
+		"source": "https://de.wikipedia.org/wiki/Birmingham_Maglev"
 	},
 	{
 		"date": 1984,
@@ -1075,24 +1335,9 @@
 		"source": "https://de.wikipedia.org/wiki/Die_Simpsons"
 	},
 	{
-		"date": 1995,
-		"desc": "Das Fraunhofer-Institut legt die Dateiendung „.mp3“ fest. Das Format verkleinert Musikdateien, damit sie sich leichter speichern und verschicken lassen.",
-		"source": "https://de.wikipedia.org/wiki/MP3"
-	},
-	{
-		"date": 1998,
-		"desc": "Larry Page und Sergey Brin gründen Google. Ihre Suchmaschine bewertet Webseiten unter anderem danach, von welchen Seiten sie verlinkt werden.",
-		"source": "https://en.wikipedia.org/wiki/Google"
-	},
-	{
 		"date": 1989,
 		"desc": "Die DDR öffnet die Grenzübergänge an der Berliner Mauer. Tausende Menschen gelangen noch in derselben Nacht in den Westteil der Stadt.",
 		"source": "https://de.wikipedia.org/wiki/Berliner_Mauer"
-	},
-	{
-		"date": 1990,
-		"desc": "Der Drogenboss Pablo Escobar setzt in Medellín Kopfgelder auf Polizisten aus.",
-		"source": "https://historicaltextarchive.org/books/17/chapter/4"
 	},
 	{
 		"date": 1989,
@@ -1108,6 +1353,11 @@
 		"date": 1989,
 		"desc": "Ein Gedränge beim Fußball im Hillsborough-Stadion fordert insgesamt 97 Todesopfer.",
 		"source": "https://de.wikipedia.org/wiki/Hillsborough-Katastrophe"
+	},
+	{
+		"date": 1990,
+		"desc": "Der Drogenboss Pablo Escobar setzt in Medellín Kopfgelder auf Polizisten aus.",
+		"source": "https://historicaltextarchive.org/books/17/chapter/4"
 	},
 	{
 		"date": 1990,
@@ -1185,6 +1435,16 @@
 		"source": "https://de.wikipedia.org/wiki/World_Series_1994"
 	},
 	{
+		"date": 1995,
+		"desc": "Das Fraunhofer-Institut legt die Dateiendung „.mp3“ fest. Das Format verkleinert Musikdateien, damit sie sich leichter speichern und verschicken lassen.",
+		"source": "https://de.wikipedia.org/wiki/MP3"
+	},
+	{
+		"date": 1995,
+		"desc": "Robbie Williams verlässt Take That. Die Boygroup tritt zunächst zu viert auf und löst sich wenige Monate später auf.",
+		"source": "https://de.wikipedia.org/wiki/Take_That"
+	},
+	{
 		"date": 1996,
 		"desc": "Dolly kommt als erstes Säugetier zur Welt, das aus einer Körperzelle eines erwachsenen Tiers geklont wurde.",
 		"source": "https://de.wikipedia.org/wiki/Dolly_(Schaf)"
@@ -1205,11 +1465,6 @@
 		"source": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak"
 	},
 	{
-		"date": 1995,
-		"desc": "Robbie Williams verlässt Take That. Die Boygroup tritt zunächst zu viert auf und löst sich wenige Monate später auf.",
-		"source": "https://de.wikipedia.org/wiki/Take_That"
-	},
-	{
 		"date": 1996,
 		"desc": "Nahe Broome in Australien wird ein seltener versteinerter Fußabdruck eines Stegosauriers gestohlen.",
 		"source": "https://www.wa.gov.au/organisation/department-of-mines-petroleum-and-exploration/geological-survey-of-western-australia/dinosaurs-and-other-giant-reptiles"
@@ -1218,6 +1473,11 @@
 		"date": 1997,
 		"desc": "Mike Tyson beißt Evander Holyfield im Weltmeisterschaftskampf ein Stück vom Ohr ab und wird disqualifiziert.",
 		"source": "https://de.wikipedia.org/wiki/Mike_Tyson"
+	},
+	{
+		"date": 1998,
+		"desc": "Larry Page und Sergey Brin gründen Google. Ihre Suchmaschine bewertet Webseiten unter anderem danach, von welchen Seiten sie verlinkt werden.",
+		"source": "https://en.wikipedia.org/wiki/Google"
 	},
 	{
 		"date": 1999,
@@ -1265,14 +1525,14 @@
 		"source": "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003"
 	},
 	{
-		"date": 1978,
-		"desc": "Ein Computerhersteller schickt ungefragt Werbung für einen neuen Rechner an Nutzer des ARPANET, eines Vorläufers des Internets. Die Nachricht gilt als erste bekannte Spam-Mail.",
-		"source": "https://en.wikipedia.org/wiki/Gary_Thuerk"
-	},
-	{
 		"date": 2004,
 		"desc": "Chile führt die Scheidung ein. Ehepaare können dadurch eine gültig geschlossene Ehe auflösen und später erneut heiraten.",
 		"source": "https://de.wikipedia.org/wiki/Chile"
+	},
+	{
+		"date": 2004,
+		"desc": "Mark Zuckerberg lässt sich nach seinem letzten Semester in Harvard beurlauben und arbeitet in Kalifornien an Facebook.",
+		"source": "https://www.sec.gov/files/zuckerberg-transcript.pdf"
 	},
 	{
 		"date": 2005,
@@ -1298,11 +1558,6 @@
 		"date": 2006,
 		"desc": "Eine Asiatische Elefantin berührt im Spiegeltest eine Markierung am Kopf. Forschende werten das als Zeichen, dass sie sich selbst erkennt.",
 		"source": "https://en.wikipedia.org/wiki/Mirror_test"
-	},
-	{
-		"date": 2004,
-		"desc": "Mark Zuckerberg lässt sich nach seinem letzten Semester in Harvard beurlauben und arbeitet in Kalifornien an Facebook.",
-		"source": "https://www.sec.gov/files/zuckerberg-transcript.pdf"
 	},
 	{
 		"date": 2007,
@@ -1443,215 +1698,5 @@
 		"date": 2026,
 		"desc": "Vier Menschen fliegen mit Artemis II um den Mond und entfernen sich dabei weiter von der Erde als alle Menschen vor ihnen.",
 		"source": "https://de.wikipedia.org/wiki/Artemis_2"
-	},
-	{
-		"date": 79,
-		"desc": "Der Vesuv bricht aus und verschüttet die römische Stadt Pompeji. Unter der Asche bleiben ganze Straßenzüge erhalten.",
-		"source": "https://de.wikipedia.org/wiki/Pompeji"
-	},
-	{
-		"date": 537,
-		"desc": "Kaiser Justinian weiht in Konstantinopel die neu erbaute Hagia Sophia ein. Ihre gewaltige Kuppel überspannt den Hauptraum der Kirche.",
-		"source": "https://de.wikipedia.org/wiki/Hagia_Sophia"
-	},
-	{
-		"date": 622,
-		"desc": "Mohammed wandert von Mekka nach Medina aus. Mit dem Jahr dieser Auswanderung beginnt die islamische Zeitrechnung.",
-		"source": "https://de.wikipedia.org/wiki/Hidschra"
-	},
-	{
-		"date": 794,
-		"desc": "Japans Kaiserhof zieht nach Heian-kyō, dem heutigen Kyoto. Die Stadt bleibt über tausend Jahre kaiserliche Hauptstadt.",
-		"source": "https://de.wikipedia.org/wiki/Heian-ky%C5%8D"
-	},
-	{
-		"date": 868,
-		"desc": "In China wird das buddhistische Diamant-Sutra auf eine Papierrolle gedruckt. Es ist das älteste erhaltene vollständige Druckbuch mit einem angegebenen Datum.",
-		"source": "https://de.wikipedia.org/wiki/Diamant-Sutra"
-	},
-	{
-		"date": 1206,
-		"desc": "Mongolische Adlige rufen den Heerführer Temüdschin auf einer Versammlung zum Dschingis Khan aus. Damit beginnt das Mongolische Reich.",
-		"source": "https://de.wikipedia.org/wiki/Dschingis_Khan"
-	},
-	{
-		"date": 1291,
-		"desc": "Venedig verbannt Glasöfen aus der Stadt und verlegt die Glasherstellung nach Murano. Ein Grund dafür ist die Brandgefahr.",
-		"source": "https://en.wikipedia.org/wiki/Murano_glass"
-	},
-	{
-		"date": 1521,
-		"desc": "Hernán Cortés und seine indigenen Verbündeten nehmen Tenochtitlán ein. Mit dem Fall der Hauptstadt endet die Herrschaft der Azteken.",
-		"source": "https://de.wikipedia.org/wiki/Spanische_Eroberung_Mexikos"
-	},
-	{
-		"date": 1543,
-		"desc": "Nikolaus Kopernikus veröffentlicht ein Buch, in dem die Erde um die Sonne kreist. Damit widerspricht er dem damals vorherrschenden Weltbild.",
-		"source": "https://de.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
-	},
-	{
-		"date": 1799,
-		"desc": "Französische Soldaten finden in Ägypten den Stein von Rosette. Dieselbe Inschrift steht darauf in drei Schriften und hilft später, die Hieroglyphen zu entziffern.",
-		"source": "https://de.wikipedia.org/wiki/Stein_von_Rosette"
-	},
-	{
-		"date": 1021,
-		"desc": "Wikinger fällen in Neufundland Bäume. Die Jahrringe ihrer Holzstücke belegen, dass sie lange vor Kolumbus in Nordamerika waren.",
-		"source": "https://de.wikipedia.org/wiki/L%E2%80%99Anse_aux_Meadows"
-	},
-	{
-		"date": 1202,
-		"desc": "Fibonacci zeigt in einem Rechenbuch, wie man mit den indisch-arabischen Ziffern rechnet. Seine Beispiele handeln unter anderem von Preisen und Währungen.",
-		"source": "https://de.wikipedia.org/wiki/Leonardo_Fibonacci"
-	},
-	{
-		"date": 1522,
-		"desc": "Fünf Schiffe brechen mit Magellan auf. Nur die ‚Victoria‘ vollendet die Weltumsegelung. Sie erreicht Spanien unter Juan Sebastián Elcano.",
-		"source": "https://de.wikipedia.org/wiki/Ferdinand_Magellan"
-	},
-	{
-		"date": 1569,
-		"desc": "Gerhard Mercator veröffentlicht eine Weltkarte für die Seefahrt. Darauf lässt sich ein Kurs mit gleichbleibender Kompassrichtung als gerade Linie einzeichnen.",
-		"source": "https://de.wikipedia.org/wiki/Mercator-Projektion"
-	},
-	{
-		"date": 1582,
-		"desc": "In Rom folgt auf den 4. Oktober direkt der 15. Oktober. Bei der Einführung des gregorianischen Kalenders werden zehn Tage übersprungen.",
-		"source": "https://en.wikipedia.org/wiki/Gregorian_calendar"
-	},
-	{
-		"date": 1635,
-		"desc": "Japans Shōgun verbietet seinen Untertanen die Ausreise und die Rückkehr aus dem Ausland. Die Kontakte zur Außenwelt bleiben über 200 Jahre stark eingeschränkt.",
-		"source": "https://de.wikipedia.org/wiki/Sakoku"
-	},
-	{
-		"date": 1666,
-		"desc": "Der Große Brand von London beginnt in einer Bäckerei in der Pudding Lane. Innerhalb von vier Tagen zerstört er mehr als 13.000 Häuser.",
-		"source": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Brand_von_London"
-	},
-	{
-		"date": 1687,
-		"desc": "Isaac Newton veröffentlicht seine „Principia“. Darin erklärt er, dass dieselbe Anziehungskraft einen Stein fallen lässt und den Mond auf seiner Bahn hält.",
-		"source": "https://de.wikipedia.org/wiki/Philosophiae_Naturalis_Principia_Mathematica"
-	},
-	{
-		"date": 1215,
-		"desc": "Englands Adlige zwingen König Johann, die Magna Carta zu besiegeln. Freie Männer darf er nicht ohne rechtmäßiges Urteil oder gesetzliche Grundlage einsperren.",
-		"source": "https://de.wikipedia.org/wiki/Magna_Carta"
-	},
-	{
-		"date": 1783,
-		"desc": "In Versailles hebt zum ersten Mal ein Heißluftballon mit Lebewesen an Bord ab. Im Korb sitzen ein Schaf, eine Ente und ein Hahn.",
-		"source": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
-	},
-	{
-		"date": 1431,
-		"desc": "Im Hundertjährigen Krieg wird Jeanne d’Arc in Rouen als Ketzerin hingerichtet. Fast 500 Jahre später spricht die katholische Kirche sie heilig.",
-		"source": "https://de.wikipedia.org/wiki/Jeanne_d%E2%80%99Arc"
-	},
-	{
-		"date": 1800,
-		"desc": "Alessandro Volta stellt die erste elektrische Batterie vor. Sie liefert einen stetigen Strom statt nur kurzer elektrischer Entladungen.",
-		"source": "https://de.wikipedia.org/wiki/Voltasche_S%C3%A4ule"
-	},
-	{
-		"date": 1817,
-		"desc": "Karl Drais fährt in Mannheim erstmals öffentlich mit einem Vorläufer des Fahrrads. Pedale hat die Laufmaschine nicht: Er stößt sich mit den Füßen vom Boden ab.",
-		"source": "https://de.wikipedia.org/wiki/Karl_von_Drais"
-	},
-	{
-		"date": 1637,
-		"desc": "In den Niederlanden steigt der Preis für die Zwiebeln einer Tulpensorte in gut einem Monat auf das Zwölffache. Kurz darauf platzt die Spekulationsblase.",
-		"source": "https://penelope.uchicago.edu/encyclopaedia_romana/aconite/tulipomania.html"
-	},
-	{
-		"date": 1665,
-		"desc": "Robert Hooke zeigt in seinem Buch „Micrographia“, wie Kork unter dem Mikroskop aussieht. Die winzigen Kammern nennt er Zellen.",
-		"source": "https://de.wikipedia.org/wiki/Robert_Hooke"
-	},
-	{
-		"date": 1840,
-		"desc": "In Großbritannien erscheint die erste aufklebbare Briefmarke der Welt. Die schwarze Marke zeigt Königin Victoria und kostet einen Penny.",
-		"source": "https://de.wikipedia.org/wiki/One_Penny_Black"
-	},
-	{
-		"date": 1796,
-		"desc": "Der englische Arzt Edward Jenner zeigt, dass eine Impfung vor Pocken schützen kann. Seine Methode wird zum Ausgangspunkt der modernen Schutzimpfung.",
-		"source": "https://de.wikipedia.org/wiki/Edward_Jenner"
-	},
-	{
-		"date": 1815,
-		"desc": "Auf der indonesischen Insel Sumbawa bricht der Vulkan Tambora aus. Im Jahr darauf fällt der Sommer in Teilen Europas und Nordamerikas ungewöhnlich kalt aus.",
-		"source": "https://de.wikipedia.org/wiki/Jahr_ohne_Sommer"
-	},
-	{
-		"date": 1829,
-		"desc": "Louis Braille veröffentlicht erstmals seine Punktschrift. Blinde Menschen können die Buchstaben mit den Fingerspitzen lesen: Jeder besteht aus bis zu sechs erhabenen Punkten.",
-		"source": "https://en.wikipedia.org/wiki/Louis_Braille"
-	},
-	{
-		"date": 1896,
-		"desc": "In Athen finden die ersten Olympischen Spiele der Neuzeit statt. Der Grieche Spyridon Louis gewinnt den Marathon und wird im Stadion gefeiert.",
-		"source": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1896"
-	},
-	{
-		"date": 9,
-		"desc": "In der Varusschlacht verliert Rom drei ganze Legionen. Wenige Jahre später gibt Rom den Plan auf, sein Reich bis zur Elbe auszudehnen.",
-		"source": "https://de.wikipedia.org/wiki/Varusschlacht"
-	},
-	{
-		"date": 70,
-		"desc": "Die Römer zerstören den Zweiten Tempel in Jerusalem. Damit verliert das Judentum sein zentrales Heiligtum, in dem bis dahin die religiösen Opfer dargebracht wurden.",
-		"source": "https://de.wikipedia.org/wiki/Jerusalemer_Tempel"
-	},
-	{
-		"date": 80,
-		"desc": "Kaiser Titus eröffnet das Kolosseum in Rom. Zur Einweihung lässt er 100 Tage lang Spiele veranstalten.",
-		"source": "https://de.wikipedia.org/wiki/Titus"
-	},
-	{
-		"date": 628,
-		"desc": "Der indische Mathematiker Brahmagupta schreibt Rechenregeln für die Null auf. Bei ihm ist sie nicht bloß ein Platzhalter, sondern eine Zahl, mit der man rechnen kann.",
-		"source": "https://de.wikipedia.org/wiki/Brahmagupta"
-	},
-	{
-		"date": 800,
-		"desc": "Papst Leo III. krönt Karl den Großen in Rom zum Kaiser. Damit gibt es im Westen erstmals seit dem Ende des Weströmischen Reichs wieder einen Kaiser.",
-		"source": "https://de.wikipedia.org/wiki/Karl_der_Gro%C3%9Fe"
-	},
-	{
-		"date": 1099,
-		"desc": "Am Ende des Ersten Kreuzzugs erobern Kreuzfahrer Jerusalem. Die Stadt wird zum Zentrum eines Kreuzfahrerstaats und bleibt fast 90 Jahre unter ihrer Herrschaft.",
-		"source": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Jerusalem"
-	},
-	{
-		"date": 1258,
-		"desc": "Die Mongolen erobern Bagdad. Damit endet dort die Herrschaft der Abbasiden, deren Kalifat die islamische Welt jahrhundertelang geprägt hat.",
-		"source": "https://de.wikipedia.org/wiki/Abbasiden"
-	},
-	{
-		"date": 1498,
-		"desc": "Vasco da Gama erreicht Indien über das Kap der Guten Hoffnung. Damit hat Portugal einen direkten Seeweg zu den Gewürzmärkten Indiens.",
-		"source": "https://de.wikipedia.org/wiki/Vasco_da_Gama"
-	},
-	{
-		"date": 1769,
-		"desc": "James Watt patentiert eine Verbesserung der Dampfmaschine. Sie kühlt den Dampf getrennt vom Zylinder ab und braucht dadurch deutlich weniger Brennstoff.",
-		"source": "https://de.wikipedia.org/wiki/James_Watt"
-	},
-	{
-		"date": 1865,
-		"desc": "Ein Verfassungszusatz verbietet die Sklaverei in den USA. Er lässt eine Ausnahme zu: Zwangsarbeit als Strafe für eine Straftat.",
-		"source": "https://de.wikipedia.org/wiki/13._Zusatzartikel_zur_Verfassung_der_Vereinigten_Staaten"
-	},
-	{
-		"date": 1712,
-		"desc": "Beim ersten belegten Einsatz pumpt Thomas Newcomens Dampfmaschine Wasser aus einem englischen Kohlebergwerk. Die Technik setzt sich im Bergbau durch.",
-		"source": "https://de.wikipedia.org/wiki/Thomas_Newcomen"
-	},
-	{
-		"date": 1771,
-		"desc": "Richard Arkwright baut in Cromford eine Baumwollspinnerei, deren Maschinen mit Wasserkraft laufen. So lässt sich Garn in einer Fabrik in größeren Mengen herstellen als in Heimarbeit.",
-		"source": "https://de.wikipedia.org/wiki/Richard_Arkwright"
 	}
 ]

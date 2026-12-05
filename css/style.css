@@ -65,7 +65,7 @@ button {
 	font-size: inherit;
 }
 
-:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):active {
+:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled, #help, #helpDialog button):active {
 	background-color: var(--color-accent-active);
 	transform: translateY(1px);
 }
@@ -147,43 +147,22 @@ h2 {
 	margin-inline-end: auto;
 }
 
-.counter,
-#feedback {
-	font-family: "Source Sans 3", sans-serif;
-}
-
 .counter {
 	color: var(--color-surface);
+	font-family: "Source Sans 3", sans-serif;
 	font-size: 1rem;
 	text-align: end;
 }
 
 /*
 -------------------------------------------------------------------
-GAME FEEDBACK
+CARD ACTIONS
 -------------------------------------------------------------------
 */
 
-#feedback {
-	display: grid;
-	margin: 0;
-	font-size: 1rem;
-}
-
-#feedback.beside-heading {
-	text-align: end;
-}
-
-#feedback > span {
-	grid-area: 1 / 1;
-}
-
-#feedback:has(#status:not(:empty)) .instructions {
-	visibility: hidden;
-}
-
 #newGame,
-#continueGame {
+#continueGame,
+#helpDialog button {
 	align-self: center;
 	background-color: var(--color-accent);
 	color: var(--color-dark);
@@ -221,10 +200,6 @@ main {
 	background-image: url("../svg/timeline-grain.svg");
 	background-blend-mode: soft-light;
 	border-block: 1px solid var(--color-border);
-}
-
-#timeline_container .section-header {
-	justify-content: flex-start;
 }
 
 #timeline,
@@ -269,10 +244,11 @@ main {
 }
 
 .shuffle-controls {
-	position: relative;
+	row-gap: var(--space-small);
 }
 
-#shuffle {
+#shuffle,
+#help {
 	display: grid;
 	place-items: center;
 	width: 100%;
@@ -296,9 +272,12 @@ main {
 	cursor: default;
 }
 
-#shufflesLeft {
-	position: absolute;
-	top: calc(100% + var(--space-small));
+#help {
+	color: var(--color-dark);
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 1.5rem;
+	font-weight: 700;
+	line-height: 1;
 }
 
 #timeline,
@@ -441,12 +420,74 @@ PLACEMENT BUTTONS
 
 /*
 -------------------------------------------------------------------
+HELP DIALOG
+-------------------------------------------------------------------
+*/
+
+#helpDialog {
+	position: fixed;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-width: none;
+	max-height: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+
+#helpDialog[open] {
+	display: grid;
+	place-items: center;
+}
+
+#helpDialog::backdrop {
+	background: transparent;
+}
+
+#helpBackdrop {
+	position: absolute;
+	inset: 0;
+	background-color: rgb(32 42 57 / 70%);
+}
+
+#helpDialog .help-panel {
+	position: relative;
+	width: min(30rem, calc(100% - 2 * var(--space-large)));
+	max-height: calc(100% - 2 * var(--space-large));
+	overflow: auto;
+	padding: var(--space-large);
+	border-radius: var(--corner-radius);
+	background-color: var(--color-surface);
+	color: var(--color-dark);
+	box-shadow: var(--card-shadow);
+	font-size: 1rem;
+}
+
+#helpDialog h2 {
+	margin: 0;
+}
+
+#helpDialog ul {
+	display: grid;
+	gap: var(--space-medium);
+	margin: var(--space-large) 0 0;
+	padding-inline-start: 1.25rem;
+}
+
+#helpDialog form {
+	text-align: center;
+}
+
+/*
+-------------------------------------------------------------------
 MEDIA QUERIES
 -------------------------------------------------------------------
 */
 
 @media (hover: hover) {
-	:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):hover:not(:active) {
+	:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled, #help, #helpDialog button):hover:not(:active) {
 		background-color: var(--color-accent-hover);
 	}
 

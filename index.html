@@ -38,11 +38,6 @@
 			<section id="timeline_container">
 				<div class="section-header">
 					<h2>Zeitleiste</h2>
-					<p id="feedback">
-						<span
-							class="instructions">Ordne die Karten mit + von alt nach neu ein. Der dritte Fehler beendet das Spiel.</span>
-						<span id="status"></span>
-					</p>
 				</div>
 				<div id="timeline"></div>
 			</section>
@@ -64,6 +59,7 @@
 							<span></span>
 						</button>
 						<span id="shufflesLeft" class="counter"></span>
+						<button id="help" type="button" title="Spielanleitung">?</button>
 					</div>
 				</div>
 			</section>
@@ -79,6 +75,28 @@
 				</a>
 			</div>
 		</footer>
+
+		<dialog id="helpDialog">
+			<div id="helpBackdrop"></div>
+			<section class="help-panel">
+				<h2>Spielanleitung</h2>
+				<ul>
+					<li>
+						Wähle ein <strong>+</strong> auf der Zeitleiste, um die Karte einzuordnen. Ältere Ereignisse liegen
+						links, neuere rechts. Ereignisse aus demselben Jahr kannst du in beliebiger Reihenfolge einordnen.
+					</li>
+					<li>Für jede richtig eingeordnete Karte bekommst du einen Punkt.</li>
+					<li>
+						Bei einem Fehler siehst du das richtige Jahr und die Quelle. Mit <strong>Weiter</strong> ziehst du die
+						nächste Karte. Der dritte Fehler beendet das Spiel.
+					</li>
+					<li>Mit dem Shuffle-Button kannst du pro Spiel bis zu drei Karten ohne Strike tauschen.</li>
+				</ul>
+				<form method="dialog">
+					<button type="submit">Schließen</button>
+				</form>
+			</section>
+		</dialog>
 
 		<template id="cardTemplate">
 			<div class="card">

@@ -1,7 +1,7 @@
 import historicalDates from "../data/dates.json" with { type: "json" };
 import { initServiceWorker } from "./service-worker-registration.js";
 
-const serviceWorkerVersion = "2026-12-05-v5";
+const serviceWorkerVersion = "2026-12-05-v9";
 const highScoreKey = "history-streak.highscore.strikes";
 const drawnCardsKey = "history-streak.drawn-cards";
 const encoder = new TextEncoder();
@@ -21,14 +21,13 @@ let highScore = 0;
 let placementAnimation;
 
 const timeline = document.querySelector("#timeline");
-const timelineHeader = document.querySelector("#timeline_container .section-header");
-const timelineHeading = timelineHeader.querySelector("h2");
-const feedbackBlock = document.querySelector("#feedback");
-const feedback = document.querySelector("#status");
 const cardStack = document.querySelector("#cardStack");
 const strikeIcons = document.querySelectorAll("#strikes span");
 const shuffleButton = document.querySelector("#shuffle");
 const shuffleCount = document.querySelector("#shufflesLeft");
+const helpButton = document.querySelector("#help");
+const helpDialog = document.querySelector("#helpDialog");
+const helpBackdrop = document.querySelector("#helpBackdrop");
 const progress = document.querySelector("#progress");
 const cardTemplate = document.querySelector("#cardTemplate");
 
@@ -149,10 +148,7 @@ function showNextCard(excludedCard) {
 function revealStrike(handCard, index, keyboard) {
 	const finished = strikes === maxStrikes;
 	if (finished) {
-		feedback.textContent = "Dritter Strike. Spiel beendet.";
 		finishGame();
-	} else {
-		feedback.textContent = `Strike ${strikes}: Richtiges Jahr: ${currentCard.date}.`;
 	}
 
 	const time = document.createElement("time");
@@ -272,7 +268,6 @@ function placeCard(index, keyboard) {
 
 	timelineCards.splice(index, 0, card);
 	renderTimeline();
-	feedback.textContent = `Richtig eingeordnet (${card.date}).`;
 	points++;
 	showNextCard();
 
@@ -299,7 +294,6 @@ function startGame(keyboard = false) {
 	for (const icon of strikeIcons) {
 		icon.classList.remove("active");
 	}
-	feedback.textContent = "";
 	timeline.classList.remove("finished");
 
 	renderTimeline();
@@ -318,10 +312,6 @@ function init() {
 		autoReloadOnSwUpdate: false,
 	});
 
-	new ResizeObserver(() => {
-		feedbackBlock.classList.toggle("beside-heading", feedbackBlock.offsetLeft > timelineHeading.offsetLeft);
-	}).observe(timelineHeader);
-
 	timeline.addEventListener("click", (event) => {
 		const card = event.target.closest(".card");
 		if (card && !event.target.closest("a")) {
@@ -334,6 +324,15 @@ function init() {
 		renderShuffle();
 		showNextCard(currentCard);
 	});
+
+	helpButton.addEventListener("click", () => {
+		helpDialog.showModal();
+	});
+
+	helpBackdrop.addEventListener("click", () => {
+		helpDialog.close();
+	});
+
 	restoreDrawPile();
 	startGame();
 }

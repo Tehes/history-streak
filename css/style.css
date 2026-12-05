@@ -93,11 +93,12 @@ button {
 
 /*
 -------------------------------------------------------------------
-HEADER AND SECTION TITLES
+HEADER, FOOTER AND SECTION TITLES
 -------------------------------------------------------------------
 */
 
-header {
+header,
+footer {
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -105,6 +106,9 @@ header {
 	background-color: var(--color-header);
 	color: var(--color-surface);
 	padding: var(--space-large);
+}
+
+header {
 	font-size: 1.7rem;
 }
 
@@ -114,24 +118,31 @@ header h1 {
 	font-weight: inherit;
 }
 
-header .social {
+footer {
+	border-block-start: 1px solid var(--color-border);
+	padding-block: var(--space-medium);
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 0.9rem;
+}
+
+footer .social {
 	display: flex;
 	gap: var(--space-medium);
 }
 
-header .social img {
+footer .social img {
 	display: block;
 	filter: invert(1);
 	opacity: 0.8;
 }
 
 @media (hover: hover) {
-	header .social a:hover img {
+	footer .social a:hover img {
 		opacity: 1;
 	}
 }
 
-header .social a:active img {
+footer .social a:active img {
 	opacity: 0.65;
 	transform: translateY(1px);
 }
@@ -325,7 +336,7 @@ main {
 	flex: 1 0 auto;
 	align-items: center;
 	margin-bottom: var(--space-medium);
-	background: linear-gradient(var(--color-border), var(--color-border)) center / 100% 1px no-repeat;
+	background: linear-gradient(var(--color-accent), var(--color-accent)) center / 100% 1px no-repeat;
 	background-attachment: local;
 	color-scheme: dark;
 	scrollbar-color: var(--color-border) var(--color-dark);

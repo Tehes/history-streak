@@ -75,10 +75,6 @@ button {
 	outline-offset: 2px;
 }
 
-button:focus-visible {
-	outline: none;
-}
-
 /*
 -------------------------------------------------------------------
 HEADER, FOOTER AND SECTION TITLES
@@ -471,6 +467,10 @@ HELP DIALOG
 
 #helpDialog h2 {
 	margin: 0;
+}
+
+#helpDialog h2:focus-visible {
+	outline: none;
 }
 
 #helpDialog ul {

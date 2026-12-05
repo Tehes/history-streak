@@ -1,7 +1,7 @@
 import historicalDates from "../data/dates.json" with { type: "json" };
 import { initServiceWorker } from "./service-worker-registration.js";
 
-const serviceWorkerVersion = "2026-12-05-v10";
+const serviceWorkerVersion = "2026-12-05-v11";
 const highScoreKey = "history-streak.highscore.strikes";
 const drawnCardsKey = "history-streak.drawn-cards";
 const encoder = new TextEncoder();

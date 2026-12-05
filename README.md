@@ -1,10 +1,12 @@
 # History Streak
 
-![History Streak gameplay](img/demo.png)
-
-History Streak is a solo browser game about placing historical events on a timeline.
+History Streak is a German-language solo browser game. Place historical events on a timeline and try to beat your
+high score. The deck contains 360 events from AD 9 to 2026, each with a source link. You can swap up to three cards
+per run. The third strike ends the run.
 
 **[Play History Streak](https://tehes.github.io/history-streak/)**
+
+![History Streak gameplay showing the timeline, placement buttons, score, strikes, and card swap control](img/demo.png)
 
 ---
 
@@ -21,7 +23,13 @@ History Streak is a solo browser game about placing historical events on a timel
    per run.
 5. Review your score and your high score, which is saved in your browser. Select **Neues Spiel** to start another run.
 
-The game is in German. The deck contains 350 events from 9 to 2026.
+## Installation and Offline Play
+
+On iPhone, open the game in Safari and choose **Add to Home Screen** from the Share menu. Enable **Open as Web App**
+if the option appears.
+
+For offline play, open the game online and reload it once while still connected. The service worker caches the game
+files for later visits. External source links require an internet connection.
 
 ---
 

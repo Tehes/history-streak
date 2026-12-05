@@ -75,6 +75,10 @@ button {
 	outline-offset: 2px;
 }
 
+button:focus-visible {
+	outline: none;
+}
+
 /*
 -------------------------------------------------------------------
 HEADER, FOOTER AND SECTION TITLES

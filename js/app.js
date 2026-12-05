@@ -1,5 +1,7 @@
 import historicalDates from "../data/dates.json" with { type: "json" };
+import { initServiceWorker } from "./service-worker-registration.js";
 
+const serviceWorkerVersion = "2026-12-05-v3";
 const highScoreKey = "history-streak.highscore.strikes";
 const drawnCardsKey = "history-streak.drawn-cards";
 const encoder = new TextEncoder();
@@ -310,6 +312,12 @@ function startGame(keyboard = false) {
 }
 
 function init() {
+	initServiceWorker({
+		useServiceWorker: true,
+		serviceWorkerVersion,
+		autoReloadOnSwUpdate: false,
+	});
+
 	new ResizeObserver(() => {
 		feedbackBlock.classList.toggle("beside-heading", feedbackBlock.offsetLeft > timelineHeading.offsetLeft);
 	}).observe(timelineHeader);

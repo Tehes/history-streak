@@ -1,0 +1,22 @@
+{
+	"name": "History Streak",
+	"short_name": "History Streak",
+	"description": "Was kam zuerst? Ordne historische Ereignisse auf einer Zeitleiste ein und versuche, deinen Highscore zu schlagen.",
+	"icons": [
+		{
+			"src": "./icons/favicon.svg",
+			"type": "image/svg+xml",
+			"sizes": "any"
+		},
+		{
+			"src": "./icons/180x180.png",
+			"type": "image/png",
+			"sizes": "180x180"
+		}
+	],
+	"start_url": "./",
+	"scope": "./",
+	"display": "standalone",
+	"background_color": "#202a39",
+	"theme_color": "#202a39"
+}

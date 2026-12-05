@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <title>History Streak</title>
+    <rect width="100" height="100" rx="22" fill="#202a39"/>
+    <g fill="#faf8f2">
+        <rect x="19" y="28" width="19" height="33" rx="2.5"/>
+        <rect x="62" y="28" width="19" height="33" rx="2.5"/>
+    </g>
+    <g fill="#edb819">
+        <path d="M47.25 36h5.5v5.75H58v5.5h-5.25V53h-5.5v-5.75H42v-5.5h5.25z"/>
+        <rect x="18.5" y="68" width="63" height="4"/>
+    </g>
+</svg>

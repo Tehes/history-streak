@@ -51,6 +51,12 @@ body {
 	user-select: none;
 }
 
+@media (display-mode: standalone) {
+	body {
+		padding-top: 32px;
+	}
+}
+
 :is(h1, h2, h3, h4, h5, h6) {
 	text-wrap: balance;
 	line-height: 1.1;

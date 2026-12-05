@@ -445,12 +445,6 @@ MEDIA QUERIES
 -------------------------------------------------------------------
 */
 
-@media (display-mode: standalone) {
-	body {
-		padding-top: 32px;
-	}
-}
-
 @media (hover: hover) {
 	:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):hover:not(:active) {
 		background-color: var(--color-accent-hover);

@@ -51,12 +51,6 @@ body {
 	user-select: none;
 }
 
-@media (display-mode: standalone) {
-	body {
-		padding-top: 32px;
-	}
-}
-
 :is(h1, h2, h3, h4, h5, h6) {
 	text-wrap: balance;
 	line-height: 1.1;
@@ -71,12 +65,6 @@ button {
 	font-size: inherit;
 }
 
-@media (hover: hover) {
-	:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):hover {
-		background-color: var(--color-accent-hover);
-	}
-}
-
 :is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):active {
 	background-color: var(--color-accent-active);
 	transform: translateY(1px);
@@ -85,16 +73,6 @@ button {
 :focus-visible {
 	outline: 2px solid var(--color-accent);
 	outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-	*,
-	*::before,
-	*::after {
-		animation-duration: 0.01ms !important;
-		animation-iteration-count: 1 !important;
-		transition-duration: 0.01ms !important;
-	}
 }
 
 /*
@@ -140,12 +118,6 @@ footer .social img {
 	display: block;
 	filter: invert(1);
 	opacity: 0.8;
-}
-
-@media (hover: hover) {
-	footer .social a:hover img {
-		opacity: 1;
-	}
 }
 
 footer .social a:active img {
@@ -465,4 +437,36 @@ PLACEMENT BUTTONS
 
 #timeline.finished .gap {
 	display: none;
+}
+
+/*
+-------------------------------------------------------------------
+MEDIA QUERIES
+-------------------------------------------------------------------
+*/
+
+@media (display-mode: standalone) {
+	body {
+		padding-top: 32px;
+	}
+}
+
+@media (hover: hover) {
+	:is(#newGame, #continueGame, .gap:enabled, #shuffle:enabled):hover:not(:active) {
+		background-color: var(--color-accent-hover);
+	}
+
+	footer .social a:hover:not(:active) img {
+		opacity: 1;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
 }
